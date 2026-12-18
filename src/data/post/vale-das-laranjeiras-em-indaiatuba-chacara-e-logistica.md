@@ -94,5 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar propriedades de grande metragem em Indaiatuba, equilibre o desejo de espaço com as exigências operacionais do dia a dia. Chácaras situadas em loteamentos monitorados como o Vale das Laranjeiras oferecem um ecossistema privativo e silencioso sem abrir mão da segurança, representando uma escolha consistente para quem busca contato com a natureza e dispõe da estrutura necessária para gerenciar o solo com tranquilidade.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

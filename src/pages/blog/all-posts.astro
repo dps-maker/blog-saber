@@ -2,6 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import Headline from '~/components/ui/Headline.astro';
 import { getCollection } from 'astro:content';
+import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
 
 export const prerender = true;
 
@@ -24,7 +25,9 @@ const sortedPosts = allPosts.sort((a, b) => {
       subtitle="Encontre todos os guias, artigos e análises imobiliárias em ordem alfabética."
     />
 
-    <div class="mt-8 bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm">
+    <div
+      class="mt-8 bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm"
+    >
       <ul class="divide-y divide-gray-100 dark:divide-gray-800">
         {
           sortedPosts.map((post) => (
@@ -43,5 +46,6 @@ const sortedPosts = allPosts.sort((a, b) => {
         }
       </ul>
     </div>
+    <CaptacaoEmail />
   </section>
 </Layout>

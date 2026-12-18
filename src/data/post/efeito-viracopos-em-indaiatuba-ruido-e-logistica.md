@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar bairros em Indaiatuba, trate o Aeroporto de Viracopos como uma ferramenta econômica que pode trabalhar a favor da sua rotina e do seu patrimônio. Regiões com acesso fluido à SP-075 e livres das manchas de ruído direto oferecem a equação mais eficiente da cidade: viagens corporativas e familiares sem estresse de trânsito, noites de descanso preservadas e liquidez patrimonial sustentada pela atratividade internacional da região.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

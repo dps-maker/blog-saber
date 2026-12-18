@@ -1,0 +1,173 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
+import tabela from '~/data/tabela-viva.json';
+
+export const prerender = true;
+
+// Página viva, não PDF: PDF envelhece na caixa de entrada da pessoa.
+// Esta página é gerada do cadastro da Saber, com a data escrita nela, e
+// é refeita a cada edição quinzenal. Campo vazio no cadastro aparece como
+// "não informado", nunca como número estimado.
+
+type Imovel = Record<string, string | number | null>;
+
+const data = new Date(`${tabela.data_de_geracao}T12:00:00`).toLocaleDateString('pt-BR', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+
+const dinheiro = (v: unknown) =>
+  typeof v === 'number'
+    ? v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: v % 1 ? 2 : 0 })
+    : 'não informado';
+const area = (v: unknown) =>
+  typeof v === 'number' ? `${v.toLocaleString('pt-BR', { maximumFractionDigits: 2 })} m²` : null;
+const numero = (v: unknown, rotulo: string) => (typeof v === 'number' ? `${v} ${rotulo}` : null);
+
+const detalhes = (i: Imovel) =>
+  [
+    area(i.area_construida_m2) && `${area(i.area_construida_m2)} construídos`,
+    area(i.area_total_m2) && `${area(i.area_total_m2)} de terreno`,
+    numero(i.quartos, 'quartos'),
+    numero(i.suites, 'suítes'),
+    numero(i.vagas, 'vagas'),
+    typeof i.condominio_mensal === 'number' ? `condomínio ${dinheiro(i.condominio_mensal)}/mês` : null,
+    typeof i.iptu_mensal === 'number' ? `IPTU ${dinheiro(i.iptu_mensal)}/mês` : null,
+  ].filter(Boolean);
+
+const registro = (i: Imovel) =>
+  [
+    i.matricula ? `matrícula ${i.matricula}` : null,
+    i.registro ? `registro ${i.registro}` : null,
+    i.decreto ? `Decreto ${i.decreto}` : null,
+    i.cartorio ? String(i.cartorio) : null,
+  ]
+    .filter(Boolean)
+    .join(' · ') || 'registro não informado no nosso cadastro';
+
+const secoes = [
+  {
+    id: 'lotes',
+    titulo: 'Loteamentos',
+    explicacao:
+      'Uma unidade de cada loteamento, a que está no nosso catálogo. Pode haver outras quadras e metragens: peça a tabela do loteamento que interessou. Onde não há data oficial de entrega no nosso cadastro, está dito isso, sem data inventada.',
+    imoveis: tabela.lotes_e_loteamentos.loteamentos as Imovel[],
+    loteamento: true,
+  },
+  {
+    id: 'lotes-revenda',
+    titulo: 'Lotes de revenda',
+    explicacao: 'Lotes de proprietários, um por bairro, do menor para o maior preço.',
+    imoveis: tabela.lotes_e_loteamentos.lotes_de_revenda as Imovel[],
+    loteamento: false,
+  },
+  {
+    id: 'primeiro-imovel',
+    titulo: 'Primeiro imóvel, até R$ 550 mil',
+    explicacao:
+      'Casas e apartamentos nessa faixa com área e quartos no nosso cadastro. Há lançamentos nessa faixa que ainda não estão aqui, porque a ficha deles no nosso cadastro não está completa o bastante para publicar sem risco de erro. Se lançamento é o seu caminho, peça no WhatsApp.',
+    imoveis: tabela.primeiro_imovel_ate_550_mil.imoveis as Imovel[],
+    loteamento: false,
+  },
+  {
+    id: 'casas-em-condominio',
+    titulo: 'Casas em condomínio',
+    explicacao:
+      'Só as casas que o nosso cadastro classifica como casa de condomínio, sem confirmação pendente. Lista menor e certa, em vez de lista grande com número em disputa.',
+    imoveis: tabela.casas_em_condominio.imoveis as Imovel[],
+    loteamento: false,
+  },
+];
+
+const total = secoes.reduce((s, secao) => s + secao.imoveis.length, 0);
+
+const metadata = {
+  title: 'Tabela conferida de imóveis de Indaiatuba',
+  description: `Lotes, imóveis até R$ 550 mil e casas em condomínio do cadastro da Imobiliária Saber, conferidos em ${data}.`,
+};
+---
+
+<Layout metadata={metadata}>
+  <section class="px-6 sm:px-6 py-12 sm:py-16 mx-auto max-w-4xl">
+    <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">
+      Conferida em {data}
+    </p>
+    <h1 class="text-3xl sm:text-4xl font-bold font-heading dark:text-slate-100 leading-tight mb-4">
+      A tabela conferida de Indaiatuba
+    </h1>
+    <p class="text-muted dark:text-slate-400 mb-4">
+      São {total} imóveis do cadastro da Imobiliária Saber (CRECI/SP 37538-J), com a data da conferência escrita nesta página.
+      Preço e disponibilidade mudam: imóvel vende, proprietário reajusta, loteamento atualiza a tabela. O que vale na hora
+      de decidir é a confirmação do dia. Onde está escrito "não informado", é porque o dado não está no nosso cadastro. Não
+      há taxa, parcela nem simulação de financiamento aqui, porque isso só faz sentido com os números do dia e o seu caso
+      concreto.
+    </p>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      Quer saber se um destes ainda está disponível? Chame no WhatsApp
+      <a
+        class="text-primary font-semibold"
+        href="https://wa.me/5519971470708"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        (19) 97147-0708
+      </a>
+      e diga o código do imóvel.
+    </p>
+
+    {
+      secoes.map((secao) => (
+        <div class="mb-14" id={secao.id}>
+          <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-2">{secao.titulo}</h2>
+          <p class="text-sm text-muted dark:text-slate-400 mb-6">{secao.explicacao}</p>
+          <ul class="space-y-3">
+            {secao.imoveis.map((i) => (
+              <li class="bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 class="font-bold font-heading dark:text-slate-100">
+                    {i.empreendimento ? `${i.empreendimento} · ` : ''}
+                    {i.bairro}
+                    {i.referencia_externa ? ` (${i.referencia_externa})` : ''}
+                  </h3>
+                  <span class="font-bold" style="color: #098B18;">
+                    {dinheiro(i.preco)}
+                  </span>
+                </div>
+                <p class="text-sm text-muted dark:text-slate-400 mt-1">
+                  {i.tipo} · código {i.codigo}
+                  {detalhes(i).length ? ` · ${detalhes(i).join(' · ')}` : ''}
+                </p>
+                {secao.loteamento && (
+                  <p class="text-sm text-muted dark:text-slate-400 mt-1">
+                    {registro(i)}. Entrega:{' '}
+                    {i.entrega_prevista_oficial
+                      ? String(i.entrega_prevista_oficial)
+                      : 'sem data oficial no nosso cadastro, confirme conosco'}
+                    .
+                  </p>
+                )}
+                <a
+                  class="inline-block mt-3 text-sm font-semibold text-primary hover:opacity-80"
+                  href={String(i.link)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver fotos e ficha completa →
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+
+    <CaptacaoEmail />
+
+    <p class="text-xs text-muted dark:text-slate-500">
+      Tabela de {data}. Preço e disponibilidade mudam e precisam de confirmação do dia. Imobiliária Saber (CRECI/SP
+      37538-J), Indaiatuba/SP. WhatsApp (19) 97147-0708.
+    </p>
+  </section>
+</Layout>

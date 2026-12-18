@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao avaliar coberturas em Indaiatuba, trate a engenharia da edificação como o alicerce da sua valorização. Imóveis no último andar que contam com impermeabilização revisada, pressurização mecânica eficiente e proteção solar inteligente entregam o topo da privacidade vertical e garantem que o terraço com vista para o Parque Ecológico continue sendo um espaço de lazer autêntico e sem passivos ocultos.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao comparar opções de moradia em Indaiatuba, analise o lote e a planta com o rigor das ciências naturais. Imóveis com alas íntimas voltadas para a face nascente, áreas de lazer posicionadas ao norte e proteções térmicas funcionais no poente preservam a saúde respiratória, garantem um descanso noturno de qualidade e mantêm uma liquidez de mercado superior em qualquer ciclo imobiliário.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

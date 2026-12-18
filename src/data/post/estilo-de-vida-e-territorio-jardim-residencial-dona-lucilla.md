@@ -41,5 +41,3 @@ A rotina no Dona Lucilla se desenrola com a serenidade de quem não precisa nego
 Viver no Dona Lucilla significa eliminar o atrito entre a intenção de viver bem e a prática real desse propósito. O espaço não exige desvios conceituais: ele já está pronto, sustentando silenciosamente cada hábito saudável, cada refeição compartilhada sem relógio à mesa e cada noite de sono profundo e imperturbável.
 
 Para aqueles que decidem não apenas sonhar com esse padrão de existência, mas implementá-lo no mundo real, a transição é habitualmente conduzida com a curadoria discreta da Imobiliária Saber — a referência local especializada em traduzir projetos de vida nos melhores endereços de Indaiatuba.
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

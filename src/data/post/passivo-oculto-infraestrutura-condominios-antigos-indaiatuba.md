@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao comparar imóveis em loteamentos fechados de Indaiatuba, inclua a saúde estrutural das áreas comuns na planilha do custo total de posse. Condomínios maduros que já executaram a troca preventiva de tubulações, modernizaram a segurança perimetral e renovaram o pavimento asfáltico valem mais por metro quadrado porque já eliminaram o risco de passivos ocultos, assegurando que o boleto condominial pague por tranquilidade real e preservação contínua do seu patrimônio.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao avaliar oportunidades no Jardim Pau Preto e bairros tradicionais de Indaiatuba, aprenda a enxergar além da poeira e dos acabamentos fora de moda. Propriedades antigas com fundações saudáveis e terrenos planos representam a forma mais inteligente de alocar capital em localizações nobres, unindo a conveniência de fazer a rotina a pé ao conforto térmico e tecnológico de uma residência totalmente renovada.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

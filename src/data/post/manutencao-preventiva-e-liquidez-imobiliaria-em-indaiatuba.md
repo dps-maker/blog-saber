@@ -95,5 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar residências consolidadas no Jardim Pau Preto, na Cidade Nova ou condomínios em Itaici, analise o estado das instalações invisíveis tanto quanto o acabamento das salas. Uma casa com histórico de conservação rigoroso poupa anos de retrabalho e entrega a tranquilidade necessária para quem busca qualidade de vida real em Indaiatuba.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

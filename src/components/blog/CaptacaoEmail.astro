@@ -1,0 +1,36 @@
+---
+import { OFERTAS, TABELA_URL, type Intencao } from '~/utils/captacao';
+
+export interface Props {
+  intencao?: Intencao;
+  id?: string;
+}
+
+const { intencao = 'geral', id = 'captacao' } = Astro.props;
+const oferta = OFERTAS[intencao];
+---
+
+{
+  /*
+  Um formulário só em toda a página. O Kit não gosta do mesmo formulário
+  duas vezes, então a chamada do meio do artigo leva o leitor até aqui.
+  O formulário é o FormBlogSaber que já existe na conta; é nele que a
+  pessoa marca o que procura e ganha a etiqueta.
+*/
+}
+<aside
+  id={id}
+  class="not-prose my-10 rounded-2xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm scroll-mt-[90px]"
+>
+  <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">Grátis, de 15 em 15 dias</p>
+  <h2 class="text-xl sm:text-2xl font-bold font-heading dark:text-slate-100 leading-tight mb-3">
+    {oferta.titulo}
+  </h2>
+  <p class="text-muted dark:text-slate-400 mb-5">{oferta.texto}</p>
+  <script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js" is:inline></script>
+  <p class="text-xs text-muted dark:text-slate-500 mt-4">
+    Preço e disponibilidade mudam e precisam de confirmação do dia. A tabela de hoje está em
+    <a class="text-primary hover:opacity-80" href={TABELA_URL}>saber.imb.br/blog/tabela-conferida</a>. Imobiliária Saber
+    (CRECI/SP 37538-J). Pode sair da lista quando quiser.
+  </p>
+</aside>

@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao investir em residências antigas em Indaiatuba, trate a engenharia interna como a principal alavanca de valor. Imóveis modernizados com eficiência energética, plantas integradas e redes elétricas e hidráulicas totalmente refeitas posicionam-se com folga na preferência do mercado, entregando segurança patrimonial e liquidez de revenda consistente ao longo do tempo.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

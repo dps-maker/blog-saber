@@ -97,7 +97,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao comparar opções de moradia e investimento em Indaiatuba, trate a segurança hídrica como o alicerce silencioso do seu patrimônio. Municípios que investem em mananciais próprios, como a Barragem do Rio Capivari-Mirim, e mantêm uma autarquia técnica como o SAAE blindam suas famílias contra crises climáticas, sustentam a atratividade de indústrias e serviços e garantem que o seu imóvel permaneça como um ativo seguro, líquido e protegido no longo prazo.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

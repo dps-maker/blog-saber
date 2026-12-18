@@ -94,5 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra de um imóvel em Indaiatuba, trate a relação entre o silêncio da casa e o tempo de estrada como uma decisão de estilo de vida. Condomínios consolidados como o Villaggio di Itaici oferecem um refúgio acústico e térmico raro na malha urbana, posicionando-se como ativos estratégicos para profissionais e famílias que valorizam o descanso intramuros e contam com uma rotina adaptada à mobilidade regional.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

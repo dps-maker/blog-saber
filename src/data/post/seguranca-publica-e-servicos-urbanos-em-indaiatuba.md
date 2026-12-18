@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao selecionar o endereço do seu próximo imóvel em Indaiatuba, examine a infraestrutura pública do bairro com o mesmo rigor dedicado à planta da casa. Regiões assistidas por rondas preventivas ativas da Guarda Civil, cruzamentos bem organizados e acesso rápido a unidades de atendimento de saúde sustentam o valor patrimonial ao longo dos anos, garantindo que o seu lar seja um refúgio acolhedor amparado por uma cidade que cuida das suas ruas.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

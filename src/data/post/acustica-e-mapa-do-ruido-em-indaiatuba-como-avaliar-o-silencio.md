@@ -87,7 +87,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao procurar uma residência em Indaiatuba, observe o desenho da rua antes de avaliar a decoração interna. Imóveis resguardados no miolo dos bairros, ruas em bolsão sem saída e lotes protegidos por pequenas ondulações do terreno formam verdadeiros refúgios sonoros na cidade. Essa blindagem natural preserva a qualidade do sono, assegura produtividade no trabalho remoto e sustenta a liquidez do patrimônio ao longo do tempo.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

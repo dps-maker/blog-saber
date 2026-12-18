@@ -97,5 +97,3 @@ tags:
 <h2>Consequência para a sua decisão de moradia</h2>
 
 <p>Ao analisar as opções de condomínios em Indaiatuba, entenda que a contagem de telhados prontos na rua é tão importante quanto o padrão de acabamento da casa. Se você dispõe de tempo para planejar a obra com calma, os condomínios mais jovens oferecem preços de entrada convidativos de proprietários que buscam aliviar despesas de carrego. No entanto, se a prioridade da sua família for mudar para viver em silêncio imediato, o valor investido em um condomínio já maduro se paga no primeiro dia em que você não precisar acordar com o barulho de uma betoneira na janela.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

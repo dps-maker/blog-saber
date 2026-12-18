@@ -1,5 +1,6 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
+import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
 import { fetchPosts } from '~/utils/blog';
 import { getFormattedDate } from '~/utils/utils';
 
@@ -25,6 +26,9 @@ const whatsapp =
           Todos os artigos de A a Z
         </a>
         <a href="/blog" class="btn px-5 py-2.5 text-sm font-semibold">Voltar ao blog</a>
+        <a href="https://saber.imb.br/" data-astro-reload class="btn px-5 py-2.5 text-sm font-semibold">
+          ← Sair do blog
+        </a>
         <a href={whatsapp} target="_blank" rel="noopener noreferrer" class="btn px-5 py-2.5 text-sm font-semibold">
           Falar no WhatsApp
         </a>
@@ -51,10 +55,6 @@ const whatsapp =
         }
       </ul>
     </div>
-
-    {/* Mesmo formulário Kit que já existe no fim dos artigos. */}
-    <div class="mt-14">
-      <script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js" is:inline></script>
-    </div>
+    <CaptacaoEmail />
   </section>
 </Layout>

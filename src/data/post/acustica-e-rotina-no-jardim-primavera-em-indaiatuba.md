@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a escolha do seu imóvel</h2>
 
 <p>Ao avaliar residências no Jardim Primavera ou em bairros abertos tradicionais de Indaiatuba, priorize plantas funcionais que posicionem o escritório ou os quartos voltados para o quintal dos fundos, preferencialmente com recuo lateral dos dois lados do lote. Essa conformação espacial garante o melhor dos dois mundos: acesso rápido a pé aos serviços essenciais da cidade e um ambiente resguardado para trabalhar e viver com qualidade.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

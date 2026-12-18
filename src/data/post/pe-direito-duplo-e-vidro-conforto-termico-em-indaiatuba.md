@@ -84,5 +84,3 @@ tags:
 <h2>Consequência para a escolha do seu imóvel</h2>
 
 <p>Ao avaliar plantas amplas em Indaiatuba, analise a orientação solar antes mesmo dos acabamentos ou da decoração. Uma casa com orientação inteligente protege o patrimônio interno, consome menos climatização artificial e garante que as áreas de convivência sejam utilizáveis em qualquer estação do ano.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

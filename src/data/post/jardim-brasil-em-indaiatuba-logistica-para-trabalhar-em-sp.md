@@ -93,7 +93,3 @@ tags:
 <h2>Consequência para a sua escolha de moradia</h2>
 
 <p>Ao procurar imóveis em Indaiatuba com foco em deslocamentos para Campinas ou São Paulo, priorize a logística de acesso sobre o apelo visual de folders imobiliários. Casas térreas em bairros consolidados como o Jardim Brasil oferecem custo fixo previsível, plantas com acessibilidade permanente e uma posição geográfica que devolve tempo de vida à família todos os meses.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

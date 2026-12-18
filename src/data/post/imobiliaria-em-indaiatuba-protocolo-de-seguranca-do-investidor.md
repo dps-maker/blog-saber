@@ -97,7 +97,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao decidir comprar um imóvel em Indaiatuba, trate a escolha da imobiliária como a primeira camada de proteção do seu investimento. Uma equipe técnica orientada por due diligence documental rigorosa e profundo domínio do Plano Diretor municipal garante que o patrimônio da sua família permaneça protegido, transformando a compra da casa nova em um ativo sólido e livre de passivos ocultos para os próximos anos.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

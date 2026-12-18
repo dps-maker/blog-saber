@@ -95,5 +95,3 @@ tags:
 <h2>Consequência para a escolha do seu endereço</h2>
 
 <p>Ao pesquisar condomínios em Indaiatuba, defina primeiro o raio aceitável de distância para os colégios dos filhos e pontos de saída da cidade. A planta ideal e a metragem do terreno devem servir de suporte para a vida diária da família, equilibrando o conforto de morar bem com despesas de manutenção previsíveis e compatíveis com seu planejamento de longo prazo.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

@@ -89,5 +89,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar bairros e condomínios em Indaiatuba, avalie a proximidade com os eixos funcionais e a facilidade de mobilidade ativa. Uma localização equilibrada protege seu tempo de lazer, preserva a liquidez do patrimônio e garante que o crescimento natural da cidade atue a favor da sua rotina, e não como um obstáculo diário.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

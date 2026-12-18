@@ -97,7 +97,3 @@ tags:
 <p>A viabilidade de uma kitnet em Indaiatuba depende essencialmente de duas variáveis urbanas: o zoneamento que permite essa densidade e a facilidade de saída para os polos de emprego. Bairros centrais atendem quem precisa de serviços a pé; áreas próximas a anéis viários e à SP-075 atendem quem trabalha fora ou no polo fabril.</p>
 
 <p>Antes de avaliar o valor anunciado, analise o custo fixo do edifício e a velocidade de deslocamento até os pontos de trabalho da região. No mercado de locação funcional, conveniência diária é o único atributo que sustenta a ocupação continuada.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

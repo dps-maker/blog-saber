@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a escolha do seu imóvel</h2>
 
 <p>Ao planejar uma casa no Monte Verde ou em bairros abertos similares em Indaiatuba, projete a planta de forma a integrar a vista da vegetação nas áreas sociais, resguardando os dormitórios mais silenciosos nos fundos do terreno. A arquitetura inteligente aproveita a amplitude visual do parque sem expor a intimidade da família, entregando a liberdade de morar em um endereço aberto com custos de manutenção sob o seu controle.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

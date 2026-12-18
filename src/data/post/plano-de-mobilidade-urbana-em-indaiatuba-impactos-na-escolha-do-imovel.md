@@ -89,7 +89,3 @@ tags:
 <h2>Consequência para a sua decisão de moradia</h2>
 
 <p>Ao comparar opções residenciais em Indaiatuba, observe se a vizinhança é beneficiada pelas melhorias do plano de circulação ou se está sobrecarregada por elas. Uma escolha pautada em eixos de deslocamento consolidados protege seu tempo livre, valoriza o patrimônio e assegura que o ritmo de desenvolvimento do município funcione a favor do seu bem-estar.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

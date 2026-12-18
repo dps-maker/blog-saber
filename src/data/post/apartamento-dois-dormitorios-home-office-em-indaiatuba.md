@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar sua base de moradia e trabalho em Indaiatuba, trate a metragem quadrada sob a ótica da funcionalidade. Apartamentos de dois dormitórios bem localizados oferecem a combinação exata entre rotina doméstica simples e retaguarda de escritório privativo, garantindo baixo custo fixo de posse, facilidade de revenda ou locação e a preservação do tempo da sua família.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

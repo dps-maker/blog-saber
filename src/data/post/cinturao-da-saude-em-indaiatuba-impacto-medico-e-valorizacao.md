@@ -93,7 +93,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra de um imóvel em Indaiatuba, trate a proximidade com os serviços de saúde como uma faca de dois gumes no seu patrimônio. Se a sua meta é solidez de renda por locação ou preservação de valor para a terceira idade, o anel intermediário do centro e do Jardim Pau Preto entrega caminhabilidade assistida e liquidez ímpar; se a prioridade da sua família for sossego e isolamento acústico, busque bairros resguardados que preservem o silêncio da casa sem abrir mão do acesso rápido aos hospitais da cidade.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

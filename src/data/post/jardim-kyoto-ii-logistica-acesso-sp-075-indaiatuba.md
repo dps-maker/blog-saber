@@ -97,5 +97,3 @@ tags:
 <h2>Consequência para a escolha do seu imóvel</h2>
 
 <p>Ao pesquisar no Jardim Kyoto, priorize plantas funcionais com garagens bem dimensionadas, recuos adequados e bom isolamento nas aberturas frontais. O valor agregado do bairro se consolida na ponta do relógio: transformar horas de trânsito improdutivo em tempo livre ou em produtividade operacional viável.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

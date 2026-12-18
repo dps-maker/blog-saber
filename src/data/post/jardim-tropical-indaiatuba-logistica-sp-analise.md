@@ -93,5 +93,3 @@ tags:
 <p>Em condomínios verticais da região, dê preferência a unidades voltadas para as faces internas ou para ruas residenciais secundárias. Dessa forma, você mantém o benefício logístico da proximidade viária sem abrir mão do silêncio necessário para descansar após a estrada.</p>
 
 <p>Defina primeiro o seu limite diário de tolerância ao trânsito; o bairro certo é consequência direta de como você distribui as horas do seu dia.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

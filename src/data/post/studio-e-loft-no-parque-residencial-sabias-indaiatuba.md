@@ -94,7 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar seu ponto de apoio em Indaiatuba, encare o espaço privativo sob a ótica da eficiência logística e do custo de tempo. Studios e lofts bem implantados no Parque Residencial Sabiás unem a facilidade do conceito trancar e sair à conectividade viária imediata com os centros produtivos regionais, garantindo que o seu retorno para casa seja marcado pelo descanso, e não por novas tarefas domésticas.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

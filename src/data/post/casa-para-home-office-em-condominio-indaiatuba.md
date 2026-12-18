@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao procurar uma casa em condomínio fechado em Indaiatuba, trate a acústica e a circulação interna como componentes centrais da sua decisão patrimonial. Projetos que oferecem boa iluminação natural matinal, ventilação cruzada e independência entre o setor social e o espaço de trabalho proporcionam sustentabilidade para o home office, garantindo que o seu endereço seja um motor de produtividade durante a semana e um verdadeiro espaço de descanso para toda a família.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

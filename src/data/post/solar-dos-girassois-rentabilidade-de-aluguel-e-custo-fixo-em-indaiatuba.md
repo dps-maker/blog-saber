@@ -94,7 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao montar uma carteira focada em renda passiva em Indaiatuba, equilibre o portfólio com ativos de giro previsível. Unidades funcionais em condomínios de estrutura enxuta como o Solar dos Girassóis protegem o fluxo de caixa contra vacâncias prolongadas, sustentando um rendimento líquido consistente amparado pela constante demanda habitacional dos polos produtivos do município.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

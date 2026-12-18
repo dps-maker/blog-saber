@@ -98,7 +98,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar alternativas de moradia em Indaiatuba, avalie o equilíbrio entre o orçamento disponível e o ritmo de consolidação do endereço. O Jardim das Araras oferece uma porta de entrada viável para a conquista de uma casa térrea contemporânea com quintal e sem custos de condomínio, representando uma alternativa consistente para famílias que aceitam a dinâmica de uma frente de expansão em troca de construções novas e custos de aquisição mais equilibrados.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

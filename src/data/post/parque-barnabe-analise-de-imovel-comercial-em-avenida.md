@@ -93,5 +93,3 @@ tags:
 <h2>Consequência para a sua estratégia patrimonial</h2>
 
 <p>Ao selecionar imóveis comerciais em avenidas de Indaiatuba, trate o recuo para veículos e a facilidade de manobra como fatores tão prioritários quanto a metragem da área construída. Terrenos que resolvem a logística do cliente final e respeitam o zoneamento municipal consolidam inquilinos de longo prazo, garantem renda previsível de aluguel e protegem a liquidez do ativo contra a saturação do comércio central.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

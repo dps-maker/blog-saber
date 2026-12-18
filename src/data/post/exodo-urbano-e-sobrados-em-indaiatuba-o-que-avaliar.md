@@ -94,5 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a transição para Indaiatuba, trate a arquitetura do sobrado e sua localização como uma escolha integrada. Projetos que oferecem escadas confortáveis, boa iluminação natural nos quartos e acesso rápido aos eixos de serviços do município garantem que o quintal privativo seja uma fonte de descanso real, e não uma sobrecarga logística para a sua nova vida.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

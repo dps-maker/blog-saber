@@ -94,5 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao procurar um endereço nas proximidades do Parque Ecológico em Indaiatuba, defina o que pesa mais na sua rotina. Quem prioriza liquidez imediata e conveniência para fazer tudo a pé encontra valor no trecho central, aceitando o movimento intenso como contrapartida. Já quem busca o sossego do interior e temperaturas mais amenas alcança equilíbrio muito maior nas extremidades arborizadas do parque, onde a vida de bairro segue em ritmo calmo mesmo aos domingos.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

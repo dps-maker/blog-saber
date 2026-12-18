@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao realizar um test-drive consciente em Indaiatuba, você deixa de avaliar um endereço por impressões superficiais e passa a compreender a logística da cidade real. Bairros com conexão fluida aos parques e redes autônomas de serviços transformam os fins de semana em momentos de descanso autêntico, garantindo que o seu novo lar seja uma fonte permanente de bem-estar para toda a família.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

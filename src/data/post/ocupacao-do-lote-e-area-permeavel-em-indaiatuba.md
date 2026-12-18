@@ -97,7 +97,3 @@ tags:
 <p>O mercado imobiliário de Indaiatuba dá sinais claros de maturidade. Imóveis mais antigos que preservaram quintais amplos e recuos funcionais começam a ser disputados por famílias que já viveram a experiência frustrante de morar em casas compactas e sufocantes.</p>
 
 <p>Quebrar concreto para recriar quintal custa caro, gera entulho e exige obras pesadas. Residências que equilibram a área construída com áreas permeáveis autênticas preservam um ativo escasso e insubstituível: a habitabilidade natural. Ao escolher seu endereço, priorize a proporção inteligente do lote para garantir um lar fresco hoje e uma propriedade disputada no futuro.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

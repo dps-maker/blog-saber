@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão de moradia</h2>
 
 <p>Ao avaliar imóveis em Indaiatuba, quem vive a rotina pendular deve priorizar a eficiência funcional sobre a área construída. Apartamentos modernos e residências funcionais próximos aos eixos conectores devolvem horas preciosas de sono e convivência familiar todos os meses, assegurando que o interior seja o local onde o descanso começa de verdade, e não onde o trânsito continua.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

@@ -93,7 +93,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao analisar residências ou terrenos em Indaiatuba, examine o mapa de zoneamento com a mesma atenção dedicada à planta da casa. Imóveis resguardados por legislações de baixa densidade e integrados a vetores viários inteligentes garantem sol permanente na piscina, rotinas desobstruídas e proteção patrimonial real contra a obsolescência urbana ao longo dos anos.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

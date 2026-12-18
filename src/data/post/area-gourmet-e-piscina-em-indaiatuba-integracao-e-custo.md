@@ -95,5 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra de uma casa em Indaiatuba, trate o layout da área externa com a mesma exigência técnica aplicada à suíte master. Imóveis que integram a área gourmet à piscina de forma fluida, respeitando os ventos locais e equilibrando o volume de água, entregam uma rotina de convivência descontraída, reduzem despesas fixas com manutenção ociosa e preservam uma liquidez superior no momento em que você decidir reposicionar o seu patrimônio.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

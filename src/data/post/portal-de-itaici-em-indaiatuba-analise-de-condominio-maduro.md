@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar condomínios em Itaici, pondere se a sua família tem fôlego para encarar anos de obras ao redor de casa ou se a prioridade máxima é a estabilidade de uma vizinhança já formada. Casas em residenciais maduros como o Portal de Itaici combinam lotes generosos, arborização consolidada e logística rodoviária desimpedida, funcionando como uma escolha funcional para quem valoriza a tranquilidade do dia a dia desde o primeiro instante da mudança.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

@@ -93,7 +93,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao buscar uma residência em Indaiatuba, entenda que a conveniência de um bairro tradicional maduro protege o patrimônio contra a obsolescência. Sobrados com plantas funcionais, recuos adequados e integração com áreas verdes preservam sua liquidez de revenda intacta, garantindo o equilíbrio perfeito entre o sossego de uma rua residencial e o dinamismo de viver a cidade a pé.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

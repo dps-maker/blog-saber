@@ -91,7 +91,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra de um imóvel em Indaiatuba, trate a conveniência gastronômica como um multiplicador de qualidade de rotina, desde que respeitada a zona de amortecimento. Imóveis posicionados em ruas residenciais protegidas, mas a poucos minutos a pé dos eixos da Kennedy, de Itaici ou do Parque Ecológico, oferecem a combinação mais equilibrada do mercado: vida cultural acessível sem carro, proteção contra o ruído direto e valorização patrimonial ancorada no estilo de vida prático que a cidade entrega.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

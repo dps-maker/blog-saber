@@ -97,7 +97,3 @@ tags:
 <p>Em um mercado imobiliário maduro como o de Indaiatuba, compradores que já moraram em casa costumam ser muito mais criteriosos do que quem está comprando o primeiro imóvel. Enquanto o comprador novato se deslumbra com bancadas e sancas de gesso, a família experiente busca a independência das rotas de serviço.</p>
 
 <p>Imóveis que mantêm o corredor lateral desimpedido ou que entregam uma conexão técnica direta entre garagem, despensa e lavanderia preservam sua liquidez de revenda intacta. A longo prazo, a facilidade de manter a casa limpa e a privacidade preservada pesam muito mais na avaliação patrimonial do que alguns centímetros extras de alvenaria na sala de estar.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>
