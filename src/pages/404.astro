@@ -1,24 +1,60 @@
 ---
-import Layout from '~/layouts/Layout.astro';
-import { getHomePermalink } from '~/utils/permalinks';
+import Layout from '~/layouts/PageLayout.astro';
+import { fetchPosts } from '~/utils/blog';
+import { getFormattedDate } from '~/utils/utils';
 
-const title = `Error 404`;
+const title = 'Página não encontrada';
+const recentes = (await fetchPosts()).slice(0, 6);
+const whatsapp =
+  'https://wa.me/5519971470708?text=Ol%C3%A1%21+Vim+pelo+blog+da+Imobili%C3%A1ria+Saber+e+gostaria+de+atendimento.';
 ---
 
-<Layout metadata={{ title }}>
-  <section class="flex items-center h-full p-16">
-    <div class="container flex flex-col items-center justify-center px-5 mx-auto my-8">
-      <div class="max-w-md text-center">
-        <h2 class="mb-8 font-bold text-9xl">
-          <span class="sr-only">Error</span>
-          <span class="text-primary">404</span>
-        </h2>
-        <p class="text-3xl font-semibold md:text-3xl">Sorry, we couldn't find this page.</p>
-        <p class="mt-4 mb-8 text-lg text-muted dark:text-slate-400">
-          But don't worry, you can find plenty of other things on our homepage.
-        </p>
-        <a rel="noopener noreferrer" href={getHomePermalink()} class="btn ml-4">Back to homepage</a>
+<Layout metadata={{ title, robots: { index: false, follow: true } }}>
+  <section class="px-6 sm:px-6 py-12 sm:py-16 mx-auto max-w-4xl">
+    <div class="text-center">
+      <h2 class="mb-4 font-bold text-7xl">
+        <span class="sr-only">Erro</span>
+        <span class="text-primary">404</span>
+      </h2>
+      <p class="text-2xl font-semibold">Esta página não existe mais.</p>
+      <p class="mt-4 mb-8 text-lg text-muted dark:text-slate-400">
+        O endereço pode ter mudado. Você encontra todos os artigos no índice, ou fala direto com a gente.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="/blog/all-posts" class="btn btn-primary px-5 py-2.5 text-sm font-semibold">
+          Todos os artigos de A a Z
+        </a>
+        <a href="/blog" class="btn px-5 py-2.5 text-sm font-semibold">Voltar ao blog</a>
+        <a href={whatsapp} target="_blank" rel="noopener noreferrer" class="btn px-5 py-2.5 text-sm font-semibold">
+          Falar no WhatsApp
+        </a>
       </div>
+    </div>
+
+    <div class="mt-14">
+      <h3 class="text-xl font-bold font-heading dark:text-slate-200 mb-4">Artigos recentes</h3>
+      <ul
+        class="divide-y divide-gray-100 dark:divide-gray-800 bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl px-6 py-2"
+      >
+        {
+          recentes.map((post) => (
+            <li class="py-3.5">
+              <a href={`/blog/${post.slug}`} class="font-medium hover:text-primary transition-colors">
+                {post.title}
+              </a>
+              <p class="text-xs text-muted dark:text-slate-400">
+                <time datetime={post.publishDate.toISOString()}>{getFormattedDate(post.publishDate)}</time>
+                {post.category && <span> · {post.category.title}</span>}
+              </p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    {/* Mesmo formulário Kit que já existe no fim dos artigos. */}
+    <div class="mt-14">
+      <script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js" is:inline></script>
     </div>
   </section>
 </Layout>

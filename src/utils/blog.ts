@@ -45,7 +45,7 @@ const getNormalizedPost = async (post: CollectionEntry<'post'>): Promise<Post> =
   const { Content, remarkPluginFrontmatter } = await render(post);
 
   const {
-    publishDate: rawPublishDate = new Date(),
+    publishDate: rawPublishDate,
     updateDate: rawUpdateDate,
     title,
     excerpt,
@@ -59,6 +59,11 @@ const getNormalizedPost = async (post: CollectionEntry<'post'>): Promise<Post> =
   } = data;
 
   const slug = cleanSlug(id);
+  // Sem data no frontmatter, o build para. Data de publicação nunca é a data
+  // do deploy: isso mentia para o leitor, para o schema e para o Google.
+  if (!rawPublishDate) {
+    throw new Error(`Post sem publishDate no frontmatter: ${id}. Informe a data real de publicação.`);
+  }
   const publishDate = new Date(rawPublishDate);
   const updateDate = rawUpdateDate ? new Date(rawUpdateDate) : undefined;
 
@@ -107,7 +112,11 @@ const load = async function (): Promise<Array<Post>> {
   const normalizedPosts = posts.map(async (post) => await getNormalizedPost(post));
 
   const results = (await Promise.all(normalizedPosts))
-    .sort((a, b) => b.publishDate.valueOf() - a.publishDate.valueOf())
+    .sort(
+      (a, b) =>
+        b.publishDate.valueOf() - a.publishDate.valueOf() ||
+        a.title.localeCompare(b.title, 'pt-BR', { sensitivity: 'base' })
+    )
     .filter((post) => !post.draft);
 
   return results;

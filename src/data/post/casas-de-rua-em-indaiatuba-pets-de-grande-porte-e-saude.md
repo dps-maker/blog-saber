@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Casas em Bairros Abertos de Indaiatuba: A Logística de Quem Tem Cães Grandes e Exige Saúde Perto"
 excerpt: "Regras de condomínio e portarias lentas atrapalham emergências com animais grandes. Entenda as vantagens logísticas de morar em bairro aberto em Indaiatuba."
 description: "Análise técnica de casas de rua em Indaiatuba para tutores de pets grandes: quintal amplo sem restrições, proximidade do HAOC, Santa Ignês e Oberon Vet."

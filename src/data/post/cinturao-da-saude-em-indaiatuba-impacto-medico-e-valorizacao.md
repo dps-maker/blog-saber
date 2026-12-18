@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "O Cinturão da Saúde em Indaiatuba: Como a Proximidade Hospitalar Dita a Liquidez e o Ruído da Sua Rua"
 excerpt: "Estar perto de hospitais traz autonomia médica, mas cobra em tráfego e sirenes. Entenda como o cluster de saúde redefine os preços e o zoneamento em Indaiatuba."
 description: "Análise técnica do impacto do polo médico na valorização de Indaiatuba: influência do HAOC, centros clínicos, conversão comercial e checklist de localização."

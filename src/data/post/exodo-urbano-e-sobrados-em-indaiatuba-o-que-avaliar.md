@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Êxodo Urbano e Sobrados em Indaiatuba: O Que a Troca de Apartamento por Casa Cobra da Rotina"
 excerpt: "Trocar o apartamento na capital por um sobrado no interior envolve mais do que quintal: a rotina de escadas, custos de manutenção e a logística diária pesam na conta."
 description: "Avalie a mudança de apartamentos em capitais para sobrados em Indaiatuba. Setorização por pavimentos, logística no entorno do Parque Ecológico e checklist."

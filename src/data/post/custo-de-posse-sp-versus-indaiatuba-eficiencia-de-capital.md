@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Custo de Posse: A Eficiência do Capital ao Trocar São Paulo por Indaiatuba"
 excerpt: "O valor da compra é só o começo. Entenda como IPTU e condomínio drenam o patrimônio na capital e como a escala horizontal equilibra as contas em Indaiatuba."
 description: "Análise técnica do custo de posse entre São Paulo e Indaiatuba: folha de pagamento em prédios versus escala em loteamentos fechados e checklist financeiro."

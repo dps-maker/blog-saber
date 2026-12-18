@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Urbanismo de Transição em Indaiatuba: Como o Trajeto Final Até Sua Casa Define a Valorização Real"
 excerpt: "A experiência dos últimos quilômetros dita o teto de preço do imóvel. Entenda como a estética do acesso e o atrito visual afetam a liquidez em Indaiatuba."
 description: "Descubra como o trajeto de chegada e a zona de descompressão influenciam a valorização imobiliária em Indaiatuba: atrito visual, liquidez e checklist de acesso."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Indaiatuba Contra o Gigantismo Regional: Eficiência Urbana, Fricção de Trânsito e Segurança"
 excerpt: "Volume de comércio não compensa horas perdidas no volante. Entenda as diferenças práticas de mobilidade e segurança entre Indaiatuba, Campinas e Jundiaí."
 description: "Análise técnica comparativa entre Indaiatuba, Campinas, Sorocaba e Jundiaí: fricção urbana, cinturão de monitoramento digital e tempos reais de deslocamento."

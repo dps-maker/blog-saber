@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Micro-Praças em Indaiatuba: O Urbanismo de Vizinhança que Segura o Preço do Imóvel Aberto"
 excerpt: "A liquidez de um bairro aberto depende do espaço público da esquina. Entenda como as micro-praças ativas criam segurança orgânica e seguram o valor da casa."
 description: "Análise técnica das micro-praças em bairros abertos de Indaiatuba: controle social, vista desimpedida, isolamento acústico e checklist de vistoria pública."

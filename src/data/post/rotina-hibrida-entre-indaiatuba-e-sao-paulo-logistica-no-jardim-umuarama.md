@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-13
+author: "Imobiliária Saber"
 title: "Rotina Híbrida Entre Indaiatuba e São Paulo: A Logística Real no Jardim Umuarama"
 excerpt: "Morar no interior e trabalhar em SP exige precisão de acesso rodoviário. Veja prós, limites e o checklist de visita no Jardim Umuarama."
 description: "Avaliação do Jardim Umuarama em Indaiatuba para profissionais em modelo híbrido com SP: saída para a SP-075, perfil de bairro aberto e dinâmica de rotina."

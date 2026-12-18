@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Comprar Lote em Condomínio em Indaiatuba: Como Avaliar Custos Ocultos e Liquidez"
 excerpt: "Achar que a terra nua valoriza sozinha é um risco comum. Entenda a conta real do carrego, a topografia e a posição interna do lote antes de comprar."
 description: "Guia analítico para investir em lotes de condomínio em Indaiatuba: impacto da taxa de condomínio, custos de fundação, posição solar e checklist prático."

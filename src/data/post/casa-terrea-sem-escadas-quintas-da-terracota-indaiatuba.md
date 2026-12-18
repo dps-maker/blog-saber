@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Casa Térrea em Condomínio Fechado: O Que Avaliar no Jardim Quintas da Terracota em Indaiatuba"
 excerpt: "Eliminar escadas previne reformas forçadas no futuro. Entenda a dinâmica de casas térreas, acessibilidade e conexões no Quintas da Terracota."
 description: "Avaliação técnica de casas térreas no Jardim Quintas da Terracota, em Indaiatuba: acessibilidade, conectividade para consultoria, logística e checklist."

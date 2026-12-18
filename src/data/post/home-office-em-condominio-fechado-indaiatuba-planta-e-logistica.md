@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Home Office em Condomínio Fechado em Indaiatuba: O Que a Planta e a Cidade Cobram de Você"
 excerpt: "Trabalhar em casa exige mais que silêncio: o isolamento acústico da planta e a distância dos serviços urbanos definem a viabilidade da rotina."
 description: "Avalie os trade-offs de morar e trabalhar remotamente em condomínio fechado em Indaiatuba: setorização interna, rotas de apoio e checklist prático."

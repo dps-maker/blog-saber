@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-13
+author: "Imobiliária Saber"
 title: "Jardim Tropical em Indaiatuba: Como Avaliar a Logística de Quem Trabalha em SP"
 excerpt: "Análise prática sobre o Jardim Tropical em Indaiatuba: dinâmica de acesso à rodovia, comércio de apoio na Av. Conceição e trade-offs para quem faz bate-volta a SP."
 description: "Avalie o Jardim Tropical em Indaiatuba para quem faz trajeto até SP. Logística na Av. Conceição, rotina de serviços e critérios reais de visita ao bairro."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Solar dos Girassóis em Indaiatuba: A Lógica de Custo Fixo Baixo e Rentabilidade de Aluguel"
 excerpt: "Condomínios de torres baixas sem elevador trocam status por despesas mínimas. Entenda como o Solar dos Girassóis opera na locação em Indaiatuba."
 description: "Análise técnica do Solar dos Girassóis no Parque Residencial Indaiá: taxa condominial enxuta, liquidez de aluguel, escadas versus rendimento e checklist."

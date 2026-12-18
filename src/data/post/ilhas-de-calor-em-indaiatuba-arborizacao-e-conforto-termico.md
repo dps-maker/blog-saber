@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Ilhas de Calor em Indaiatuba: Como as Árvores e a Sombra Definem o Conforto Real do Bairro"
 excerpt: "Nem todo bairro ensolarado é agradável no verão. Entenda como o asfalto exposto e a falta de árvores maduras alteram a temperatura da sua casa em Indaiatuba."
 description: "Análise sobre ilhas de calor e arborização em Indaiatuba: asfalto exposto, conforto térmico, impacto no home office e checklist de vistoria de vizinhança."

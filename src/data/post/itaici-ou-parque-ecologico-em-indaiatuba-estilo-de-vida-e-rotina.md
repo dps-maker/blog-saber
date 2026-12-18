@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Itaici ou Parque Ecológico: O Trade-Off Entre o Refúgio Verde e a Conectividade a Pé em Indaiatuba"
 excerpt: "A escolha entre Itaici e o eixo do Parque Ecológico define a rotina da sua família. Entenda as diferenças de mobilidade, liquidez e zoneamento em Indaiatuba."
 description: "Comparativo técnico entre Itaici e o Eixo do Parque Ecológico em Indaiatuba: densidade urbana, autonomia logística, liquidez e checklist de escolha de bairro."

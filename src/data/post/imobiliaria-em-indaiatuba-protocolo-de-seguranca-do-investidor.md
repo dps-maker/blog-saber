@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Imobiliária em Indaiatuba: O Protocolo Técnico de Segurança Antes de Pagar o Sinal"
 excerpt: "Fotos bonitas e fachadas imponentes não evitam litígios. Entenda como auditar a assessoria imobiliária e blindar seu capital antes de assinar em Indaiatuba."
 description: "Protocolo técnico para escolher imobiliária em Indaiatuba: checagem no CRECISP, jurisprudência local, custódia de arras e checklist de due diligence."

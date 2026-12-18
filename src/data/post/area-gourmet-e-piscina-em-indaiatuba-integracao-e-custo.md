@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Área Gourmet e Piscina em Indaiatuba: Como a Integração Arquitetônica Evita Custos Mortos e Acelera a Liquidez"
 excerpt: "Piscina funda no fundo do quintal gera custo e pouco uso. Entenda como o desenho integrado e a ventilação cruzada mudam a usabilidade da casa em Indaiatuba."
 description: "Análise técnica sobre piscina e área gourmet em Indaiatuba: eficiência térmica, custo operacional de manutenção, layout integrado e checklist de vistoria."

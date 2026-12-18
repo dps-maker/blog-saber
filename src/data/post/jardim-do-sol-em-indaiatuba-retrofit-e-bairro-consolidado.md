@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Jardim do Sol em Indaiatuba: A Lógica do Retrofit em um Bairro Aberto Consolidado"
 excerpt: "Casas sólidas com acabamentos antigos escondem oportunidades reais de reforma. Entenda a dinâmica urbana e o custo de reposição no Jardim do Sol."
 description: "Análise técnica do Jardim do Sol (antiga Vila Mercedes) em Indaiatuba: potencial de retrofit, terrenos amplos, infraestrutura estável e checklist de vistoria."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Como Escolher Imobiliária em Indaiatuba: O Protocolo de Segurança Jurídica que Protege a Compra"
 excerpt: "Olhar apenas a estética da casa deixa o patrimônio vulnerável. Entenda como a auditoria documental e a avaliação técnica evitam surpresas contratuais."
 description: "Guia prático para escolher imobiliária em Indaiatuba: due diligence imobiliária, certidões negativas, valuation real e checklist de auditoria contratual."

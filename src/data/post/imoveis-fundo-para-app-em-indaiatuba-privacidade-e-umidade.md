@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Imóveis de Fundo para APP em Indaiatuba: O Trade-Off Real Entre Privacidade e Manutenção Crônica"
 excerpt: "Nem toda vista verde se comporta igual. Entenda os custos ocultos de umidade, mofo e segurança perimetral ao morar colado à mata nativa em Indaiatuba."
 description: "Análise técnica de lotes e casas no limite de APP em Indaiatuba: microclima úmido, impermeabilização de baldrames, liquidez nichada e checklist de vistoria."

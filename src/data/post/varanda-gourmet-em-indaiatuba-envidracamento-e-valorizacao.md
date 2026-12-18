@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Varanda Gourmet em Indaiatuba: Envidraçar ou Manter Aberta? A Lógica do Clima e da Revenda"
 excerpt: "Ventos sazonais e poeira residual colocam a varanda gourmet em teste. Entenda o impacto térmico, custos de manutenção e a liquidez do envidraçamento."
 description: "Análise técnica sobre envidraçamento de varanda gourmet em Indaiatuba: ventos de agosto, poeira de expansão urbana, conservação e checklist de compra."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Indaiatuba Digital: Como a Malha Invisível de Fibra Óptica e Conectividade Define a Liquidez da Casa"
 excerpt: "A casa perfeita perde o sentido se a internet oscilar no meio do expediente. Entenda como a infraestrutura de rede e dutos subterrâneos afetam o valor em Indaiatuba."
 description: "Análise técnica da infraestrutura digital em Indaiatuba: dutos subterrâneos, redundância de provedores de fibra óptica e checklist de conectividade do imóvel."

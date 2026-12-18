@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Studio Moderno em Indaiatuba: Por Que o Primeiro Imóvel Deve Priorizar Liquidez e Mobilidade"
 excerpt: "Comprar um imóvel definitivo logo de início pode engessar seu capital. Entenda como studios compactos funcionam como ponte patrimonial em Indaiatuba."
 description: "Descubra como avaliar studios modernos em Indaiatuba como primeiro imóvel: eficiência de planta, taxa condominial, liquidez de locação e checklist prático."

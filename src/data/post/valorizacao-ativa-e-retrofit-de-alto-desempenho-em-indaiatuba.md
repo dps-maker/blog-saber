@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Valorização Ativa em Indaiatuba: A Matemática do Retrofit e o Fim do Lucro Passivo"
 excerpt: "Esperar a terra valorizar sozinha já não sustenta o patrimônio. Veja como o retrofit sistêmico, energia solar e integração destravam liquidez em Indaiatuba."
 description: "Guia prático sobre retrofit de alto desempenho e valorização ativa em Indaiatuba: eficiência energética, derrubada de paredes, vistoria e checklist de obra."

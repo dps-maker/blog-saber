@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Rotina de Plantão e Moradia em Indaiatuba: Quando a Proximidade Hospitalar Define a Escolha do Imóvel"
 excerpt: "Para profissionais de saúde com escalas intensas, morar perto dos hospitais e do Parque Ecológico poupa tempo crítico e preserva o descanso."
 description: "Análise urbana para médicos e profissionais de saúde em Indaiatuba: eixos hospitalares (HAOC, Santa Ignês), isolamento acústico e checklist de moradia."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Indaiatuba e a Cidade de 15 Minutos: Onde a Autonomia a Pé Funciona e Onde o Carro é Obrigatório"
 excerpt: "Comprar um lote grande perde o encanto se cada ida à farmácia exigir tirar o carro da garagem. Entenda a fricção logística nos diferentes bairros de Indaiatuba."
 description: "Análise da mobilidade urbana em Indaiatuba sob o conceito da cidade de 15 minutos: Centro Expandido, Itaici, marginais do Parque e checklist de autonomia a pé."

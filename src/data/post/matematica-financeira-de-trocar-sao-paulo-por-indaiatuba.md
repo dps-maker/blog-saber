@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "A Matemática da Migração: O Cálculo Real de Trocar São Paulo por Indaiatuba"
 excerpt: "Pagar ágio por localização na capital perde o sentido quando o trânsito impede o uso. Entenda a conta de custos fixos, tempo e espaço em Indaiatuba."
 description: "Análise financeira da troca de São Paulo por Indaiatuba: arbitragem geográfica, custos fixos de moradia, rotina híbrida na SP-075 e checklist prático."

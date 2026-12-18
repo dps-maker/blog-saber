@@ -10,19 +10,23 @@ apps:
     isRelatedPostsEnabled: true
     pathname: 'blog'
     postsPerPage: 200
-    
+
     post:
       permalink: '/blog/%slug%'
-    
+
     list:
       pathname: 'blog'
-      
+
     category:
       disabled: false
       pathname: 'blog/category'
       permalink: '/blog/category/%slug%'
-      
+
     tag:
       disabled: false
       pathname: 'blog/tag'
       permalink: '/blog/tag/%slug%'
+
+i18n:
+  language: 'pt-BR'
+  textDirection: 'ltr'

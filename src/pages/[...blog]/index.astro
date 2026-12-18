@@ -61,7 +61,9 @@ const articleSchema = {
   description: post.excerpt,
   datePublished: post.publishDate.toISOString(),
   dateModified: (post.updateDate ?? post.publishDate).toISOString(),
-  ...(post.author ? { author: { '@type': 'Person', name: post.author } } : {}),
+  ...(post.author
+    ? { author: { '@type': post.author === 'Imobiliária Saber' ? 'Organization' : 'Person', name: post.author } }
+    : {}),
   publisher: { '@type': 'Organization', name: SITE?.name },
   ...(imageUrl ? { image: imageUrl.startsWith('http') ? imageUrl : new URL(imageUrl, Astro.site).toString() } : {}),
   ...(post.category ? { articleSection: post.category.title } : {}),

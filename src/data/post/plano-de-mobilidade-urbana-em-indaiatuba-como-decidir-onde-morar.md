@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Plano de Mobilidade Urbana em Indaiatuba: Como o Trânsito e as Ciclovias Moldam Onde Morar"
 excerpt: "Novos eixos viários, ciclovias e ajustes no transporte alteram a rotina. Entenda a mobilidade de Indaiatuba antes de decidir seu endereço."
 description: "Entenda o impacto prático do plano de mobilidade urbana de Indaiatuba na sua rotina diária: corredores de fluxo, transporte coletivo e checklist de escolha."

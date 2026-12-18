@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "A Suíte no Térreo em Indaiatuba: O Detalhe de Planta Que Garante a Liquidez e o Futuro da Casa"
 excerpt: "Concentrar os quartos no andar de cima cria casas com data de validade. Entenda como o dormitório no térreo blinda o valor e a usabilidade do sobrado."
 description: "Descubra por que sobrados com suíte ou dormitório reversível no térreo têm maior liquidez em Indaiatuba: acessibilidade, mercado e checklist de planta."

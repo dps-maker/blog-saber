@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Apartamento de 2 Dormitórios em Indaiatuba: Como o Segundo Quarto Virou Polo de Produtividade"
 excerpt: "Casas grandes cobram tempo de gestão. Entenda por que profissionais usam a planta de 2 dormitórios como base funcional para home office em Indaiatuba."
 description: "Análise técnica da tipologia de 2 dormitórios em Indaiatuba para home office: isolamento acústico de lajes, custos fixos, logística e checklist de visita."

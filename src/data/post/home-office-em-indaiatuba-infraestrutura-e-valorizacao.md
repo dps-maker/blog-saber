@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Home Office em Indaiatuba: Por Que o Escritório Dedicado Virou Critério de Liquidez e Saúde Mental"
 excerpt: "Trabalhar na mesa de jantar ou no quarto de hóspedes cansa a rotina. Entenda como o isolamento acústico e o cabeamento estruturado valorizam a casa em Indaiatuba."
 description: "Análise técnica do home office em imóveis de Indaiatuba: zoneamento acústico, infraestrutura de rede CAT6, cômodo flexível no térreo e checklist de vistoria."

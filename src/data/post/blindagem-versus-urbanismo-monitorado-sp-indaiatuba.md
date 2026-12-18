@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Blindagem vs. Urbanismo Monitorado: O Que Muda na Segurança Real ao Trocar São Paulo por Indaiatuba"
 excerpt: "Viver em cápsulas fortificadas drena a energia da família. Entenda como o monitoramento inteligente e a dissuasão urbana operam na rotina de Indaiatuba."
 description: "Comparativo técnico de segurança entre São Paulo e Indaiatuba: fortificação reativa versus cinturão digital, autonomia familiar e checklist de visita."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-25
+author: "Imobiliária Saber"
 title: "A Geografia do Hábito: Por Que o Espaço Define Nossos Dias"
 excerpt: "Nossos hábitos não decorrem apenas de força de vontade, mas do desenho físico e sensorial do território que habitamos."
 description: "Descubra como o território urbano molda o bem-estar e conheça a dinâmica de viver junto ao Parque Ecológico no Dona Lucilla em Indaiatuba."

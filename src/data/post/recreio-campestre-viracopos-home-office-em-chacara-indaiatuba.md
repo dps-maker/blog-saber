@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Recreio Campestre Viracopos: O Que Pesar Antes de Trocar a Cidade por Chácara em Indaiatuba"
 excerpt: "Morar em lote amplo afasta o barulho de vizinhos, mas impõe dependência do carro e cuidados de manutenção. Entenda a dinâmica do Recreio Campestre Viracopos."
 description: "Avaliação técnica sobre viver e trabalhar no Recreio Campestre Viracopos em Indaiatuba: estabilidade de fibra óptica, logística de apoio e checklist prático."

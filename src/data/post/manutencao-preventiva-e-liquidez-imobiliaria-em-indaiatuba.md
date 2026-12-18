@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Manutenção Preventiva e Liquidez em Indaiatuba: Como o Calendário da Casa Protege o Patrimônio"
 excerpt: "Pintura, calhas e piscinas não são apenas estética. Entenda como o cronograma climático e preventivo preserva o valor e a liquidez de venda em Indaiatuba."
 description: "Guia de gestão patrimonial em Indaiatuba: sazonalidade climática, prevenção contra depreciação no Jardim Pau Preto e Itaici, e checklist de vistoria."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Quintal de Sol Pleno em Indaiatuba: Como Montar um Jardim de Baixa Manutenção e Alta Durabilidade"
 excerpt: "A intensidade solar do interior pode secar plantas e inflar a conta de água. Entenda como escolher espécies resilientes que valorizam a área externa."
 description: "Guia prático de paisagismo para sol pleno em Indaiatuba: espécies resistentes à estiagem, controle de custos de irrigação e checklist de implantação."

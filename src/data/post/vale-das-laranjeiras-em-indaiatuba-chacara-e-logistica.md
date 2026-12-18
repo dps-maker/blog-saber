@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Vale das Laranjeiras em Indaiatuba: O Que Pesar Entre o Espaço de Chácara e a Rotina Urbana"
 excerpt: "Grandes lotes garantem silêncio e privacidade, mas exigem gestão contínua de solo e deslocamento. Entenda a dinâmica real do Vale das Laranjeiras."
 description: "Avaliação técnica do Vale das Laranjeiras em Indaiatuba: baixo adensamento, acesso à SP-075, portaria monitorada, manutenção e checklist prático."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Zoneamento Misto em Indaiatuba: O Risco Invisível da Lei de Uso do Solo em Bairros Abertos"
 excerpt: "Visitar a rua no fim de semana engana. Entenda como a Lei de Uso do Solo define se a casa ao lado pode virar comércio e impactar o sossego da sua família."
 description: "Saiba como o zoneamento urbano afeta imóveis em bairros abertos de Indaiatuba: diferenças entre ZR, ZM e CS, valor da terra versus liquidez residencial."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Casa Térrea ou Sobrado em Indaiatuba: O Impacto Real na Manutenção, na Rotina e na Liquidez"
 excerpt: "A escolha entre casa térrea e sobrado vai além da fachada. Entenda os custos de longo prazo com andaimes, telhados, acessibilidade e revenda na cidade."
 description: "Análise comparativa entre casa térrea e sobrado em Indaiatuba: coeficiente de lote, manutenção de fachadas, prumadas hidráulicas e checklist de decisão."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Jardim das Araras em Indaiatuba: Como Funciona a Rotina e a Conta de um Bairro em Expansão"
 excerpt: "Comprar em loteamento novo equilibra custo menor de entrada com canteiros de obras. Entenda a infraestrutura, a vizinhança e a dinâmica do Jardim das Araras."
 description: "Análise técnica do Jardim das Araras em Indaiatuba: casas térreas em lotes de 150m², comércio de apoio no Campo Bonito, lago de lazer e checklist de compra."

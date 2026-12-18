@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Helvetia Polo Country em Indaiatuba: A Logística de Quem Precisa de Silêncio e Saída Rápida"
 excerpt: "Plantões e horários escolares exigem rotas sem semáforos. Entenda como os lotes amplos e o acesso à SP-075 no Helvetia Polo Country equilibram essa rotina."
 description: "Análise técnica do Helvetia Polo Country em Indaiatuba: isolamento acústico em lotes amplos, acesso rápido ao HAOC e escolas pela SP-075, e checklist."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Verticalização Controlada em Indaiatuba: Como o Limite de Altura Protege o Sol e o Valor da Sua Casa"
 excerpt: "O piso nobre você reforma; o prédio que tampa o sol da sua piscina, não. Entenda como o zoneamento de gabarito em Indaiatuba preserva a privacidade do seu lote."
 description: "Análise técnica da verticalização em Indaiatuba: limites de gabarito, cone de Viracopos, corredores de vento e checklist de proteção solar do imóvel."

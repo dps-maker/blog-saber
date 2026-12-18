@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Urbanismo e Valorização em Indaiatuba: Como o Desenho da Cidade Protege o Capital Imobiliário"
 excerpt: "Metro quadrado barato em bairro desordenado custa caro no longo prazo. Entenda como o Parque Ecológico, a segurança e a malha viária ancoram o valor em Indaiatuba."
 description: "Análise técnica da correlação entre planejamento urbano e valorização em Indaiatuba: o efeito do Parque Ecológico, malha viária da SP-075 e checklist de compra."

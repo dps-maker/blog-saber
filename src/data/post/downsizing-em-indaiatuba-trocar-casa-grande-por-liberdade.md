@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Downsizing em Indaiatuba: Quando Trocar a Casa Grande por Liberdade Faz Sentido na Prática"
 excerpt: "Manter quartos vazios e piscina ociosa consome energia e patrimônio. Entenda como o ajuste de metragem devolve tempo e liquidez em Indaiatuba."
 description: "Análise técnica sobre downsizing imobiliário em Indaiatuba: redução de custos de manutenção, apartamento versus casa térrea, acessibilidade e checklist de decisão."

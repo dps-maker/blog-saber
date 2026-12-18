@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-13
+author: "Imobiliária Saber"
 title: "Kitnet para Renda em Indaiatuba: O Que Avaliar Antes de Comprar"
 excerpt: "Entenda a dinâmica de locação de imóveis compactos em Indaiatuba, os trade-offs de gestão e o checklist essencial para evitar armadilhas de manutenção."
 description: "Guia prático sobre kitnets e studios em Indaiatuba: perfil de inquilino, riscos de condomínio, manutenção predial e o checklist para avaliar a compra."

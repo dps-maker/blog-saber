@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Reforma ou Decoração: O Que Realmente Valoriza o Imóvel em Indaiatuba?"
 excerpt: "Pintura nova acelera a venda, mas apenas a infraestrutura sólida sustenta o preço. Entenda a diferença entre liquidez rápida e valorização patrimonial real."
 description: "Descubra quando investir em reforma estrutural ou acabamento cosmético em Indaiatuba: análise de liquidez por bairro, logística de obras e checklist prático."
