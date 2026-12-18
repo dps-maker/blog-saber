@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Indaiatuba ou Sorocaba: Análise Técnica de Escala, Mobilidade e Uso do Tempo"
 excerpt: "Comparar apenas o valor do metro quadrado esconde a rotina do dia a dia. Entenda as diferenças entre a metrópole regional e o enclave de alta eficiência urbana."
 description: "Comparativo técnico entre Indaiatuba e Sorocaba: malha viária, eixos rodoviários (Castello vs. Santos Dumont), segurança e checklist para decidir onde morar."

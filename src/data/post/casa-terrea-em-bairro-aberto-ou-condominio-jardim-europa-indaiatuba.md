@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Casa Térrea em Bairro Aberto ou Condomínio? O Que Avaliar no Jardim Europa em Indaiatuba"
 excerpt: "A escolha entre morar na rua ou em loteamento fechado envolve taxas mensais, segurança e rotas viárias. Entenda a dinâmica do Jardim Europa."
 description: "Compare casa térrea em bairro aberto tradicional com condomínio fechado em Indaiatuba. Custos fixos, dinâmica do Jardim Europa e checklist de visita."

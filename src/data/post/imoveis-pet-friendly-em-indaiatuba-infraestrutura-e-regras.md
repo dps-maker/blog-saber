@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Imóveis Pet Friendly em Indaiatuba: O Que os Anúncios Não Contam Sobre Pisos, Fugas e Regimentos"
 excerpt: "Aceitar animais não significa estar preparado para eles. Entenda como pisos escorregadios, vãos de portão e regras condominiais afetam seu pet em Indaiatuba."
 description: "Guia técnico de imóveis pet friendly em Indaiatuba: tração de pisos, segurança perimetral contra fugas, restrições regimentais e checklist de vistoria."

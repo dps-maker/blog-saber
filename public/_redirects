@@ -1,2 +1,5 @@
 /sitemap.xml /sitemap-0.xml 200
 /sitemap-index.xml /sitemap-0.xml 200
+# Endereços antigos que o sitemap ainda apontava (auditoria de 2026-12-18)
+/blog/minha-casa-minha-vida-em-indaiatuba-o-que-mudou-na-pratica /blog/minha-casa-minha-vida-faixa-3-indaiatuba-credito-e-localizacao 301
+/blog/morar-em-itaici-indaiatuba-viver-bem-perto-da-natureza /blog/morar-em-itaici-indaiatuba-natureza-espaco-e-logistica 301

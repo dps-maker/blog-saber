@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Custo de Vida em Indaiatuba: Como Ler a Cidade Além do Valor do Aluguel"
 excerpt: "Economizar no metro quadrado e gastar horas no trânsito desequilibra a conta. Entenda como a geografia de Indaiatuba reorganiza o seu orçamento familiar."
 description: "Guia prático sobre o custo de vida em Indaiatuba: trade-offs entre moradia e transporte, rotina por perfil de morador e checklist para escolher seu endereço."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Bairros de Bolso em Indaiatuba: Como o Desenho de Ruas Sem Saída Cria Segurança Passiva sem Taxa de Condomínio"
 excerpt: "Nem todo bairro aberto funciona igual. Entenda como o urbanismo defensivo de ruas sem saída reduz o tráfego e protege a valorização do seu imóvel."
 description: "Descubra como ruas sem saída e bolsões em Indaiatuba geram segurança passiva, vigilância natural e valorização patrimonial sem custos de condomínio."

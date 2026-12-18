@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Acústica e Rotina no Jardim Primavera: O Que Avaliar Antes de Morar em Bairros Tradicionais de Indaiatuba"
 excerpt: "Bairros residenciais tradicionais não garantem silêncio automático para home office. Entenda a dinâmica acústica e urbana do Jardim Primavera."
 description: "Avaliação técnica do Jardim Primavera em Indaiatuba: análise de ruído diurno, comércio de apoio, recuos construtivos e checklist para home office."

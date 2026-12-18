@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "O Novo Fluxo Migratório em Indaiatuba: Como o Crescimento Urbano Transforma o Trânsito e o Valor do Imóvel"
 excerpt: "A cidade não é mais apenas refúgio de descanso. Entenda como a chegada de novas famílias da capital redesenha as vias e a valorização em Indaiatuba."
 description: "Análise da transformação urbana e do fluxo migratório em Indaiatuba: mobilidade pendular, microcentralidades nos bairros e checklist de compra de imóvel."

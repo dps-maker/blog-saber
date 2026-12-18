@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Casa de Rua ou Condomínio? A Conta do Espaço para Quem Tem Cães de Grande Porte em Indaiatuba"
 excerpt: "Quintal cimentado e regras restritivas geram atrito com pets grandes. Entenda como terrenos em bairros abertos mudam a rotina de quem tem animais em Indaiatuba."
 description: "Avaliação prática entre casa de rua e condomínio em Indaiatuba para tutores de cães de grande porte: recuos laterais, taxa de condomínio e checklist de visita."

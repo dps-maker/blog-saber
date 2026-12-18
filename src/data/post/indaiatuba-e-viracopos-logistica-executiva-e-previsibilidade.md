@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Indaiatuba e Viracopos: A Logística de Quem Compra Tempo e Elimina a Ansiedade Pré-Voo"
 excerpt: "Perder duas horas na Marginal para embarcar drena a semana. Entenda como o acesso desimpedido a Viracopos transforma Indaiatuba em um polo logístico executivo."
 description: "Análise técnica da logística executiva entre Indaiatuba e o Aeroporto de Viracopos: previsibilidade na SP-075, bairros estratégicos e checklist de mobilidade."

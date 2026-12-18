@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Apartamentos Compactos para Investimento no Centro de Indaiatuba: A Mecânica Entre Shortstay e Renda Tradicional"
 excerpt: "Comprar para morar ou locar exige entender custos de gestão e liquidez. Analisamos plantas flexíveis, shortstay e localização central em Indaiatuba."
 description: "Análise técnica de apartamentos compactos no Centro de Indaiatuba: modelos de shortstay, flexibilidade de plantas, conexão com a SP-075 e checklist de investimento."

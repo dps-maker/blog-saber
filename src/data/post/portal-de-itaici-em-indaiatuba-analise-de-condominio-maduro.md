@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Portal de Itaici em Indaiatuba: O Que Avaliar em um Condomínio Horizontal Maduro"
 excerpt: "Condomínios consolidados eliminam o canteiro de obras, mas exigem atenção à idade das casas e acessos. Entenda a dinâmica real do Portal de Itaici."
 description: "Análise técnica do condomínio Portal de Itaici em Indaiatuba: maturação de vizinhança, logística até a SP-075, perfil de lotes e checklist de visita."

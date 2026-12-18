@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Flipping em Indaiatuba: Como o Retrofit de Casas Antigas em Bairros Tradicionais Aumenta o ROI"
 excerpt: "Investir em imóveis novos na planta espreme a margem de lucro. Entenda a matemática de comprar casas desatualizadas nos bairros centrais de Indaiatuba."
 description: "Análise sobre flipping imobiliário e retrofit em Indaiatuba: potencial de lotes antigos, logística de bairros centrais e checklist de compra de ativos."

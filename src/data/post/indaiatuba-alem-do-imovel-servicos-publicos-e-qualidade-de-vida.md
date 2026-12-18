@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Indaiatuba Além do Imóvel: Como a Rede de Saúde, Educação e Parques Sustenta a Rotina Real"
 excerpt: "A casa perfeita perde o sentido se a logística de saúde e escola travar a rotina. Entenda como os serviços públicos descentralizados funcionam em Indaiatuba."
 description: "Guia prático da infraestrutura urbana de Indaiatuba: rede de saúde do HAOC à UPA, polos educacionais, o eixo do Parque Ecológico e checklist de conexão."

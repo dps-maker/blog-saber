@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Coberturas em Indaiatuba: O Que a Vista Panorâmica Não Mostra Sobre Impermeabilização e Pressão de Água"
 excerpt: "Comprar cobertura exige olhar para o telhado, não só para o terraço. Entenda os custos de impermeabilização, pressão hidráulica e insolação em Indaiatuba."
 description: "Manual técnico sobre coberturas em Indaiatuba: vida útil de manta asfáltica, pressurização de água, carga térmica, fração ideal e checklist de vistoria."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "O Efeito Viracopos em Indaiatuba: Como o Aeroporto Define o Ruído da Varanda e o Tempo de Viagem"
 excerpt: "Morar colado a um aeroporto internacional assusta quem busca silêncio. Entenda como o alinhamento das pistas e a SP-075 equilibram logística e conforto sonoro."
 description: "Análise técnica do impacto do Aeroporto de Viracopos em Indaiatuba: rotas de voo, tempo real até o terminal, mapa de ruído e checklist de vistoria acústica."

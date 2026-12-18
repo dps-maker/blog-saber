@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "A Física da Casa em Indaiatuba: Como a Orientação Solar e os Ventos Definem o Conforto e a Conta de Luz"
 excerpt: "Achar que face norte resolve tudo custa caro no verão. Entenda como o sol da tarde e os ventos locais afetam a temperatura, o mofo e a liquidez da casa."
 description: "Guia técnico sobre orientação solar e ventilação em Indaiatuba: diagnóstico das faces Leste, Norte, Oeste e Sul, conforto térmico e checklist de visita."

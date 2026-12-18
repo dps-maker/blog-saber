@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Casa em Condomínio e Escolas em Indaiatuba: A Conta do Trânsito na Escolha do Bairro"
 excerpt: "A distância até o colégio dita o humor e o tempo da família. Entenda como o raio escolar afeta a liquidez dos condomínios em Indaiatuba."
 description: "Análise logística da relação entre condomínios fechados e escolas em Indaiatuba: gargalos nas arteriais, impacto na liquidez e checklist de trajeto."

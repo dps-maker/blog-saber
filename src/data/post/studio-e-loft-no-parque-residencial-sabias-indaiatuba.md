@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Studio e Loft no Parque Residencial Sabiás: Logística Prática para Quem Trabalha Fora de Indaiatuba"
 excerpt: "Grandes metragens cobram tempo de gestão doméstica. Entenda por que a tipologia compacta no Parque Residencial Sabiás reduz atritos da rotina pendular."
 description: "Avaliação técnica de studios e lofts no Parque Residencial Sabiás em Indaiatuba: conceito lock-and-leave, conexão com a SP-075 e checklist de compra."

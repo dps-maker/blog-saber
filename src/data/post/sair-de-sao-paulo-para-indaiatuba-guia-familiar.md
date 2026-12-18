@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Sair de São Paulo para Indaiatuba: O Que a Troca de Apartamento por Casa Cobra da Família"
 excerpt: "Trocar o confinamento da capital por casa com quintal exige avaliar a rotina real. Entenda a dinâmica escolar, lazer e o modelo híbrido de trabalho."
 description: "Guia para famílias migrando de São Paulo para Indaiatuba: escolas, Parque Ecológico, deslocamento híbrido pela SP-075, trade-offs e checklist prático."

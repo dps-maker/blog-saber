@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Villaggio di Itaici: Como Pesar o Silêncio, o Microclima e o Acesso Regional em Indaiatuba"
 excerpt: "Viver cercado por mata traz conforto térmico e sossego, mas impõe rotina rodoviária. Entenda como o Villaggio di Itaici opera no dia a dia da família."
 description: "Análise do condomínio Villaggio di Itaici em Indaiatuba: microclima florestal, conexão com a SP-075 via Alameda Ezequiel Mantoanelli e checklist de visita."

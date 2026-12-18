@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Terreno de Ilha ou Muro em Condomínio? A Conta da Privacidade e Ruído em Indaiatuba"
 excerpt: "O dogma de que terreno de muro é sempre ruim ignora o atrito de múltiplos vizinhos na ilha. Entenda as forças acústicas e de liquidez em Indaiatuba."
 description: "Comparativo técnico entre lote de ilha e lote de muro em condomínios de Indaiatuba: acústica, privacidade visual, segurança perimetral e checklist de visita."

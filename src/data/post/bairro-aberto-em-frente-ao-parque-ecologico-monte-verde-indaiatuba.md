@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Bairro Aberto em Frente ao Parque Ecológico: A Conta Real do Monte Verde em Indaiatuba"
 excerpt: "Morar em frente ao Parque Ecológico sem taxa de condomínio atrai quem busca liberdade, mas exige checar ruído nos finais de semana e segurança individual."
 description: "Entenda a dinâmica de morar em bairro aberto planejado junto ao Parque Ecológico no Jardim Monte Verde, em Indaiatuba. Trade-offs, custos e checklist prático."

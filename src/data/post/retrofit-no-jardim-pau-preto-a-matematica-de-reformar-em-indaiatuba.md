@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Retrofit no Jardim Pau Preto: Como a Reforma Estrutural Transforma Casas Antigas em Ativos de Valor"
 excerpt: "Comprar casa antiga pelo valor do terreno para reformar exige precisão técnica. Entenda a matemática real do retrofit no Jardim Pau Preto, em Indaiatuba."
 description: "Análise técnica sobre retrofit residencial no Jardim Pau Preto em Indaiatuba: custo de reposição, infraestrutura invisível, regularização e checklist de compra."

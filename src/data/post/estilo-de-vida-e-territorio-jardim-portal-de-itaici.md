@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-17
+author: "Imobiliária Saber"
 title: "O Território Molda a Mente: A Geometria Invisível da Paz"
 excerpt: "Por que a busca moderna por equilíbrio fracassa quando insistimos em habitar ecossistemas projetados para o alerta contínuo."
 description: "Entenda a relação entre território, neurobiologia e segurança em Indaiatuba, com foco na tranquilidade do Jardim Portal de Itaici."

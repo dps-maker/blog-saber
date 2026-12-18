@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-25
+author: "Imobiliária Saber"
 title: "O Lugar Onde Vivemos Escolhe Quem Nos Tornamos"
 excerpt: "Por que a verdadeira paz não depende apenas de respirar fundo, mas do chão onde colocamos os pés todos os dias."
 description: "Descubra como o território molda nossa rotina, o valor do silêncio e o equilíbrio prático de viver no Jardins de Helvetia em Indaiatuba."

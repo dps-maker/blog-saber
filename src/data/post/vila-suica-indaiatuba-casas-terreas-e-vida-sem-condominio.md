@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Vila Suíça em Indaiatuba: A Vida Fora do Apartamento com Quintal Real e Perto do Parque"
 excerpt: "Criar os filhos confinados em varandas teladas esgota a família. Entenda como as casas térreas na Vila Suíça oferecem espaço de chão sem taxa de condomínio."
 description: "Análise técnica da Vila Suíça em Indaiatuba: casas térreas com quintal privativo, proximidade do Parque Ecológico, escolas bilíngues e checklist de compra."

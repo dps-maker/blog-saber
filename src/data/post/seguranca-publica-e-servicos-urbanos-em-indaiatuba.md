@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Segurança Pública e Infraestrutura de Bairro: Como a Gestão Urbana Afeta a Escolha do Imóvel em Indaiatuba"
 excerpt: "Viaturas nas ruas e serviços digitais mostram a eficiência da cidade. Entenda como a infraestrutura pública impacta a segurança e a rotina do seu bairro."
 description: "Avalie como o patrulhamento da Guarda Civil, as mudanças viárias e o suporte de saúde municipal influenciam a decisão de moradia em Indaiatuba."

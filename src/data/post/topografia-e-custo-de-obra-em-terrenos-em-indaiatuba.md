@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Topografia e Custo de Obra: Por Que o Terreno Mais Barato Pode Ser o Mais Caro em Indaiatuba"
 excerpt: "O desconto na compra da terra costuma virar gasto com arrimo e fundações. Entenda a matemática oculta da topografia antes de construir em Indaiatuba."
 description: "Análise técnica sobre topografia e custo de fundação em terrenos de Indaiatuba: declive, movimentação de terra, muros de contenção e checklist de compra."

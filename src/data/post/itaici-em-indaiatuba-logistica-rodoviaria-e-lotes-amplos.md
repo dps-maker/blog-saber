@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Itaici em Indaiatuba: A Lógica de Quem Troca o Centro Urbano por Silêncio e Saída Rápida para a SP-075"
 excerpt: "O morador local acha longe; quem viaja para a capital vê vantagem logística. Entenda o equilíbrio entre terrenos amplos, serviços e tráfego em Itaici."
 description: "Análise técnica do bairro Itaici em Indaiatuba: corredor da Estanislau do Amaral, acesso à SP-075, condomínios horizontais e checklist de localização."

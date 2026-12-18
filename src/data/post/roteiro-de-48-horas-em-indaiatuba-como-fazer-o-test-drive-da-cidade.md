@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Roteiro de 48 Horas em Indaiatuba: Como Fazer o Test-Drive Real Antes de Mudar"
 excerpt: "Visitar imóveis não basta para decidir uma mudança de vida. Veja como testar a logística, o lazer e a autonomia de serviços de Indaiatuba em um final de semana."
 description: "Roteiro prático de 48 horas para avaliar Indaiatuba antes de comprar imóvel: teste de estresse do trânsito de lazer, gastronomia, segurança noturna e checklist."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Terreno de Esquina em Indaiatuba: A Matemática Oculta dos Recuos Duplos e Custos de Perímetro"
 excerpt: "Comprar lote de esquina parece garantia de imponência, mas recuos obrigatórios reduzem a área útil. Entenda as contas reais antes de fechar negócio."
 description: "Análise técnica de lotes de esquina em Indaiatuba: recuos duplos, perda de mancha construtiva, custos de muro, privacidade e checklist de compra."

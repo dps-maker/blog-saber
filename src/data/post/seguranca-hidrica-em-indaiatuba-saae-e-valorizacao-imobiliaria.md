@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Segurança Hídrica em Indaiatuba: Como o Planejamento do SAAE e a Barragem Blindam o Valor do Imóvel"
 excerpt: "A casa mais bonita perde a habitabilidade quando falta água na torneira. Entenda como a autonomia da Barragem do Capivari-Mirim protege o patrimônio em Indaiatuba."
 description: "Análise técnica da segurança hídrica em Indaiatuba: atuação do SAAE, Barragem do Capivari-Mirim, autonomia frente ao Cantareira e checklist de infraestrutura."

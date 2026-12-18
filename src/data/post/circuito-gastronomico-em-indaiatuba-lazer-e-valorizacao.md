@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "O Circuito Gastronômico em Indaiatuba: Como o Lazer Noturno Define o Preço e o Silêncio da Sua Rua"
 excerpt: "Restaurante perto de casa valoriza o metro quadrado, mas pode lotar sua calçada. Entenda a distância ideal dos eixos gastronômicos em Indaiatuba."
 description: "Análise sobre polos gastronômicos em Indaiatuba: impacto na Avenida Presidente Kennedy e Itaici, zonas de ruído versus caminhabilidade e checklist de visita."

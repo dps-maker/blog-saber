@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Apartamentos Compactos em Indaiatuba: A Mecânica Financeira e Urbana do Smart Living"
 excerpt: "Casas grandes trazem altos custos fixos de manutenção. Entenda como plantas compactas e a infraestrutura pública de Indaiatuba alteram a conta da moradia."
 description: "Análise técnica de apartamentos compactos em Indaiatuba: trade-offs entre aluguel e aquisição, uso do Parque Ecológico como extensão e checklist de vistoria."

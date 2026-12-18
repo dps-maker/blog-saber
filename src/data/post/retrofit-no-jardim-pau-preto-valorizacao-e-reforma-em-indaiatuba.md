@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Retrofit no Jardim Pau Preto: Como Modernizar Imóveis Antigos com Lucro e Liquidez em Indaiatuba"
 excerpt: "Pagar apenas pelo terreno e herdar uma estrutura sólida viabiliza o retrofit. Veja o cálculo de reforma, infraestrutura e regularização no Pau Preto."
 description: "Guia prático sobre retrofit residencial no Jardim Pau Preto em Indaiatuba: custo de reposição, infraestrutura oculta, vida a pé e checklist técnico."

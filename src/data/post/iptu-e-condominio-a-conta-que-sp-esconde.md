@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "IPTU e Condomínio: A Matemática Oculta dos Custos Fixos na Migração de SP para Indaiatuba"
 excerpt: "Comprar o metro quadrado é só o começo; o custo mensal de manter a casa drena o orçamento. Compare a lógica de condomínio e IPTU entre a capital e o interior."
 description: "Análise técnica dos custos fixos (OpEx) entre São Paulo e Indaiatuba: folha de pagamento predial, diluição em condomínios horizontais e checklist de despesas."

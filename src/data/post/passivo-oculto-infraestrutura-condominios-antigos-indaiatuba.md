@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Condomínios Tradicionais em Indaiatuba: O Passivo Oculto de Infraestrutura Sob o Asfalto"
 excerpt: "Árvores frondosas encantam na visita, mas tubulações antigas e asfalto fadigado trazem rateios extras pesados. Saiba auditar condomínios consolidados."
 description: "Análise técnica do ciclo de vida de infraestrutura em condomínios antigos de Indaiatuba: fadiga asfáltica, redes hidráulicas, fundo de reserva e checklist."

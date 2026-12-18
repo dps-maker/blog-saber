@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Bairro Cidade Nova em Indaiatuba: Por Que Terrenos Consolidados Superam Promessas de Expansão"
 excerpt: "Lançamentos periféricos cobram taxa de condomínio e prometem serviços futuros. Entenda por que a escassez de solo no Cidade Nova protege seu capital."
 description: "Análise técnica sobre terrenos no bairro Cidade Nova em Indaiatuba: solo maduro, zero taxa de condomínio, renovação imobiliária e checklist de compra."

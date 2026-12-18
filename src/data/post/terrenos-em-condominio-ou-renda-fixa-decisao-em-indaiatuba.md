@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Terrenos em Condomínio ou Renda Fixa? A Lógica de Alocação Patrimonial em Indaiatuba"
 excerpt: "A liquidez imediata da renda fixa esconde a perda do ganho real frente a ativos escassos. Veja como avaliar terrenos em condomínio em Indaiatuba."
 description: "Análise comparativa entre liquidez financeira e terra nua em condomínio fechado em Indaiatuba: escassez de solo, custos de carregamento e checklist."

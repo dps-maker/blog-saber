@@ -19,7 +19,7 @@ import { readingTimeRemarkPlugin, responsiveTablesRehypePlugin } from './src/uti
 const copySitemapToBlog = () => ({
   name: 'copy-sitemap-to-blog',
   hooks: {
-    'astro:build:done': async ({ dir }) => {
+    'astro:build:done': async ({ dir }: { dir: URL }) => {
       const targetDir = fileURLToPath(dir);
       const blogSubDir = path.join(targetDir, 'blog');
 
@@ -40,10 +40,7 @@ const copySitemapToBlog = () => ({
       // Copia e ajusta o sitemap-index caso seja chamado
       if (fs.existsSync(sitemapIndex)) {
         let indexXml = fs.readFileSync(sitemapIndex, 'utf-8');
-        indexXml = indexXml.replace(
-          'https://saber.imb.br/sitemap-0.xml',
-          'https://saber.imb.br/blog/sitemap-0.xml'
-        );
+        indexXml = indexXml.replace('https://saber.imb.br/sitemap-0.xml', 'https://saber.imb.br/blog/sitemap-0.xml');
         fs.writeFileSync(path.join(blogSubDir, 'sitemap-index.xml'), indexXml, 'utf-8');
       }
 
@@ -56,6 +53,16 @@ const copySitemapToBlog = () => ({
 });
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+// Data real de cada artigo, lida do frontmatter, para o lastmod do sitemap.
+// Sem isso o sitemap não dizia ao Google quando nada foi publicado.
+const datasDosPosts = new Map<string, string>();
+for (const arquivo of fs.readdirSync(path.resolve(__dirname, './src/data/post'))) {
+  if (!arquivo.endsWith('.md') && !arquivo.endsWith('.mdx')) continue;
+  const texto = fs.readFileSync(path.resolve(__dirname, './src/data/post', arquivo), 'utf-8');
+  const data = texto.match(/^publishDate:\s*"?([0-9]{4}-[0-9]{2}-[0-9]{2})/m)?.[1];
+  if (data) datasDosPosts.set(arquivo.replace(/\.mdx?$/, ''), data);
+}
 
 const hasExternalScripts = false;
 const whenExternalScripts = (items: (() => AstroIntegration) | (() => AstroIntegration)[] = []) =>
@@ -84,6 +91,11 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => page.startsWith('https://saber.imb.br/blog'),
+      serialize: (item) => {
+        const slug = new URL(item.url).pathname.replace(/^\/blog\//, '').replace(/\/$/, '');
+        const data = datasDosPosts.get(slug);
+        return data ? { ...item, lastmod: new Date(`${data}T00:00:00Z`).toISOString() } : item;
+      },
     }),
     mdx(),
     icon({

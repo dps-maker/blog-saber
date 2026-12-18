@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-16
+author: "Imobiliária Saber"
 title: "Manutenção Inteligente em Indaiatuba: Como a Terra Roxa e o Sol Forte Definem a Liquidez da Sua Casa"
 excerpt: "Pisos brilhantes e jardins complexos viram escravidão no interior. Entenda como materiais adequados ao solo e clima de Indaiatuba blindam o valor da casa."
 description: "Análise técnica de manutenção residencial em Indaiatuba: impacto da poeira de terra roxa, insolação, esquadrias de PVC e alumínio e checklist de vistoria."

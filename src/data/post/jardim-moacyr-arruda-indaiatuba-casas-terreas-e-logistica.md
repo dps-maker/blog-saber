@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-14
+author: "Imobiliária Saber"
 title: "Jardim Moacyr Arruda em Indaiatuba: A Lógica da Casa Térrea com Três Suítes Perto do Centro"
 excerpt: "Bairros novos e distantes cobram tempo na estrada. Entenda por que a topografia e a logística central do Moacyr Arruda atraem quem busca casas térreas."
 description: "Análise sobre o Jardim Moacyr Arruda em Indaiatuba: casas térreas de três suítes, proximidade com hospitais e eixos industriais, e checklist de visita."

@@ -1,4 +1,6 @@
 ---
+publishDate: 2026-09-15
+author: "Imobiliária Saber"
 title: "Densidade ou Sufocamento? A Matemática da Respirabilidade Urbana em Indaiatuba"
 excerpt: "Dois bairros com lotes do mesmo tamanho podem ter sensações opostas. Entenda como a Taxa de Ocupação dita ventilação, vagas na calçada e privacidade."
 description: "Análise técnica sobre taxa de ocupação e adensamento em Indaiatuba: recuos obrigatórios, saturação de calçadas, conforto acústico e checklist de zoneamento."
