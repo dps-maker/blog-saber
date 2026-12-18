@@ -94,5 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra de um imóvel em Indaiatuba, inclua a rotina do seu cão na matemática financeira. Bairros abertos maduros e bem posicionados — especialmente aqueles próximos ao Parque Ecológico e aos eixos centrais de serviços — combinam terrenos generosos a um custo de carregamento livre de taxas associativas, garantindo o espaço físico que animais grandes necessitam e preservando a tranquilidade da rotina familiar.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

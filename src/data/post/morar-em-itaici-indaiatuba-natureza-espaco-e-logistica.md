@@ -95,5 +95,3 @@ tags:
 <h2>Consequência para a escolha do seu imóvel</h2>
 
 <p>Ao avaliar residências em Itaici, priorize projetos com plantas inteligentes, boa orientação solar e quintais planejados para convivência sem excesso de equipamentos privativos que disputam seu tempo livre. Entender a malha de acesso à cidade e às rodovias permite escolher o condomínio exato que entrega o verde que você deseja sem impor o atrito logístico que você quer evitar.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

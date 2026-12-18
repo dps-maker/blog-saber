@@ -94,5 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar sua mudança para Indaiatuba, trate a segurança como um ativo de saúde mental e não apenas como um custo financeiro. Condomínios fechados estruturados e bairros com traçado viário inteligente, integrados à rede de inteligência do município, oferecem uma rotina sem o desgaste do alerta constante, garantindo que o seu retorno para casa seja marcado pelo descanso pleno e pela autonomia que a sua família merece.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

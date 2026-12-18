@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao prospectar imóveis no Jardim Pau Preto e bairros tradicionais de Indaiatuba, analise o potencial de reforma por trás das paredes fora de moda. Edificações com estrutura saudável e boa insolação representam a rota mais segura para morar em lotes amplos no centro da cidade, unindo a conveniência da vida a pé com a solidez patrimonial de uma residência renovada com padrões modernos.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

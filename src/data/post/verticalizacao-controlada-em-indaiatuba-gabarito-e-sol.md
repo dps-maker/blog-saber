@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar alternativas de moradia em Indaiatuba, trate a legislação de uso do solo com o mesmo rigor técnico dedicado ao projeto arquitetônico. Imóveis localizados em setores com verticalização controlada e limites estritos de gabarito asseguram ventilação natural abundante, protegem o sol da sua piscina e blindam o patrimônio contra desvalorizações súbitas, transformando o privilégio do céu aberto em um ativo perene de qualidade de vida para a sua família.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

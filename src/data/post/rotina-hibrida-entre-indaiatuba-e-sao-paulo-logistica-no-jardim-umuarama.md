@@ -66,7 +66,3 @@ tags:
 <p>Para quem divide os dias da semana entre entregas corporativas em São Paulo e dias de foco em casa, avaliar plantas que ofereçam isolamento acústico adequado para home office e quintal privativo sem o custo inflacionado de manutenção de um condomínio clube pode ser o divisor de águas da decisão.</p>
 
 <p>Se o Jardim Umuarama está no seu radar, comece pelo mapa viário. Percorra as vias secundárias, teste a saída para a rodovia no horário real e analise como a arquitetura do imóvel atende às horas em que você estará produzindo em silêncio.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

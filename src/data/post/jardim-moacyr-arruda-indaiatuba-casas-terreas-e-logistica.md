@@ -95,5 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra de uma casa térrea em Indaiatuba, coloque o tempo de deslocamento no mesmo patamar de importância da área construída. Imóveis com três suítes no Jardim Moacyr Arruda aliam a comodidade da circulação em nível único à proximidade com a rede médica, educacional e comercial da cidade, constituindo um ativo sólido que atende com conforto às demandas presentes e preserva liquidez patrimonial a longo prazo.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

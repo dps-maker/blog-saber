@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao analisar opções no Jardim Pau Preto e bairros tradicionais de Indaiatuba, enxergue o imóvel além do acabamento visual obsoleto. Residências com fundações firmes e terrenos amplos e planos oferecem o caminho mais inteligente para viver bem no coração da cidade, garantindo o conforto da vida a pé aliado ao desempenho técnico e valor patrimonial de uma casa totalmente renovada.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

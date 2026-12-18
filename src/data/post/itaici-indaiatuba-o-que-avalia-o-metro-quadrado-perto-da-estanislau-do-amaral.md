@@ -93,5 +93,3 @@ tags:
 <h2>Consequência para a sua escolha em Indaiatuba</h2>
 
 <p>Ao pesquisar opções em Itaici, defina se a prioridade da família é o refúgio campestre ou a conveniência funcional. Imóveis com acesso rápido à Avenida Cel. Antônio Estanislau do Amaral equilibram a rotina de quem precisa de serviços à mão, enquanto regiões mais afastadas atendem a quem prioriza área verde e não se importa com a dependência permanente do carro.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

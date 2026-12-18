@@ -94,7 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao procurar um imóvel fora de condomínio fechado em Indaiatuba, trate o urbanismo de vizinhança como parte indissociável do patrimônio. Ruas organizadas ao redor de micro-praças ativas e bem cuidadas preservam a circulação social saudável, garantem ventilação permanente para a casa e sustentam uma liquidez de mercado resiliente, oferecendo o verdadeiro equilíbrio entre a liberdade da rua aberta e o aconchego de uma comunidade participativa.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

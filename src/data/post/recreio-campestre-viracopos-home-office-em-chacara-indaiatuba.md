@@ -93,7 +93,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao avaliar chácaras no Recreio Campestre Viracopos ou em bolsões campestres de Indaiatuba, trate a logística de suprimentos e o suporte de telecomunicações como itens de fundação da casa. Propriedades que oferecem boa infraestrutura de internet e acessos viários transitáveis garantem um ambiente de concentração superior para o trabalho intelectual, preservando o sossego da vida no campo sem desconectar você das demandas essenciais da cidade.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

@@ -93,7 +93,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao comparar opções de moradia em Indaiatuba, analise a densidade da quadra com a mesma atenção dedicada ao acabamento da construção. Imóveis inseridos em zonas com taxas de ocupação controladas e recuos obrigatórios preservam a ventilação natural, asseguram a privacidade da família e garantem uma valorização sólida e duradoura, onde o sossego da casa não fica à mercê do adensamento desordenado.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

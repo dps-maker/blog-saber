@@ -97,7 +97,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar alternativas de moradia em Indaiatuba, trate a segurança e a saúde dos animais de estimação como critérios determinantes de escolha. Imóveis dotados de pisos antiderrapantes, quintais privativos com solo permeável e inseridos em condomínios com regulamentos claros preservam o patrimônio da família contra reformas corretivas imediatas e garantem uma rotina leve e segura para todos os moradores da casa.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

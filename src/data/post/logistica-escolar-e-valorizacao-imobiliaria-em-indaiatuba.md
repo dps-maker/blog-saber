@@ -90,7 +90,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao comparar imóveis na Cidade Nova, no entorno do Parque Ecológico ou em bairros adjacentes, avalie a planta com base na rotina da casa. Uma localização bem resolvida em relação à rede de ensino protege o patrimônio contra desvalorização, reduz o desgaste diário do transporte e assegura que a escolha da residência continue funcional durante toda a fase de crescimento dos filhos.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

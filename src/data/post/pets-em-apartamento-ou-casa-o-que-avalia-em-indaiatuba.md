@@ -99,7 +99,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar seu próximo endereço em Indaiatuba, trate as necessidades do animal como parte do projeto funcional da residência. Apartamentos bem localizados próximos a eixos verdes devolvem qualidade de vida por meio de passeios estimulantes, enquanto casas térreas com quintais bem setorizados facilitam a higiene doméstica. Escolha o imóvel que converse com a sua real disposição diária para cuidar, assegurando um ambiente saudável para o animal e paz de espírito para toda a família.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

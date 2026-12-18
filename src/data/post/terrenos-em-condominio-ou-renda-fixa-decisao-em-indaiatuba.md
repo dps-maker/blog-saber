@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão patrimonial</h2>
 
 <p>Ao analisar a alocação do seu capital em Indaiatuba, combine a segurança da liquidez financeira com a consistência de ativos físicos bem ancorados. Terrenos situados em condomínios maduros próximos a eixos de saúde, educação e lazer garantem uma defesa estrutural contra a corrosão monetária, funcionando como uma base segura tanto para erguer a casa da família quanto para consolidar patrimônio em um dos municípios mais dinâmicos do estado.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

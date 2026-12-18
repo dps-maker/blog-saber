@@ -93,5 +93,3 @@ tags:
 <h2>Consequência para a sua decisão de moradia</h2>
 
 <p>Ao procurar imóveis em Indaiatuba com o objetivo de equilibrar trabalho técnico e descanso, coloque a logística diária como critério de corte. Condomínios e bairros posicionados ao longo do eixo central reduzem o atrito dos deslocamentos repetitivos e garantem que o tempo livre seja aproveitado exatamente onde ele deve ser: com a sua família e na recuperação da sua energia.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

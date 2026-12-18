@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao comparar opções de lotes em loteamentos abertos ou condomínios de Indaiatuba, avalie o custo global da obra e não apenas o valor do metro quadrado de tabela. Terrenos planos ou com inclinações suaves garantem previsibilidade financeira, liberam recursos para os acabamentos visíveis da casa e asseguram um cronograma de execução sem paralisações provocadas por surpresas geológicas.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

@@ -100,5 +100,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar residências em Indaiatuba para os próximos dez anos, alinhe a localização com a fase de desenvolvimento da família. Condomínios e bairros integrados aos eixos viários e de lazer garantem a independência dos filhos e devolvem as noites de descanso aos pais, enquanto residenciais isolados entregam privacidade extrema ao custo de uma dependência veicular permanente.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

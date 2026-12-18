@@ -94,7 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra de um imóvel em Indaiatuba, pese as reais necessidades da dinâmica familiar e dos animais sob sua responsabilidade. Casas sólidas em bairros abertos consolidados, com quintais generosos e conexão imediata aos eixos do HAOC, do Hospital Santa Ignês e de clínicas veterinárias completas, entregam liberdade de rotina, eliminam conflitos regimentais e garantem liquidez patrimonial sustentada pela demanda permanente por terrenos bem localizados no coração da cidade.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

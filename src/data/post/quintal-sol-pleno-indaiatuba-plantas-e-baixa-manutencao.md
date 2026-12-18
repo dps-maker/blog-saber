@@ -110,7 +110,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a área externa de uma residência em Indaiatuba, trate o paisagismo como um investimento de capital que protege a infraestrutura da casa. Um quintal bem resolvido com espécies de baixa manutenção e drenagem eficiente reduz a temperatura interna das salas, preserva o aspecto limpo da área gourmet e garante que o imóvel esteja sempre visualmente valorizado para receber amigos ou futuros compradores, sem que isso custe suas horas de descanso.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

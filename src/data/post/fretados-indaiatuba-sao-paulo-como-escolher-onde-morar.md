@@ -97,5 +97,3 @@ tags:
 <p>A localização do imóvel em Indaiatuba deve conversar diretamente com a sua dinâmica pendular. Quem precisa viajar frequentemente para a capital encontra maior eficiência em bairros posicionados ao longo de eixos conectores e avenidas com trajeto consolidado de fretados ou saídas diretas para a SP-075.</p>
 
 <p>Por outro lado, morar em condomínios muito profundos ou isolados pode somar até vinte minutos apenas para alcançar a rodovia ou o ponto de ônibus. Escolher a planta certa começa por garantir que a sua rotina de ida e volta não anule a tranquilidade que você veio buscar no interior.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

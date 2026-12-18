@@ -97,7 +97,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar sua moradia em Indaiatuba, equilibre o desejo de segurança com a necessidade de autonomia e espaço real. A Vila Suíça destaca-se como um endereço consolidado onde casas térreas amplas entregam quintal privativo, ausência de boletos condominiais e conexão direta com os melhores eixos de lazer e educação da cidade, oferecendo um porto seguro e funcional para o crescimento dos seus filhos.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

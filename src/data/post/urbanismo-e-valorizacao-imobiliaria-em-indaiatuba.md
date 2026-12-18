@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao analisar imóveis em Indaiatuba, trate o urbanismo como o principal balizador do seu investimento. Propriedades situadas no raio de influência do Parque Ecológico, com rotas desimpedidas para a SP-075 e vizinhanças consolidadas de serviços, asseguram autonomia na rotina diária e liquidez perene de mercado, convertendo a moradia em um ativo seguro e valorizado para as próximas décadas.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

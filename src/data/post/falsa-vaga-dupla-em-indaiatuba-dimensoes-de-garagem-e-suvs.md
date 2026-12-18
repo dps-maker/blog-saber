@@ -95,7 +95,3 @@ tags:
 <p>Durante a primeira visita, o acabamento da cozinha gourmet e a iluminação da sala atraem a maior parte da atenção do comprador. No entanto, no momento de uma revenda futura, a funcionalidade do dia a dia assume papel decisivo na avaliação do segundo proprietário.</p>
 
 <p>Imóveis que preservam testadas mais largas, recuos frontais generosos e vãos de garagem desobstruídos mantêm liquidez superior ao longo do tempo. Priorizar um projeto com dimensões generosas para veículos protege seu patrimônio de reformas complexas de fachada e elimina o estresse matinal na saída da garagem.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

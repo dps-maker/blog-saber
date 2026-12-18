@@ -94,7 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao filtrar sobrados em condomínios fechados ou bairros abertos de Indaiatuba, encare a planta baixa sob a perspectiva da permanência de longo prazo. Imóveis que oferecem uma suíte no térreo ou escritório reversível com banheiro completo asseguram proteção patrimonial superior, atraem a maior base possível de compradores qualificados e garantem que a sua casa continue sendo um refúgio acolhedor em todas as fases da sua vida.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

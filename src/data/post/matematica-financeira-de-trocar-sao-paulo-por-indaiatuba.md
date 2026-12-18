@@ -94,5 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a transição patrimonial entre a capital e Indaiatuba, encare a mudança com critério contábil e logístico. Imóveis com plantas funcionais, situados próximos a eixos estruturados como o Parque Ecológico ou com saídas diretas para a SP-075, sustentam liquidez constante e protegem o capital da família, oferecendo a solidez de uma infraestrutura madura com a tranquilidade operacional do interior.</p>
-
-<div><script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script></div>

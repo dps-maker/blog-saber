@@ -100,7 +100,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao decidir onde fixar suas raízes e alocar seu patrimônio no interior de São Paulo, trate a mobilidade urbana como o principal divisor de águas da rotina. Se a sua prioridade familiar for a autossuficiência de uma metrópole com ampla variedade de comércio e universidades locais, Sorocaba entrega excelente volume construtivo por metro quadrado; se o seu foco for a previsibilidade logística, segurança perimetral contínua e a capacidade de cruzar a cidade com rapidez sem abrir mão de conexões globais por Viracopos, Indaiatuba posiciona-se como o ativo certo para preservar a sua qualidade de vida e a liquidez do seu investimento no longo prazo.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

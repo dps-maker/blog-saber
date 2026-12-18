@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar sua entrada no mercado residencial de Indaiatuba, priorize a segurança patrimonial e a liquidez sobre impulsos de status. Studios modernos situados próximos aos eixos de serviços e vias coletoras garantem um início previsível, oferecendo moradia funcional no curto prazo e sustentando um ativo versátil e disputado para impulsionar suas conquistas futuras.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

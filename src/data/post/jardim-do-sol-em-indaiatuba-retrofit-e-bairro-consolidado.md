@@ -90,7 +90,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra de uma residência em Indaiatuba, trate a maturidade do bairro como um fator de contenção de risco. Imóveis com plantas amplas no Jardim do Sol oferecem um terreno difícil de encontrar nos novos loteamentos da cidade, permitindo que uma atualização técnica e estética transforme uma construção antiga em uma residência espaçosa, funcional e livre de custos condominiais recorrentes.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

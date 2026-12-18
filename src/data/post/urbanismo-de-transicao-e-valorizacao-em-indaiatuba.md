@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao analisar opções de moradia em Indaiatuba, trate a logística visual com o mesmo rigor contábil com que avalia a metragem privativa. Imóveis servidos por eixos integrados à malha verde, como os prolongamentos do Parque Ecológico ou avenidas planejadas com canteiro arborizado, protegem a valorização do patrimônio e garantem que o simples ato de voltar para casa após um dia de trabalho seja um intervalo diário de descanso e satisfação.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

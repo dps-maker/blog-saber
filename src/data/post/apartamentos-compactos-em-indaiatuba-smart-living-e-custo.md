@@ -95,7 +95,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao pesquisar alternativas de moradia em Indaiatuba, trate a metragem quadrada como uma decisão estritamente funcional. Plantas compactas situadas em eixos com alta densidade de serviços, próximas ao Parque Ecológico e com transporte facilitado entregam um custo de manutenção reduzido, sustentam alta demanda de locação para profissionais solteiros e garantem que o seu capital trabalhe a favor da sua estabilidade financeira de longo prazo.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

@@ -94,7 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao procurar imóveis em bairros abertos consolidados de Indaiatuba, analise o traçado do mapa antes de se prender aos acabamentos da residência. Casas posicionadas em ruas sem saída e bolsões planejados garantem silêncio contínuo, preservam o convívio seguro na calçada e asseguram liquidez de revenda sustentada pela escassez de terrenos com essa conformação geométrica na cidade.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

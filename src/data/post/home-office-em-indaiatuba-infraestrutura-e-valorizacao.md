@@ -94,7 +94,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao analisar plantas residenciais em condomínios fechados ou bairros abertos consolidados de Indaiatuba, trate o espaço de escritório como uma instalação técnica indispensável. Casas com plantas inteligentes que oferecem suítes ou dormitórios flexíveis no térreo, protegidos do barulho da rua e com redes estruturadas, atendem às exigências do modelo de trabalho moderno, preservam a saúde da rotina doméstica e garantem liquidez superior na hora de negociar o imóvel no mercado local.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

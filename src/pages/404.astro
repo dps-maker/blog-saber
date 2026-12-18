@@ -1,5 +1,6 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
+import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
 import { fetchPosts } from '~/utils/blog';
 import { getFormattedDate } from '~/utils/utils';
 
@@ -51,10 +52,6 @@ const whatsapp =
         }
       </ul>
     </div>
-
-    {/* Mesmo formulário Kit que já existe no fim dos artigos. */}
-    <div class="mt-14">
-      <script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js" is:inline></script>
-    </div>
+    <CaptacaoEmail />
   </section>
 </Layout>

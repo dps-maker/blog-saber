@@ -14,7 +14,11 @@ import compress from 'astro-compress';
 import type { AstroIntegration } from 'astro';
 
 import astrowind from './vendor/integration';
-import { readingTimeRemarkPlugin, responsiveTablesRehypePlugin } from './src/utils/frontmatter';
+import {
+  captacaoMeioRehypePlugin,
+  readingTimeRemarkPlugin,
+  responsiveTablesRehypePlugin,
+} from './src/utils/frontmatter';
 
 const copySitemapToBlog = () => ({
   name: 'copy-sitemap-to-blog',
@@ -150,7 +154,7 @@ export default defineConfig({
   markdown: {
     processor: unified({
       remarkPlugins: [readingTimeRemarkPlugin],
-      rehypePlugins: [responsiveTablesRehypePlugin],
+      rehypePlugins: [responsiveTablesRehypePlugin, captacaoMeioRehypePlugin],
     }),
     shikiConfig: {
       themes: { light: 'github-light', dark: 'github-dark' },

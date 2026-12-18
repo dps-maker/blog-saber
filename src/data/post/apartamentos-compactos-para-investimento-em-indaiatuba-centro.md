@@ -97,7 +97,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao analisar alternativas de compra no Centro de Indaiatuba, trate a flexibilidade construtiva e a conectividade viária como atributos fundamentais de liquidez. Empreendimentos contemporâneos com plantas inteligentes, áreas comuns focadas no topo do edifício e suporte a novos formatos de locação protegem o capital contra a vacância e asseguram adaptação contínua às exigências do mercado regional ao longo das próximas décadas.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

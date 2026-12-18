@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a aquisição de um imóvel em Indaiatuba, trate a assessoria imobiliária como uma auditoria patrimonial indispensável. Contar com profissionais que aplicam protocolos consistentes de due diligence, orientam propostas com base no mercado real e garantem a higidez documental assegura que a mudança para a cidade seja marcada pela valorização patrimonial e pelo sossego familiar, livre de surpresas contratuais e passivos ocultos.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

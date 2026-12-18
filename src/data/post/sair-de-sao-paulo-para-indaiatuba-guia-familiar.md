@@ -93,7 +93,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a transição para Indaiatuba, trate a planta da residência e o posicionamento do condomínio como uma engrenagem única. Casas funcionais de três dormitórios com quintais integrados e acesso rápido aos eixos de ensino e lazer garantem uma adaptação suave para as crianças, devolvendo tempo de convivência diário aos pais e consolidando um patrimônio seguro para o futuro da família.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

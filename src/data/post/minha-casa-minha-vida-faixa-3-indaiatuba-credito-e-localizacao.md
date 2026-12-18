@@ -111,6 +111,5 @@ tags:
 
 <p>Ao pesquisar apartamentos ou casas em Indaiatuba, entenda que o primeiro imóvel não precisa ser a moradia definitiva da sua vida. Escolher uma unidade com prestação compatível com a renda, bem localizada em relação aos eixos viários e com liquidez reconhecida no mercado local é o caminho mais seguro para consolidar patrimônio e preservar sua flexibilidade no longo prazo.</p>
 
-<div style="text-align:center; margin: 40px 0;"> 
- <script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
+<div style="text-align:center; margin: 40px 0;">
 </div>

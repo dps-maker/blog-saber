@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar um retrofit no Jardim Esplanada, encare a reforma sob a ótica da utilidade diária do futuro comprador. Residências com ambientes sociais integrados, fachadas limpas e instalações elétricas e hidráulicas totalmente revisadas sustentam avaliações elevadas no mercado de Indaiatuba, entregando liquidez acelerada e retorno financeiro consistente sem o risco de desperdício em luxos desnecessários.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

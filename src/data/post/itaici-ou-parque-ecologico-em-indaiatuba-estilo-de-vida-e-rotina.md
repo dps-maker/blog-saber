@@ -96,7 +96,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao planejar a compra do seu imóvel em Indaiatuba, encare o bairro como o molde da sua rotina diária. Se o seu momento familiar prioriza a infância com espaço de terra livre, lazer privativo generoso e deslocamento ágil pela SP-075, Itaici é a escolha estrutural sólida; se a sua prioridade for a autonomia dos filhos, a facilidade de resolver compromissos a pé e o acesso imediato ao maior polo de convivência pública da cidade, o eixo do Parque Ecológico garante conveniência perene e máxima liquidez patrimonial ao longo do tempo.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

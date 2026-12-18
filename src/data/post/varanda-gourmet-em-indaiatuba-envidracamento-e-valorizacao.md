@@ -98,7 +98,3 @@ tags:
 <h2>Consequência para a sua decisão imobiliária</h2>
 
 <p>Ao analisar imóveis residenciais em Indaiatuba, trate a varanda gourmet como um componente central de liquidez e bem-estar. Unidades que já contam com fechamento em vidro certificado, cortinas solares e marcenaria protegida eliminam intervenções imediatas e aceleram a revenda, garantindo que o espaço de convivência da família funcione plenamente em todas as estações do ano.</p>
-
-<div>
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
-</div>

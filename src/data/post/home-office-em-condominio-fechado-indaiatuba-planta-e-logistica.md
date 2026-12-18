@@ -97,5 +97,3 @@ tags:
 <h2>Consequência para a escolha do seu imóvel</h2>
 
 <p>Ao pesquisar condomínios fechados em Indaiatuba com foco em home office, priorize plantas com zoneamento acústico preservado e fácil escoamento para os corredores viários municipais. Uma casa bem dimensionada protege o foco profissional durante o expediente e assegura acesso ágil aos serviços da cidade, equilibrando trabalho concentrado e qualidade de vida real para toda a família.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>

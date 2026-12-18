@@ -97,5 +97,3 @@ tags:
 <h2>Consequência para quem decide comprar</h2>
 
 <p>Ao analisar imóveis na Vila Santa Cruz ou em outros bairros consolidados de Indaiatuba, trate a localização como um facilitador de demanda e a engenharia do imóvel como o termômetro do risco. Se a estrutura exigir reformas profundas em redes embutidas, o valor dessas obras deve entrar no cálculo inicial de aquisição, ajustando a proposta de compra à realidade prática da operação.</p>
-
-<script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js"></script>
