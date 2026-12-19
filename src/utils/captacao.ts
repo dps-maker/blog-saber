@@ -11,9 +11,14 @@ export type Intencao = 'lote' | 'primeiro-imovel' | 'casa-condominio' | 'geral';
 
 export const TABELA_URL = '/blog/tabela-conferida';
 
+// Titulo limpo, sem "com preco conferido": Diego reviu em 2026-12-19 e
+// achou forcado, porque o texto logo abaixo ja fala da conferencia e da
+// data. Vale para as tres ofertas que tinham a frase. A conferencia
+// continua dita no texto do cartao e na pagina da lista.
+
 export const OFERTAS: Record<Intencao, { titulo: string; texto: string; chamada: string }> = {
   lote: {
-    titulo: 'Lotes em Indaiatuba, com preço conferido',
+    titulo: 'Lotes em Indaiatuba',
     texto:
       'A gente junta os loteamentos e os lotes de revenda que temos hoje. Tamanho, preço e a data em que conferimos, tudo escrito. Se a gente ainda não sabe alguma coisa, está escrito também. Sem surpresa. A gente manda a lista nova no seu e-mail.',
     chamada: 'Quero a lista de lotes',
@@ -25,13 +30,13 @@ export const OFERTAS: Record<Intencao, { titulo: string; texto: string; chamada:
     chamada: 'Quero ver o que cabe até R$ 550 mil',
   },
   'casa-condominio': {
-    titulo: 'Casas em condomínio em Indaiatuba, com preço conferido',
+    titulo: 'Casas em condomínio em Indaiatuba',
     texto:
       'As casas em condomínio que temos hoje. Terreno, tamanho da casa, condomínio e IPTU do mês, quando a gente sabe. E a data em que conferimos, escrita na lista. Lista curta, mas só com o que a gente tem certeza. A gente manda a lista nova no seu e-mail.',
     chamada: 'Quero a lista de casas em condomínio',
   },
   geral: {
-    titulo: 'Imóveis em Indaiatuba, com preço conferido',
+    titulo: 'Imóveis em Indaiatuba',
     texto:
       'Lotes, casas e apartamentos até R$ 550 mil e casas em condomínio. Preço, tamanho e a data em que conferimos, tudo escrito. A gente manda a lista nova no seu e-mail. Pode sair quando quiser.',
     chamada: 'Quero receber a lista',
