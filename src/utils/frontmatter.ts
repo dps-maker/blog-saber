@@ -174,7 +174,7 @@ export const captacaoMeioRehypePlugin: RehypePlugin = () => {
           properties: {
             href: '#captacao',
             style:
-              'display:inline-block;background:#098B18;color:#fff;font-weight:600;padding:10px 18px;border-radius:8px;text-decoration:none',
+              'display:inline-block;background:#098B18;color:#ffffff !important;font-weight:600;padding:10px 18px;border-radius:8px;text-decoration:none',
           },
           children: [{ type: 'text', value: oferta.chamada }],
         },
