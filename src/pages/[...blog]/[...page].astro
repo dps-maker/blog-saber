@@ -42,21 +42,25 @@ const metadata = {
 
 <Layout metadata={metadata}>
   <section class="px-3 sm:px-6 py-12 sm:py-16 lg:py-20 mx-auto max-w-6xl">
-    {/*
-      data-astro-reload é obrigatório aqui. O blog troca de página sem
-      recarregar, e esse mecanismo intercepta todo link do mesmo domínio.
-      A home saber.imb.br é o site da imobiliária, outro sistema, então o
-      clique era interceptado e não acontecia nada. Com esse atributo o
-      navegador sai do blog de verdade.
-    */}
+    {
+      /*
+      A home saber.imb.br é o site da imobiliária, outro sistema. O blog
+      não troca mais de página sem recarregar, então este link sai do blog
+      do jeito normal. O atributo fica como cinto de segurança.
+    */
+    }
     <div class="text-center mb-8">
-      <a href="https://saber.imb.br/" data-astro-reload class="text-sm font-medium text-primary hover:opacity-80 transition-opacity">
+      <a
+        href="https://saber.imb.br/"
+        data-astro-reload
+        class="text-sm font-medium text-primary hover:opacity-80 transition-opacity"
+      >
         ← Sair do blog
       </a>
     </div>
 
     <Headline
-      subtitle="Guias estratégicos, análises de mercado e oportunidades em Indaiatuba"
+      subtitle="Bairros, preços e escolhas em Indaiatuba, em palavras simples."
       classes={{
         title: 'whitespace-nowrap font-bold tracking-tight title-single-line',
       }}
