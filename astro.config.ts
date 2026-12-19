@@ -150,6 +150,11 @@ export default defineConfig({
     responsiveStyles: true,
   },
 
+  // O Astro guarda o markdown ja gerado entre builds e mudar so o
+  // arquivo de um plugin nao limpa esse guardado: em 2026-12-19 o
+  // cartao intermediario novo (PR 11) nao apareceu nos artigos
+  // antigos, que continuaram com o HTML e ate o texto velhos.
+  // Por isso o build roda com --force (package.json). Nao tire.
   markdown: {
     processor: unified({
       remarkPlugins: [readingTimeRemarkPlugin],
