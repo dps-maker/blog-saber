@@ -40,6 +40,14 @@ const intencao = detectarIntencao([
         {post.author && <span>Por {post.author} · </span>}
         <time datetime={post.publishDate.toISOString()}>{getFormattedDate(post.publishDate)}</time>
         {
+          post.updateDate && post.updateDate.getTime() !== post.publishDate.getTime() && (
+            <span>
+              {' '}
+              · atualizado em <time datetime={post.updateDate.toISOString()}>{getFormattedDate(post.updateDate)}</time>
+            </span>
+          )
+        }
+        {
           post.category && (
             <span>
               {' '}

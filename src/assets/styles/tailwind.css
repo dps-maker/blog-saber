@@ -150,3 +150,47 @@
   color: var(--shiki-dark) !important;
   background-color: var(--shiki-dark-bg) !important;
 }
+
+/* Tabela no celular: seis colunas não cabem numa tela pequena, e rolar para
+   o lado escondendo número não serve para quem está comparando preço. Abaixo
+   de 640px cada linha vira um cartão, com o nome da coluna do lado do valor.
+   Nenhum número some. O nome vem do cabeçalho da própria tabela. */
+@media (max-width: 640px) {
+  .prose table {
+    display: block;
+    font-size: 0.95rem;
+  }
+  .prose table thead {
+    display: none;
+  }
+  .prose table tbody {
+    display: block;
+  }
+  .prose table tbody tr {
+    display: block;
+    border: 1px solid color-mix(in oklab, var(--aw-color-text-default) 14%, transparent);
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+  }
+  .prose table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.3rem 0;
+    border: 0;
+    text-align: right;
+  }
+  .prose table tbody td::before {
+    content: attr(data-label);
+    text-align: left;
+    font-size: 0.8rem;
+    opacity: 0.65;
+    flex: 0 0 auto;
+  }
+  .prose table tbody td:first-child {
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+}
