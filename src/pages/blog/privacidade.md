@@ -1,6 +1,7 @@
 ---
 title: 'Política de privacidade'
 layout: '~/layouts/MarkdownLayout.astro'
+semCaptacao: true
 ---
 
 _Atualizada em 19 de dezembro de 2026._
