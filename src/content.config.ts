@@ -64,6 +64,21 @@ const postCollection = defineCollection({
     tags: z.array(z.string()).optional(),
     author: z.string().optional(),
 
+    // Recorte do bloco vivo de imoveis (ImoveisDoTema.astro). O artigo
+    // nunca cita imovel no corpo; declara so o tema, e o blog le a lista.
+    imoveis: z
+      .object({
+        titulo: z.string().optional(),
+        explicacao: z.string().optional(),
+        bairros: z.array(z.string()).optional(),
+        secoes: z.array(z.string()).optional(),
+        tipos: z.array(z.string()).optional(),
+        precoMin: z.number().optional(),
+        precoMax: z.number().optional(),
+        limite: z.number().optional(),
+      })
+      .optional(),
+
     metadata: metadataDefinition(),
   }),
 });

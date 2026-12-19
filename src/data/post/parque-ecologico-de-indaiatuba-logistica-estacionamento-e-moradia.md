@@ -2,7 +2,7 @@
 publishDate: 2026-09-14
 updateDate: 2026-12-19
 author: "Imobiliária Saber"
-title: "Parque Ecológico de Indaiatuba: o parque é um só, a rotina muda de trecho em trecho"
+title: "Casas e apartamentos à venda perto do Parque Ecológico de Indaiatuba: o que conferir antes de comprar"
 excerpt: "Morar perto do Parque Ecológico pode ser ótimo ou cansativo. Depende do trecho, da rua e da hora em que você usa a casa."
 description: "Como escolher onde morar perto do Parque Ecológico de Indaiatuba: barulho, vaga, saída da garagem e o que conferir antes de comprar."
 category: "Análise Urbana"
@@ -11,6 +11,15 @@ tags:
  - mobilidade-urbana
  - lazer-em-indaiatuba
  - bairros-de-indaiatuba
+imoveis:
+  titulo: "Imóveis à venda nos bairros por onde passa a avenida do parque"
+  explicacao: "A Avenida Engenheiro Fábio Roberto Barnabé acompanha o Parque Ecológico e passa por estes bairros: Jardim Regina, Vila Sfeir, Vila Todos os Santos e Jardim Morada do Sol. Bairro perto não quer dizer porta perto: confira a rua de cada imóvel antes de decidir."
+  bairros:
+    - "Jardim Regina"
+    - "Vila Sfeir"
+    - "Vila Todos os Santos"
+    - "Jardim Morada do Sol"
+  limite: 6
 ---
 
 <p>Domingo de sol. Você sai de casa para caminhar no Parque Ecológico e passa mais tempo procurando vaga do que caminhando.</p>
