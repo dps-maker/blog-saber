@@ -2,9 +2,9 @@
  "titulo": "Todos os imóveis da Imobiliária Saber em Indaiatuba",
  "data_de_geracao": "2026-12-19",
  "catalogo_ativos_no_crm": 137,
- "conferidos": 32,
+ "conferidos": 36,
  "conferidos_dono": 5,
- "conferidos_empresa": 27,
+ "conferidos_empresa": 31,
  "creci": "CRECI/SP 37538-J",
  "whatsapp": "(19) 97147-0708",
  "secoes": [
@@ -36,6 +36,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10125/originals/6a4aec44-e57c-47bb-9462-b18a4301bac8.webp",
      "link": "https://saber.imb.br/imovel/15"
     },
     {
@@ -62,6 +63,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12148/originals/870947f7-bc44-4e8a-b619-12a5443b1622.webp",
      "link": "https://saber.imb.br/imovel/117"
     },
     {
@@ -88,6 +90,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12994/originals/2509905e-9203-46ae-86d1-002b270acaee.webp",
      "link": "https://saber.imb.br/imovel/165"
     },
     {
@@ -114,6 +117,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10097/originals/a5bcb3ba-1e34-491e-8ca9-15fbe1893339.webp",
      "link": "https://saber.imb.br/imovel/13"
     },
     {
@@ -140,6 +144,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13118/originals/87f570ad-e8ba-4176-9583-605cff17a5e4.webp",
      "link": "https://saber.imb.br/imovel/170"
     },
     {
@@ -166,6 +171,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13043/originals/b55cf688-af43-4648-a447-ae930867d399.webp",
      "link": "https://saber.imb.br/imovel/167"
     },
     {
@@ -192,6 +198,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10351/originals/ff2238b7-3411-4535-9b0b-b6ace2df2f88.webp",
      "link": "https://saber.imb.br/imovel/29"
     },
     {
@@ -218,6 +225,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10496/originals/b9fae104-2280-4052-9326-fc995f5c9618.webp",
      "link": "https://saber.imb.br/imovel/40"
     },
     {
@@ -244,6 +252,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12822/originals/f095f630-ca3b-4781-9b4e-cd46387e002e.webp",
      "link": "https://saber.imb.br/imovel/157"
     },
     {
@@ -270,6 +279,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10759/originals/242fc554-e0f2-4bd0-a847-7c377c7a39fe.webp",
      "link": "https://saber.imb.br/imovel/49"
     },
     {
@@ -296,6 +306,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12776/originals/f737295a-49e8-425a-9abc-46de556dd4cd.webp",
      "link": "https://saber.imb.br/imovel/152"
     },
     {
@@ -322,6 +333,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12985/originals/8bfa0c29-6a9d-416c-9694-3de224a6f2d7.webp",
      "link": "https://saber.imb.br/imovel/164"
     },
     {
@@ -348,6 +360,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12717/originals/62ac5652-4e94-463a-a9a2-a53db2406a5d.webp",
      "link": "https://saber.imb.br/imovel/150"
     },
     {
@@ -374,6 +387,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11243/originals/e1cb0d59-4501-4abe-b030-7517958b1c96.webp",
      "link": "https://saber.imb.br/imovel/72"
     },
     {
@@ -400,6 +414,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13013/originals/c0e886f2-ddab-4333-83a8-cde3fac8f40d.webp",
      "link": "https://saber.imb.br/imovel/166"
     },
     {
@@ -426,6 +441,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12734/originals/302930ea-2e34-4f8b-9d68-dcba00ea8d3c.webp",
      "link": "https://saber.imb.br/imovel/151"
     },
     {
@@ -452,6 +468,7 @@
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13153/originals/b776b6f1-ee8f-49a7-9f7d-afd7be401d06.webp",
      "link": "https://saber.imb.br/imovel/173"
     },
     {
@@ -477,7 +494,8 @@
      "condicoes_venda": null,
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
-     "conferido": null,
+     "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13163/originals/d971c779-928c-453b-b630-5880bb7cfd04.webp",
      "link": "https://saber.imb.br/imovel/174"
     },
     {
@@ -503,7 +521,8 @@
      "condicoes_venda": null,
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
-     "conferido": null,
+     "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13193/originals/85a68699-6bd6-4303-b84c-80c48bcd7f03.webp",
      "link": "https://saber.imb.br/imovel/177"
     },
     {
@@ -530,6 +549,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10735/originals/754fccde-627d-4713-97be-ce90dcafec7e.webp",
      "link": "https://saber.imb.br/imovel/47"
     },
     {
@@ -556,6 +576,7 @@
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13183/originals/e6d74e71-595a-4a3f-9686-fb8f2f2bc2a6.webp",
      "link": "https://saber.imb.br/imovel/176"
     },
     {
@@ -582,6 +603,7 @@
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13213/originals/666534ab-f4e9-4d55-83c3-277c3ce23278.webp",
      "link": "https://saber.imb.br/imovel/179"
     },
     {
@@ -608,6 +630,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12797/originals/d9f241eb-764f-4580-98c4-198bc5785f53.webp",
      "link": "https://saber.imb.br/imovel/153"
     },
     {
@@ -634,6 +657,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": "dono",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13781/originals/213af516-eb43-4997-b986-60c2596fbcdd.webp",
      "link": "https://saber.imb.br/imovel/79"
     }
    ]
@@ -666,6 +690,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": "dono",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11859/originals/9ea1f2ec-f4f4-4044-bc51-8ea3d3c24b29.webp",
      "link": "https://saber.imb.br/imovel/101"
     },
     {
@@ -692,6 +717,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12242/originals/3894cf3d-ded4-4cf0-8821-f79aa56ee33a.webp",
      "link": "https://saber.imb.br/imovel/125"
     },
     {
@@ -718,6 +744,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12587/originals/85953f23-4563-4f5f-86d1-301accb047ca.webp",
      "link": "https://saber.imb.br/imovel/142"
     },
     {
@@ -744,6 +771,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12095/originals/c4fcfa5d-ef65-4f80-b112-dd7ae03944ea.webp",
      "link": "https://saber.imb.br/imovel/114"
     },
     {
@@ -770,6 +798,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12884/originals/e5222261-f6a5-4d9e-9161-0961488f54a6.webp",
      "link": "https://saber.imb.br/imovel/159"
     },
     {
@@ -796,6 +825,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": "dono",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10008/originals/8c93c3fa-20df-4c25-922e-3c49eb744eaa.webp",
      "link": "https://saber.imb.br/imovel/1"
     },
     {
@@ -822,6 +852,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10802/originals/5f21ab01-2b5b-4623-abd9-098daeb711f6.webp",
      "link": "https://saber.imb.br/imovel/50"
     },
     {
@@ -848,6 +879,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11858/originals/a5e1eb7b-f5c8-47a3-b85c-293516796333.webp",
      "link": "https://saber.imb.br/imovel/100"
     },
     {
@@ -874,6 +906,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10070/originals/7decbbc0-7d54-47b8-aca1-4218c3b1a23c.webp",
      "link": "https://saber.imb.br/imovel/10"
     },
     {
@@ -900,6 +933,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11824/originals/6005d43d-d714-44d6-8286-3132f3d6a1f3.webp",
      "link": "https://saber.imb.br/imovel/99"
     },
     {
@@ -926,6 +960,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11408/originals/5334d2a2-261b-4fe1-8b1c-bd676f5c16f5.webp",
      "link": "https://saber.imb.br/imovel/80"
     },
     {
@@ -952,6 +987,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12167/originals/33efa3cf-dc7f-43a8-bff3-c22f3f61c68b.webp",
      "link": "https://saber.imb.br/imovel/119"
     },
     {
@@ -978,6 +1014,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12571/originals/a88e4571-7634-4955-a7b3-9904731daf64.webp",
      "link": "https://saber.imb.br/imovel/141"
     },
     {
@@ -1004,6 +1041,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10208/originals/a18c43f0-924f-4859-b52c-d15d175d3539.webp",
      "link": "https://saber.imb.br/imovel/19"
     },
     {
@@ -1030,6 +1068,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10448/originals/1c07323e-3282-43dc-90f8-2ec60b5d6984.webp",
      "link": "https://saber.imb.br/imovel/35"
     },
     {
@@ -1056,6 +1095,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10951/originals/5e3a9328-58c1-4105-8e23-2cbaed858b47.webp",
      "link": "https://saber.imb.br/imovel/59"
     },
     {
@@ -1082,6 +1122,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10096/originals/7df28bae-84d3-4d13-8ef9-568b540eeb96.webp",
      "link": "https://saber.imb.br/imovel/12"
     },
     {
@@ -1108,6 +1149,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11973/originals/52b97f59-eb9a-43f0-854a-011b16b4b700.webp",
      "link": "https://saber.imb.br/imovel/109"
     },
     {
@@ -1134,6 +1176,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11465/originals/d71731f6-594f-4449-9585-d08de12e89c5.webp",
      "link": "https://saber.imb.br/imovel/83"
     },
     {
@@ -1160,6 +1203,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11260/originals/adbe6783-8717-46e7-ba88-b4bdc2c830fe.webp",
      "link": "https://saber.imb.br/imovel/73"
     },
     {
@@ -1186,6 +1230,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10180/originals/0ab24345-f87e-461b-a7e7-b35c196005ee.webp",
      "link": "https://saber.imb.br/imovel/18"
     },
     {
@@ -1212,6 +1257,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10241/originals/1c671ab6-94dc-48b2-8eb8-9b15db446c1b.webp",
      "link": "https://saber.imb.br/imovel/22"
     },
     {
@@ -1238,6 +1284,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11113/originals/ac75863f-8185-45ec-8ed5-5877dcd2067f.webp",
      "link": "https://saber.imb.br/imovel/66"
     },
     {
@@ -1264,6 +1311,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12935/originals/1ec9eeb6-3197-49a5-b023-5257fdb2abc2.webp",
      "link": "https://saber.imb.br/imovel/131"
     },
     {
@@ -1290,6 +1338,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12508/originals/7e3a50d4-f494-448f-b5f9-57157234e498.webp",
      "link": "https://saber.imb.br/imovel/139"
     },
     {
@@ -1316,6 +1365,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12366/originals/a26369d6-be13-4a9b-9beb-c9be659fbc83.webp",
      "link": "https://saber.imb.br/imovel/132"
     },
     {
@@ -1342,6 +1392,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11924/originals/d3096a49-ced8-4eee-b706-5a9ae16e0a8f.webp",
      "link": "https://saber.imb.br/imovel/103"
     },
     {
@@ -1368,6 +1419,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11160/originals/bc47ba6d-0434-4b10-aa1b-64156f0eed34.webp",
      "link": "https://saber.imb.br/imovel/68"
     },
     {
@@ -1394,6 +1446,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10756/originals/3cc49919-587f-4485-87a2-b4c9baddb705.webp",
      "link": "https://saber.imb.br/imovel/48"
     },
     {
@@ -1420,6 +1473,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12842/originals/2285c864-8526-442e-98cb-3608ec6ac189.webp",
      "link": "https://saber.imb.br/imovel/158"
     },
     {
@@ -1446,6 +1500,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10842/originals/5f9a1842-8938-4227-b7d3-3b99871779ef.webp",
      "link": "https://saber.imb.br/imovel/53"
     },
     {
@@ -1472,6 +1527,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12610/originals/79c8f76d-4e49-4079-9f20-2926370aa458.webp",
      "link": "https://saber.imb.br/imovel/145"
     },
     {
@@ -1498,6 +1554,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10635/originals/f345d0e0-e187-4ee5-99ae-4c127b5dd71b.webp",
      "link": "https://saber.imb.br/imovel/43"
     },
     {
@@ -1524,6 +1581,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11036/originals/ea719e8a-a845-4d49-93ec-01606d0b32f6.webp",
      "link": "https://saber.imb.br/imovel/63"
     },
     {
@@ -1550,6 +1608,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11293/originals/7d62e97a-d2d1-48e2-9ea2-a2978baf13f9.webp",
      "link": "https://saber.imb.br/imovel/74"
     },
     {
@@ -1576,6 +1635,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12633/originals/ab21d13a-5af3-467d-8272-9ac32f0abba2.webp",
      "link": "https://saber.imb.br/imovel/148"
     },
     {
@@ -1602,6 +1662,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10273/originals/0e16c81e-1aa9-46b3-af34-0b0a37160c19.webp",
      "link": "https://saber.imb.br/imovel/23"
     },
     {
@@ -1628,6 +1689,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11453/originals/1ddc900b-d237-4aac-adae-e37ff81b5a53.webp",
      "link": "https://saber.imb.br/imovel/82"
     },
     {
@@ -1654,6 +1716,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": "dono",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12049/originals/759b608a-01a2-48ce-b3f4-02e2b0654b0a.webp",
      "link": "https://saber.imb.br/imovel/110"
     },
     {
@@ -1680,6 +1743,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12570/originals/c44dd24b-f08d-4b41-9ce0-ee072052233b.webp",
      "link": "https://saber.imb.br/imovel/140"
     },
     {
@@ -1705,7 +1769,8 @@
      "condicoes_venda": null,
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
-     "conferido": null,
+     "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13173/originals/d6a4c9f2-0e90-497d-8fe9-a91228b383d0.webp",
      "link": "https://saber.imb.br/imovel/175"
     },
     {
@@ -1731,7 +1796,8 @@
      "condicoes_venda": null,
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
-     "conferido": null,
+     "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13235/originals/9f6b86ea-fc5c-4047-bc53-1ca4c42893a2.webp",
      "link": "https://saber.imb.br/imovel/182"
     }
    ]
@@ -1764,6 +1830,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12608/originals/7e116d7d-b9b6-4201-9fd5-ad02b5e41a9f_1796930975.webp",
      "link": "https://saber.imb.br/imovel/143"
     },
     {
@@ -1790,6 +1857,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13344/originals/6cc961cf-5883-47d6-91df-93c674608333.webp",
      "link": "https://saber.imb.br/imovel/190"
     },
     {
@@ -1816,6 +1884,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11773/originals/385bd30f-cb5b-4636-ab58-1bb498d957fe.webp",
      "link": "https://saber.imb.br/imovel/97"
     },
     {
@@ -1842,6 +1911,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13409/originals/927e6c36-000b-484e-a58b-b3bdca494087.webp",
      "link": "https://saber.imb.br/imovel/192"
     },
     {
@@ -1868,6 +1938,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13261/originals/2c5674fc-6483-4443-a8c7-89c402903f30.webp",
      "link": "https://saber.imb.br/imovel/187"
     },
     {
@@ -1894,6 +1965,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": "2028-01",
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13642/originals/d8dc5e30-3c7b-4cbf-b4a6-63a3451996ea.webp",
      "link": "https://saber.imb.br/imovel/184"
     },
     {
@@ -1920,6 +1992,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13257/originals/c2a3dc58-4dda-47ab-8905-9fad4327c619.webp",
      "link": "https://saber.imb.br/imovel/186"
     },
     {
@@ -1946,6 +2019,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13739/originals/4bd0a4ce-7db1-4ad1-b989-893d11ac6ff8.webp",
      "link": "https://saber.imb.br/imovel/201"
     },
     {
@@ -1972,6 +2046,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": "2028-06",
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13670/originals/0b4df056-dea6-45e9-86e8-c9350b949c74.webp",
      "link": "https://saber.imb.br/imovel/185"
     },
     {
@@ -1998,6 +2073,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": "2029-04",
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13623/originals/0b3164ed-4217-4073-96ed-9286307b1031.webp",
      "link": "https://saber.imb.br/imovel/183"
     },
     {
@@ -2024,6 +2100,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13343/originals/77b2f053-1c54-4ad2-bc70-13b1b2f77c21.webp",
      "link": "https://saber.imb.br/imovel/189"
     },
     {
@@ -2050,6 +2127,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13076/originals/495d1a18-7a7a-4865-95bd-a4f8f305615a.webp",
      "link": "https://saber.imb.br/imovel/169"
     },
     {
@@ -2076,6 +2154,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12956/originals/ce97b2ab-6668-49b9-ba3b-139629bcbf71.webp",
      "link": "https://saber.imb.br/imovel/163"
     },
     {
@@ -2102,6 +2181,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": "2028-07",
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13507/originals/d51ca87e-7f41-4d04-a981-c60eae9f3f24.webp",
      "link": "https://saber.imb.br/imovel/197"
     },
     {
@@ -2128,6 +2208,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12504/originals/2c9ebee5-438d-4be3-ac8e-a460400a820e.webp",
      "link": "https://saber.imb.br/imovel/136"
     },
     {
@@ -2154,6 +2235,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13055/originals/f2b508e3-89ad-4dfc-9ade-672aec6e5432.webp",
      "link": "https://saber.imb.br/imovel/168"
     },
     {
@@ -2180,6 +2262,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13505/originals/29ee53f3-bed0-4158-978c-b54dac0eb72a.webp",
      "link": "https://saber.imb.br/imovel/195"
     },
     {
@@ -2206,6 +2289,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13314/originals/a9687959-5da5-49c1-a419-1d428233a3cd.webp",
      "link": "https://saber.imb.br/imovel/188"
     },
     {
@@ -2232,6 +2316,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10217/originals/c863104c-b0c9-4216-835b-68dce0f9f5bd.webp",
      "link": "https://saber.imb.br/imovel/20"
     },
     {
@@ -2258,6 +2343,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10704/originals/d9cb4411-88b5-45e5-93d1-813d29244c60.webp",
      "link": "https://saber.imb.br/imovel/45"
     },
     {
@@ -2284,6 +2370,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12692/originals/2c4f56c2-34e7-4d5f-9faf-c5cd9763186f.webp",
      "link": "https://saber.imb.br/imovel/149"
     },
     {
@@ -2310,6 +2397,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11959/originals/af653d68-c393-4290-ae4b-f164f882bc78.webp",
      "link": "https://saber.imb.br/imovel/107"
     },
     {
@@ -2334,8 +2422,9 @@
      "cartorio": null,
      "condicoes_venda": null,
      "categoria_crm": "lancamento",
-     "entrega_prevista_oficial": null,
+     "entrega_prevista_oficial": "2029-12",
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13593/originals/f6ea6e7a-8c61-447a-9aa3-0620cfabc9f1.webp",
      "link": "https://saber.imb.br/imovel/200"
     },
     {
@@ -2362,6 +2451,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13485/originals/09c04852-53cd-4dae-906f-3edf61bc680a.webp",
      "link": "https://saber.imb.br/imovel/194"
     },
     {
@@ -2388,6 +2478,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13463/originals/bf98a412-b37c-4d20-bb0a-d1e49b69298c.webp",
      "link": "https://saber.imb.br/imovel/193"
     },
     {
@@ -2414,6 +2505,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12092/originals/07b73889-0005-42ca-a6ad-584858130991.webp",
      "link": "https://saber.imb.br/imovel/113"
     },
     {
@@ -2440,6 +2532,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11580/originals/05f33335-88e4-4746-ab95-2e22cdee1932.webp",
      "link": "https://saber.imb.br/imovel/89"
     },
     {
@@ -2466,6 +2559,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13506/originals/11d330b6-5a54-43ce-8c07-4fae62a3686e.webp",
      "link": "https://saber.imb.br/imovel/196"
     },
     {
@@ -2492,6 +2586,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11552/originals/7ba62127-128f-415b-8305-e3b27272cfc8.webp",
      "link": "https://saber.imb.br/imovel/88"
     },
     {
@@ -2518,6 +2613,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13408/originals/fc6e4c91-633e-494d-b642-82ec5bd339a8.webp",
      "link": "https://saber.imb.br/imovel/191"
     }
    ]
@@ -2550,6 +2646,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": "2028-08",
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13509/originals/eab09448-03c8-4feb-8071-02719c882020.webp",
      "link": "https://saber.imb.br/imovel/199"
     },
     {
@@ -2576,6 +2673,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12507/originals/08ea3c75-1820-434e-a295-d63a8fd692a4.webp",
      "link": "https://saber.imb.br/imovel/138"
     },
     {
@@ -2602,6 +2700,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12819/originals/882a83c3-3762-481b-8b52-fe5b0e447849.webp",
      "link": "https://saber.imb.br/imovel/154"
     },
     {
@@ -2628,6 +2727,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12896/originals/dd1cf6c3-cd0d-45d4-811a-81273aa68849.webp",
      "link": "https://saber.imb.br/imovel/160"
     },
     {
@@ -2654,6 +2754,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10293/originals/ea2efbf6-14d1-4dab-8467-aa369b5f7ea2.webp",
      "link": "https://saber.imb.br/imovel/26"
     },
     {
@@ -2680,6 +2781,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10297/originals/40789014-1f5c-4787-96e4-8f0c45fe3871.webp",
      "link": "https://saber.imb.br/imovel/27"
     },
     {
@@ -2706,6 +2808,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10120/originals/30aaaa1b-b9c6-420a-ac0b-690042d38ff9.webp",
      "link": "https://saber.imb.br/imovel/14"
     },
     {
@@ -2732,6 +2835,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11931/originals/c1bb63fc-7957-40bf-ada4-2402fd2cd2a4.webp",
      "link": "https://saber.imb.br/imovel/105"
     },
     {
@@ -2758,6 +2862,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13775/originals/9d4d5899-e583-4cff-bedd-ed95bca63299.webp",
      "link": "https://saber.imb.br/imovel/204"
     },
     {
@@ -2784,6 +2889,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10485/originals/aa091714-8019-4df1-a17f-40c2b63999d7.webp",
      "link": "https://saber.imb.br/imovel/39"
     },
     {
@@ -2810,6 +2916,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12244/originals/5e55da5e-fb4a-4147-8317-e4f18f9e2b42.webp",
      "link": "https://saber.imb.br/imovel/126"
     },
     {
@@ -2836,6 +2943,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12506/originals/eaec1d00-cc91-48a0-abde-411469f57268.webp",
      "link": "https://saber.imb.br/imovel/137"
     },
     {
@@ -2862,6 +2970,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12240/originals/3f1d1ee6-3a9c-41d8-92a1-e8e7374395a5.webp",
      "link": "https://saber.imb.br/imovel/124"
     },
     {
@@ -2888,6 +2997,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12821/originals/b0bb0301-25dc-4546-9b7f-1197f12a204f.webp",
      "link": "https://saber.imb.br/imovel/156"
     },
     {
@@ -2914,6 +3024,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13778/originals/09a9b814-f2c5-443e-82c7-d66ae0b11c4d.webp",
      "link": "https://saber.imb.br/imovel/207"
     },
     {
@@ -2940,6 +3051,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13776/originals/487d32be-d7e8-4f32-8f3e-85319b89d574.webp",
      "link": "https://saber.imb.br/imovel/206"
     },
     {
@@ -2966,6 +3078,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10891/originals/71265aa2-6ac0-4eb2-a4d1-a98a75751fcf_1788788400.webp",
      "link": "https://saber.imb.br/imovel/55"
     },
     {
@@ -2992,6 +3105,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10919/originals/a2eba9bb-5d71-49f0-b260-17182334e22c.webp",
      "link": "https://saber.imb.br/imovel/57"
     },
     {
@@ -3018,6 +3132,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13762/originals/73d24849-1ab1-4247-8b3d-33e3257baf0d.webp",
      "link": "https://saber.imb.br/imovel/202"
     },
     {
@@ -3044,6 +3159,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10290/originals/237dfb9a-1406-417f-828a-f6b9635deeb8.webp",
      "link": "https://saber.imb.br/imovel/25"
     },
     {
@@ -3070,6 +3186,7 @@
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13233/originals/30a3f749-6f69-4e95-9288-6a8d63f6959a.webp",
      "link": "https://saber.imb.br/imovel/181"
     },
     {
@@ -3096,6 +3213,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12057/originals/1c9d592b-78f2-4d46-b56d-725141df8672.webp",
      "link": "https://saber.imb.br/imovel/112"
     },
     {
@@ -3122,6 +3240,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11713/originals/3ba5c0ec-9663-4229-b16c-d5e35ae4a24f.webp",
      "link": "https://saber.imb.br/imovel/95"
     },
     {
@@ -3148,6 +3267,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10419/originals/2faa1d4c-13b5-4a8a-ad45-4ad60b97095e.webp",
      "link": "https://saber.imb.br/imovel/31"
     },
     {
@@ -3174,6 +3294,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": "dono",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13113/originals/bc0d9315-c3a5-4938-bddb-6612e73ff285.webp",
      "link": "https://saber.imb.br/imovel/171"
     },
     {
@@ -3200,6 +3321,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13772/originals/87aa8ed8-d375-4775-aa1d-9d430d4d5a8a.webp",
      "link": "https://saber.imb.br/imovel/205"
     },
     {
@@ -3226,6 +3348,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11960/originals/e939e4be-14cf-4915-b431-f7cf020b1f61.webp",
      "link": "https://saber.imb.br/imovel/108"
     },
     {
@@ -3252,6 +3375,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13779/originals/3c153296-1fa6-44e0-9c23-c790f51e82d4.webp",
      "link": "https://saber.imb.br/imovel/208"
     },
     {
@@ -3278,6 +3402,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13151/originals/6ef1c0c0-4f43-446e-9d71-f29794e63723.webp",
      "link": "https://saber.imb.br/imovel/172"
     },
     {
@@ -3304,6 +3429,7 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13767/originals/f9225716-6462-475d-9b20-8886712ff967.webp",
      "link": "https://saber.imb.br/imovel/203"
     },
     {
@@ -3330,6 +3456,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10059/originals/01d78470-305e-4fe3-b53f-9329035c3201.webp",
      "link": "https://saber.imb.br/imovel/5"
     },
     {
@@ -3356,6 +3483,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12609/originals/9aa22c1f-2553-47b6-a00b-a8d0cb81d9cc.webp",
      "link": "https://saber.imb.br/imovel/144"
     },
     {
@@ -3382,6 +3510,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12628/originals/e6459e9a-a19d-4178-8ebf-6787be1998f5.webp",
      "link": "https://saber.imb.br/imovel/146"
     },
     {
@@ -3408,6 +3537,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10840/originals/dee36e42-4148-4c48-a682-51cdfa9130e4.webp",
      "link": "https://saber.imb.br/imovel/52"
     },
     {
@@ -3434,6 +3564,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10165/originals/60e05cb2-67d9-42b5-90d1-44e871f6a030.webp",
      "link": "https://saber.imb.br/imovel/17"
     },
     {
@@ -3460,6 +3591,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12629/originals/64501656-0402-4f42-aea2-ed813cda877e.webp",
      "link": "https://saber.imb.br/imovel/147"
     },
     {
@@ -3486,6 +3618,7 @@
      "categoria_crm": "empresa",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13223/originals/77ea0ff0-3425-43b6-97b6-6efd898265a5.webp",
      "link": "https://saber.imb.br/imovel/180"
     }
    ]
@@ -3518,6 +3651,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11491/originals/ae485977-5448-472c-9f22-4e6ffac56d74.webp",
      "link": "https://saber.imb.br/imovel/86"
     },
     {
@@ -3544,6 +3678,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10274/originals/5ae442ca-11a5-42c3-b39a-0d8b4886cc23.webp",
      "link": "https://saber.imb.br/imovel/24"
     },
     {
@@ -3570,6 +3705,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_10303/originals/49fd62fa-3aca-487f-ab8c-7d02abe8bb1f.webp",
      "link": "https://saber.imb.br/imovel/28"
     },
     {
@@ -3596,6 +3732,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_11373/originals/8a8c845c-b137-4421-a94f-76e4e6c572e8.webp",
      "link": "https://saber.imb.br/imovel/78"
     }
    ]

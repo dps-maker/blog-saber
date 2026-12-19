@@ -116,7 +116,13 @@ const metadata = {
           {secao.explicacao && <p class="text-sm text-muted dark:text-slate-400 mb-6">{secao.explicacao}</p>}
           <ul class="space-y-3">
             {secao.imoveis.map((i) => (
-              <li data-preco={i.preco} data-busca={`${i.empreendimento ?? ''} ${i.bairro} ${i.codigo} ${i.tipo}`.toLowerCase()} class="imovel-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <li data-preco={i.preco} data-busca={`${i.empreendimento ?? ''} ${i.bairro} ${i.codigo} ${i.tipo}`.toLowerCase()} class="imovel-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm sm:flex">
+                {typeof i.foto === 'string' && i.foto && (
+                  <a href={String(i.link)} target="_blank" rel="noopener noreferrer" class="block sm:w-64 shrink-0">
+                    <img src={i.foto} alt={`${i.tipo} no ${i.bairro}, Indaiatuba`} loading="lazy" class="w-full h-48 sm:h-full object-cover" />
+                  </a>
+                )}
+                <div class="p-5 flex-1">
                 <div class="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 class="font-bold font-heading dark:text-slate-100">
                     {i.empreendimento ? `${i.empreendimento} · ` : ''}
@@ -156,6 +162,7 @@ const metadata = {
                 >
                   Ver as fotos e os detalhes →
                 </a>
+                </div>
               </li>
             ))}
           </ul>
