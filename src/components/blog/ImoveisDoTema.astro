@@ -138,7 +138,7 @@ const entrega = (i: Imovel) => {
                 )}
                 <p class="mt-3">
                   <a class="text-primary font-semibold text-sm hover:opacity-80" href={`https://saber.imb.br/imovel/${i.codigo}`}>
-                    Ver fotos e ficha →
+                    Ver fotos e detalhes →
                   </a>
                 </p>
               </div>
@@ -147,7 +147,7 @@ const entrega = (i: Imovel) => {
         </ul>
       ) : (
         <p class="text-muted dark:text-slate-400">
-          Hoje a Imobiliária Saber não tem imóvel anunciado nesse recorte. A lista completa do que a gente tem está em{' '}
+          Hoje a Imobiliária Saber não tem imóvel assim. A lista completa do que a gente tem está em{' '}
           <a class="text-primary font-semibold" href="/blog/tabela-conferida">
             imóveis em Indaiatuba
           </a>
@@ -157,7 +157,7 @@ const entrega = (i: Imovel) => {
 
       {achados.length > mostrados.length && (
         <p class="text-sm text-muted dark:text-slate-400 mt-4">
-          São {achados.length} nesse recorte. Os outros estão na{' '}
+          São {achados.length} no total. Os outros estão na{' '}
           <a class="text-primary font-semibold" href="/blog/tabela-conferida">
             lista completa
           </a>

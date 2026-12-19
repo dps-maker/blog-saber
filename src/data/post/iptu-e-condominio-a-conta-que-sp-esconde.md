@@ -45,13 +45,13 @@ A gente pegou as casas em condomínio que a Imobiliária Saber tem hoje e das qu
 
 São 20 casas.
 
-Os valores são os que estão nas fichas da Imobiliária Saber em 18 de dezembro de 2026. O preço é o preço anunciado, não o preço pelo qual a casa vai ser vendida. E a nossa carteira não é a cidade inteira. É o que a gente tem hoje, com número que a gente pode mostrar.
+Os valores são os das casas da Imobiliária Saber em 18 de dezembro de 2026. O preço pode mudar, e a gente confirma se a casa ainda está à venda antes da visita.
 
 Casa da qual a gente não conhece uma das duas partes ficou fora. Casa com algum número ainda em dúvida também ficou fora. Somar pela metade e chamar de custo seria mentira com cara de conta.
 
 Da conta mais leve para a mais pesada:
 
-| Casa                                          | Onde                      | Preço anunciado | Condomínio | IPTU      | Os dois juntos          |
+| Casa                                          | Onde                      | Preço | Condomínio | IPTU      | Os dois juntos          |
 | --------------------------------------------- | ------------------------- | --------------- | ---------- | --------- | ----------------------- |
 | [Código 170](https://saber.imb.br/imovel/170) | Jardim Montreal Residence | R$ 1.100.000    | R$ 228     | R$ 156    | **R$ 384 por mês**      |
 | [Código 166](https://saber.imb.br/imovel/166) | Residencial Milano        | R$ 1.750.000    | R$ 313     | R$ 122,80 | **R$ 435,80 por mês**   |
