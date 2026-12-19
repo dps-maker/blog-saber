@@ -81,6 +81,6 @@ imoveis:
 
 <p>A pergunta certa é: perto de qual trecho, em qual rua, e como essa rua fica no domingo?</p>
 
-<p>Para ver o que está à venda hoje em Indaiatuba, com preço e data de conferência, veja a <a href="https://saber.imb.br/blog/tabela-conferida/">lista de imóveis da Imobiliária Saber</a>. Preço anunciado não é preço de venda, e a nossa carteira não é a cidade inteira.</p>
+<p>Para ver o que está à venda hoje em Indaiatuba, veja a <a href="https://saber.imb.br/blog/tabela-conferida/">lista de imóveis da Imobiliária Saber</a>. O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita.</p>
 
 <p>Imobiliária Saber (CRECI/SP 37538-J)</p>
