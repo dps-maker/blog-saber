@@ -22,6 +22,31 @@ export const responsiveTablesRehypePlugin: RehypePlugin = () => {
       const child = tree.children[i];
 
       if (child.type === 'element' && child.tagName === 'table') {
+        // No celular a tabela vira um cartão por linha, então cada célula
+        // precisa carregar o nome da coluna dela. O nome vem do cabeçalho
+        // da própria tabela, nunca de uma lista fixa.
+        type El = {
+          type: string;
+          tagName?: string;
+          value?: string;
+          properties?: Record<string, unknown>;
+          children?: El[];
+        };
+        const textoDe = (n: El): string =>
+          n.type === 'text' ? (n.value ?? '') : (n.children ?? []).map(textoDe).join('');
+        const filhos = (n: El, nome: string) => (n.children ?? []).filter((c) => c.tagName === nome);
+        const tabela = child as unknown as El;
+        const cabecalho = filhos(tabela, 'thead')[0];
+        const titulos = cabecalho
+          ? filhos(filhos(cabecalho, 'tr')[0] ?? cabecalho, 'th').map((th) => textoDe(th).trim())
+          : [];
+        for (const corpo of filhos(tabela, 'tbody')) {
+          for (const linha of filhos(corpo, 'tr')) {
+            filhos(linha, 'td').forEach((celula, j) => {
+              if (titulos[j]) celula.properties = { ...(celula.properties ?? {}), 'data-label': titulos[j] };
+            });
+          }
+        }
         tree.children[i] = {
           type: 'element',
           tagName: 'div',
