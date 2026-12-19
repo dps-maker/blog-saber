@@ -15,25 +15,25 @@ export const OFERTAS: Record<Intencao, { titulo: string; texto: string; chamada:
   lote: {
     titulo: 'Lotes em Indaiatuba, com preço conferido',
     texto:
-      'A gente junta os loteamentos e os lotes de revenda que temos hoje. Tamanho, preço e a data em que conferimos, tudo escrito. Se a gente ainda não sabe alguma coisa, está escrito também. Sem surpresa. De 15 em 15 dias, mandamos a lista nova no seu e-mail.',
+      'A gente junta os loteamentos e os lotes de revenda que temos hoje. Tamanho, preço e a data em que conferimos, tudo escrito. Se a gente ainda não sabe alguma coisa, está escrito também. Sem surpresa. A gente manda a lista nova no seu e-mail.',
     chamada: 'Quero a lista de lotes',
   },
   'primeiro-imovel': {
     titulo: 'O que dá para comprar até R$ 550 mil em Indaiatuba',
     texto:
-      'Casas e apartamentos nessa faixa de preço, com tamanho, quartos e a data em que conferimos. Quando a gente sabe o condomínio e o IPTU do mês, eles vão junto. Assim você vê o preço da casa e o custo de morar nela. De 15 em 15 dias, mandamos a lista nova no seu e-mail.',
+      'Casas e apartamentos nessa faixa de preço, com tamanho, quartos e a data em que conferimos. Quando a gente sabe o condomínio e o IPTU do mês, eles vão junto. Assim você vê o preço da casa e o custo de morar nela. A gente manda a lista nova no seu e-mail.',
     chamada: 'Quero ver o que cabe até R$ 550 mil',
   },
   'casa-condominio': {
     titulo: 'Casas em condomínio em Indaiatuba, com preço conferido',
     texto:
-      'As casas em condomínio que temos hoje. Terreno, tamanho da casa, condomínio e IPTU do mês, quando a gente sabe. E a data em que conferimos, escrita na lista. Lista curta, mas só com o que a gente tem certeza. De 15 em 15 dias, mandamos a lista nova no seu e-mail.',
+      'As casas em condomínio que temos hoje. Terreno, tamanho da casa, condomínio e IPTU do mês, quando a gente sabe. E a data em que conferimos, escrita na lista. Lista curta, mas só com o que a gente tem certeza. A gente manda a lista nova no seu e-mail.',
     chamada: 'Quero a lista de casas em condomínio',
   },
   geral: {
     titulo: 'Imóveis em Indaiatuba, com preço conferido',
     texto:
-      'Lotes, casas e apartamentos até R$ 550 mil e casas em condomínio. Preço, tamanho e a data em que conferimos, tudo escrito. De 15 em 15 dias, mandamos a lista nova no seu e-mail. Pode sair quando quiser.',
+      'Lotes, casas e apartamentos até R$ 550 mil e casas em condomínio. Preço, tamanho e a data em que conferimos, tudo escrito. A gente manda a lista nova no seu e-mail. Pode sair quando quiser.',
     chamada: 'Quero receber a lista',
   },
 };
