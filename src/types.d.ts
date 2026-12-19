@@ -28,6 +28,18 @@ export interface Post {
 
   draft?: boolean;
 
+  /** Recorte do bloco vivo de imóveis; ver ImoveisDoTema.astro. */
+  imoveis?: {
+    titulo?: string;
+    explicacao?: string;
+    bairros?: string[];
+    secoes?: string[];
+    tipos?: string[];
+    precoMin?: number;
+    precoMax?: number;
+    limite?: number;
+  };
+
   /** Rendered Astro component factory for the post body. */
   Content?: AstroComponentFactory;
 

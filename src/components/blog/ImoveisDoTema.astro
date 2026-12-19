@@ -1,0 +1,185 @@
+---
+import tabela from '~/data/tabela-viva.json';
+
+// Bloco vivo de imoveis (Diego, 2026-12-19).
+// O texto do artigo NUNCA cita imovel: imovel escrito no corpo envelhece,
+// vende, e o artigo vira mentira. Aqui o blog le a mesma lista da pagina
+// /blog/tabela-conferida (src/data/tabela-viva.json) e mostra o que combina
+// com o filtro declarado no frontmatter do artigo. Saiu da lista, sai daqui
+// junto, sem ninguem reler artigo nenhum.
+//
+// Frontmatter:
+//   imoveis:
+//     titulo: "Imóveis à venda em ..."
+//     explicacao: "Uma frase honesta sobre o recorte."
+//     bairros: ["Jardim Regina", "Vila Sfeir"]
+//     secoes: ["casas", "apartamentos"]   # casas-condominio|casas|apartamentos|lotes|outros
+//     tipos: ["Casa"]                     # opcional, texto contido no tipo
+//     precoMin: 0                         # opcional
+//     precoMax: 550000                    # opcional
+//     limite: 6                           # opcional
+// Sem "imoveis" no frontmatter, o bloco nao aparece. Com filtro e nada na
+// lista, aparece a verdade, sem encher com imovel de outro tema.
+
+export interface FiltroImoveis {
+  titulo?: string;
+  explicacao?: string;
+  bairros?: string[];
+  secoes?: string[];
+  tipos?: string[];
+  precoMin?: number;
+  precoMax?: number;
+  limite?: number;
+}
+
+export interface Props {
+  filtro?: FiltroImoveis;
+}
+
+const { filtro } = Astro.props;
+
+type Imovel = Record<string, string | number | null> & { secao: string };
+
+const chave = (s: unknown) =>
+  String(s ?? '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .trim();
+
+const todos: Imovel[] = (tabela.secoes as any[]).flatMap((s) =>
+  s.imoveis.map((i: any) => ({ ...i, secao: s.id }))
+);
+
+const achados = !filtro
+  ? []
+  : todos
+      .filter((i) => !filtro.bairros?.length || filtro.bairros.some((b) => chave(b) === chave(i.bairro)))
+      .filter((i) => !filtro.secoes?.length || filtro.secoes.includes(i.secao))
+      .filter((i) => !filtro.tipos?.length || filtro.tipos.some((t) => chave(i.tipo).includes(chave(t))))
+      .filter((i) => filtro.precoMin == null || (typeof i.preco === 'number' && i.preco >= filtro.precoMin))
+      .filter((i) => filtro.precoMax == null || (typeof i.preco === 'number' && i.preco <= filtro.precoMax))
+      .sort((a, b) => (Number(a.preco) || Infinity) - (Number(b.preco) || Infinity));
+
+const mostrados = achados.slice(0, filtro?.limite ?? 6);
+
+const data = new Date(`${tabela.data_de_geracao}T12:00:00`).toLocaleDateString('pt-BR', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+const dinheiro = (v: unknown) =>
+  typeof v === 'number'
+    ? v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: v % 1 ? 2 : 0 })
+    : 'Preço no WhatsApp';
+const detalhes = (i: Imovel) =>
+  [
+    typeof i.quartos === 'number' ? `${i.quartos} quartos` : null,
+    typeof i.suites === 'number' ? `${i.suites} suítes` : null,
+    typeof i.vagas === 'number' ? `${i.vagas} vagas` : null,
+    typeof i.area_construida_m2 === 'number'
+      ? `${i.area_construida_m2.toLocaleString('pt-BR', { maximumFractionDigits: 2 })} m²`
+      : typeof i.area_total_m2 === 'number'
+        ? `${i.area_total_m2.toLocaleString('pt-BR', { maximumFractionDigits: 2 })} m² de terreno`
+        : null,
+  ]
+    .filter(Boolean)
+    .join(' · ');
+
+const MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+const entrega = (i: Imovel) => {
+  const m = String(i.entrega_prevista_oficial ?? '').match(/^(\d{4})-(\d{2})/);
+  return m ? `${MESES[Number(m[2]) - 1]}/${m[1]}` : null;
+};
+---
+
+{
+  filtro && (
+    <aside class="imoveis-do-tema not-prose my-10">
+      <h2 class="text-2xl font-bold font-heading dark:text-slate-100 leading-tight mb-2">
+        {filtro.titulo ?? 'Imóveis à venda em Indaiatuba'}
+      </h2>
+      {filtro.explicacao && <p class="text-muted dark:text-slate-400 mb-2">{filtro.explicacao}</p>}
+      <p class="text-sm text-muted dark:text-slate-400 mb-5">
+        Lista de {data}. Imóvel vende e preço muda, então a gente confirma se ainda está à venda antes de qualquer
+        decisão.
+      </p>
+
+      {mostrados.length ? (
+        <ul class="grid gap-3 sm:grid-cols-2">
+          {mostrados.map((i) => (
+            <li class="bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm">
+              {typeof i.foto === 'string' && i.foto && (
+                <img src={i.foto} alt={`${i.tipo} no ${i.bairro}, Indaiatuba`} loading="lazy" class="w-full h-40 object-cover" />
+              )}
+              <div class="p-5">
+                <p class="font-bold text-lg" style="color: #098B18;">
+                  {dinheiro(i.preco)}
+                </p>
+                <h3 class="font-bold font-heading dark:text-slate-100 leading-snug mt-1">
+                  <a class="hover:text-primary" href={`https://saber.imb.br/imovel/${i.codigo}`}>
+                    {i.empreendimento ? `${i.empreendimento} · ` : ''}
+                    {i.tipo} no {i.bairro}
+                  </a>
+                </h3>
+                <p class="text-sm text-muted dark:text-slate-400 mt-1">
+                  Código {i.codigo}
+                  {detalhes(i) ? ` · ${detalhes(i)}` : ''}
+                </p>
+                {i.categoria_crm === 'lancamento' && (
+                  <p class="text-sm font-semibold mt-2 text-amber-700 dark:text-amber-400">
+                    Ainda não está pronto para morar{entrega(i) ? `. Entrega prevista: ${entrega(i)}` : '. Entrega a confirmar'}
+                  </p>
+                )}
+                {i.conferido && (
+                  <p class="text-sm font-semibold mt-2" style="color: #098B18;">
+                    ✓ Conferido recentemente
+                  </p>
+                )}
+                <p class="mt-3">
+                  <a class="text-primary font-semibold text-sm hover:opacity-80" href={`https://saber.imb.br/imovel/${i.codigo}`}>
+                    Ver fotos e ficha →
+                  </a>
+                </p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="text-muted dark:text-slate-400">
+          Hoje a Imobiliária Saber não tem imóvel anunciado nesse recorte. A lista completa do que a gente tem está em{' '}
+          <a class="text-primary font-semibold" href="/blog/tabela-conferida">
+            imóveis em Indaiatuba
+          </a>
+          .
+        </p>
+      )}
+
+      {achados.length > mostrados.length && (
+        <p class="text-sm text-muted dark:text-slate-400 mt-4">
+          São {achados.length} nesse recorte. Os outros estão na{' '}
+          <a class="text-primary font-semibold" href="/blog/tabela-conferida">
+            lista completa
+          </a>
+          .
+        </p>
+      )}
+
+      <p class="mt-6">
+        <a
+          class="inline-block rounded-xl px-5 py-3 font-bold text-white hover:opacity-90"
+          style="background: #098B18;"
+          href="https://wa.me/5519971470708?text=Ol%C3%A1%21%20Li%20o%20artigo%20do%20blog%20da%20Imobili%C3%A1ria%20Saber%20e%20quero%20saber%20mais."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Falar com a Imobiliária Saber no WhatsApp
+        </a>
+      </p>
+      <p class="text-sm text-muted dark:text-slate-400 mt-2">
+        Diga o código do imóvel que você gostou. A gente confirma se ele ainda está à venda. Imobiliária Saber
+        (CRECI/SP 37538-J).
+      </p>
+    </aside>
+  )
+}
