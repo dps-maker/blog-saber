@@ -1,15 +1,10 @@
 ---
 import { OFERTAS, TABELA_URL, type Intencao } from '~/utils/captacao';
-import tabela from '~/data/tabela-viva.json';
-
-// A data vem do mesmo arquivo que gera a página da lista. Quando a lista
-// for refeita, a caixinha e a página mudam juntas. Nunca escrever a data
-// à mão aqui.
-const data = new Date(`${tabela.data_de_geracao}T12:00:00`).toLocaleDateString('pt-BR', {
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
-});
+// Sem linha de data no comeco do cartao: Diego reviu em 2026-12-19 e
+// mandou tirar "Precos conferidos em 18 de dezembro de 2026" daqui.
+// A data continua escrita na pagina da lista em si
+// (src/pages/blog/tabela-conferida.astro), que e onde ela importa.
+// Nao voltar com "gratis" nem com promessa de frequencia.
 
 export interface Props {
   intencao?: Intencao;
@@ -41,7 +36,6 @@ const oferta = OFERTAS[intencao];
   id={id}
   class="captacao-email not-prose my-10 rounded-2xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm scroll-mt-[90px]"
 >
-  <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">Preços conferidos em {data}</p>
   <h2 class="text-lg sm:text-xl font-bold font-heading dark:text-slate-100 leading-snug mb-2">
     {oferta.titulo}
   </h2>
