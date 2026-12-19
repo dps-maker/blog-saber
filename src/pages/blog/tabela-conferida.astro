@@ -7,7 +7,7 @@ export const prerender = true;
 
 // Página viva, não PDF: PDF envelhece na caixa de entrada da pessoa.
 // Esta página é gerada do cadastro da Saber, com a data escrita nela, e
-// é refeita a cada edição quinzenal. Campo vazio no cadastro aparece como
+// é refeita quando o catálogo muda, sem promessa de frequência ao cliente. Campo vazio no cadastro aparece como
 // "não informado", nunca como número estimado.
 
 type Imovel = Record<string, string | number | null>;
@@ -57,63 +57,29 @@ const entrega = (i: Imovel) => {
 };
 const lancamento = (i: Imovel) => i.categoria_crm === 'lancamento';
 
-const secoes = [
-  {
-    id: 'lotes',
-    titulo: 'Loteamentos',
-    explicacao:
-      'Um lote de cada loteamento, para você ter uma ideia de preço. Quase sempre há outros tamanhos e outras quadras. Gostou de um loteamento? Peça a lista completa dele no WhatsApp. E atenção: loteamento novo não está pronto para construir hoje. Quando a empresa já deu uma data de entrega, ela está escrita. Quando não deu, está escrito também.',
-    imoveis: tabela.lotes_e_loteamentos.loteamentos as Imovel[],
-    loteamento: true,
-  },
-  {
-    id: 'lotes-revenda',
-    titulo: 'Lotes de revenda',
-    explicacao: 'Lotes de donos que querem vender. Um por bairro, do mais barato para o mais caro.',
-    imoveis: tabela.lotes_e_loteamentos.lotes_de_revenda as Imovel[],
-    loteamento: false,
-  },
-  {
-    id: 'primeiro-imovel',
-    titulo: 'Primeiro imóvel, até R$ 550 mil',
-    explicacao:
-      'Casas e apartamentos até R$ 550 mil, do mais barato para o mais caro. Tem imóvel usado e tem lançamento de construtora. Lançamento está marcado na lista: ele ainda não está pronto para morar, e a entrega prevista está escrita. Quando a empresa ainda não deu uma data oficial para a gente, está escrito também.',
-    imoveis: tabela.primeiro_imovel_ate_550_mil.imoveis as Imovel[],
-    loteamento: false,
-  },
-  {
-    id: 'casas-em-condominio',
-    titulo: 'Casas em condomínio',
-    explicacao:
-      'Só as casas em condomínio que a gente tem certeza. Lista curta, mas certa. Melhor assim do que uma lista grande com número errado.',
-    imoveis: tabela.casas_em_condominio.imoveis as Imovel[],
-    loteamento: false,
-  },
-];
-
-// Imóvel que cabe em duas listas aparece nas duas; o total é de imóveis distintos.
-const total = new Set(secoes.flatMap((secao) => secao.imoveis.map((i) => i.codigo))).size;
+const secoes = (tabela.secoes as any[]).map((s) => ({ ...s, loteamento: false }));
+const total = tabela.catalogo_ativos_no_crm;
+const conferidos = tabela.conferidos;
 
 const metadata = {
-  title: 'Imóveis em Indaiatuba com preço conferido',
-  description: `Lotes, imóveis até R$ 550 mil e casas em condomínio em Indaiatuba. Preços conferidos em ${data} pela Imobiliária Saber.`,
+  title: 'Todos os imóveis em Indaiatuba',
+  description: `A lista completa da Imobiliária Saber em Indaiatuba, com a data escrita e marca no que foi conferido recentemente.`,
 };
 ---
 
 <Layout metadata={metadata}>
   <section class="px-6 sm:px-6 py-12 sm:py-16 mx-auto max-w-4xl">
     <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">
-      Conferimos em {data}
+      Lista de {data}
     </p>
     <h1 class="text-3xl sm:text-4xl font-bold font-heading dark:text-slate-100 leading-tight mb-4">
-      Imóveis em Indaiatuba, com preço conferido
+      Todos os imóveis da Imobiliária Saber em Indaiatuba
     </h1>
     <p class="text-muted dark:text-slate-400 mb-4">
-      São {total} imóveis que a Imobiliária Saber (CRECI/SP 37538-J) tem hoje. A gente conferiu os preços em {data}, e a
-      data fica escrita aqui para você saber de quando é cada número.
+      São {total} imóveis, a lista completa do que a Imobiliária Saber (CRECI/SP 37538-J) tem hoje, em {data}. Os que a gente conferiu recentemente, com o dono ou com a empresa do empreendimento, estão marcados: são {conferidos}. Os outros estão no nosso cadastro, mas o dono ainda não confirmou de novo.
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
-      Um aviso simples: imóvel vende e preço muda. Então, antes de decidir, confirme com a gente como está hoje. Se em
+      Um aviso simples e verdadeiro: imóvel vende e preço muda, e cadastro antigo às vezes fica no ar depois da venda. Por isso a disponibilidade sempre se confirma com o proprietário antes de qualquer decisão. Chame a gente e a gente confirma para você. Se em
       algum imóvel estiver escrito que a gente ainda não sabe, é isso mesmo: a gente ainda não sabe, e prefere dizer a
       chutar um número.
     </p>
@@ -134,14 +100,23 @@ const metadata = {
       {' '}e diga o código do imóvel. A gente confirma se ele ainda está à venda.
     </p>
 
+
+    <div class="mb-10 flex flex-col sm:flex-row gap-3">
+      <input id="busca" type="search" placeholder="Procurar por bairro, nome ou código" class="flex-1 border border-gray-300 dark:border-slate-700 dark:bg-slate-900 rounded-xl px-4 py-3 text-sm" />
+      <select id="faixa" class="border border-gray-300 dark:border-slate-700 dark:bg-slate-900 rounded-xl px-4 py-3 text-sm">
+        <option value="0">Qualquer preço</option><option value="550000">Até R$ 550 mil</option>
+        <option value="1000000">Até R$ 1 milhão</option><option value="2000000">Até R$ 2 milhões</option>
+      </select>
+    </div>
+    <p id="nada" class="hidden text-muted dark:text-slate-400 mb-10">Nada com essa procura. Limpe a busca ou chame a gente no WhatsApp.</p>
     {
       secoes.map((secao) => (
-        <div class="mb-14" id={secao.id}>
+        <div class="mb-14 secao-lista" id={secao.id}>
           <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-2">{secao.titulo}</h2>
-          <p class="text-sm text-muted dark:text-slate-400 mb-6">{secao.explicacao}</p>
+          {secao.explicacao && <p class="text-sm text-muted dark:text-slate-400 mb-6">{secao.explicacao}</p>}
           <ul class="space-y-3">
             {secao.imoveis.map((i) => (
-              <li class="bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <li data-preco={i.preco} data-busca={`${i.empreendimento ?? ''} ${i.bairro} ${i.codigo} ${i.tipo}`.toLowerCase()} class="imovel-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
                 <div class="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 class="font-bold font-heading dark:text-slate-100">
                     {i.empreendimento ? `${i.empreendimento} · ` : ''}
@@ -156,9 +131,14 @@ const metadata = {
                   {i.tipo} · código {i.codigo}
                   {detalhes(i).length ? ` · ${detalhes(i).join(' · ')}` : ''}
                 </p>
-                {lancamento(i) && !secao.loteamento && (
+                {i.conferido && (
                   <p class="text-sm font-semibold mt-2" style="color: #098B18;">
-                    Lançamento: ainda não dá para morar. Entrega prevista:{' '}
+                    ✓ {i.conferido === 'dono' ? 'Conferido com o dono recentemente' : 'Conferido com a empresa recentemente'}
+                  </p>
+                )}
+                {lancamento(i) && (
+                  <p class="text-sm font-semibold mt-2" style="color: #098B18;">
+                    Lançamento: ainda não dá para morar nem construir hoje. Entrega prevista:{' '}
                     {entrega(i) ?? 'a empresa ainda não deu uma data oficial para a gente. Pergunte antes de decidir'}.
                   </p>
                 )}
@@ -186,11 +166,28 @@ const metadata = {
     <CaptacaoEmail />
 
     <p class="text-xs text-muted dark:text-slate-500">
-      Lista conferida em {data}. Imóvel vende e preço muda, então confirme com a gente antes de decidir. Imobiliária
+      Lista de {data}. Imóvel vende e preço muda, então confirme com a gente antes de decidir. Imobiliária
       Saber (CRECI/SP 37538-J), Indaiatuba/SP. WhatsApp{' '}
       <a class="text-primary" href="https://wa.me/5519971470708" target="_blank" rel="noopener noreferrer">
         (19) 97147-0708
       </a>.
     </p>
+
+    <script>
+      const busca = document.getElementById('busca'), faixa = document.getElementById('faixa');
+      const filtrar = () => {
+        const q = (busca.value || '').toLowerCase().trim(), max = Number(faixa.value);
+        let visiveis = 0;
+        document.querySelectorAll('.imovel-lista').forEach((el) => {
+          const ok = (!q || el.dataset.busca.includes(q)) && (!max || Number(el.dataset.preco) <= max);
+          el.style.display = ok ? '' : 'none'; if (ok) visiveis++;
+        });
+        document.querySelectorAll('.secao-lista').forEach((s) => {
+          s.style.display = [...s.querySelectorAll('.imovel-lista')].some((e) => e.style.display !== 'none') ? '' : 'none';
+        });
+        document.getElementById('nada').classList.toggle('hidden', visiveis > 0);
+      };
+      busca.addEventListener('input', filtrar); faixa.addEventListener('change', filtrar);
+    </script>
   </section>
 </Layout>
