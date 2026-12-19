@@ -71,6 +71,10 @@ export const captacaoMeioRehypePlugin: RehypePlugin = () => {
     if (!tree.children) return;
     const fm = (file?.data?.astro?.frontmatter ?? {}) as Record<string, unknown>;
     if (!fm.title) return;
+    // Exceção estreita, página a página: só quem marcar semCaptacao
+    // no frontmatter fica sem a chamada. Hoje é só a política de
+    // privacidade. Artigo nenhum marca, então artigo nenhum muda.
+    if (fm.semCaptacao) return;
     const tags = Array.isArray(fm.tags) ? fm.tags.join(' ') : '';
     const intencao = detectarIntencao([String(fm.title), String(fm.category ?? ''), tags]);
     const oferta = OFERTAS[intencao];
