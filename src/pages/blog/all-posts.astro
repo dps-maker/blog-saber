@@ -7,8 +7,8 @@ import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
 export const prerender = true;
 
 const metadata = {
-  title: 'Índice de Artigos de A a Z',
-  description: 'Navegue por todas as nossas publicações em ordem alfabética.',
+  title: 'Todos os artigos, de A a Z',
+  description: 'Tudo o que a gente já escreveu sobre Indaiatuba, em ordem alfabética.',
 };
 
 const allPosts = await getCollection('post');
@@ -21,8 +21,8 @@ const sortedPosts = allPosts.sort((a, b) => {
 <Layout metadata={metadata}>
   <section class="px-6 sm:px-6 py-12 sm:py-16 lg:py-20 mx-auto max-w-4xl">
     <Headline
-      title="Índice de Artigos (A - Z)"
-      subtitle="Encontre todos os guias, artigos e análises imobiliárias em ordem alfabética."
+      title="Todos os artigos, de A a Z"
+      subtitle="Tudo o que a gente já escreveu sobre Indaiatuba, em ordem alfabética. É só procurar pelo nome."
     />
 
     <div

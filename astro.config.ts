@@ -75,10 +75,9 @@ const whenExternalScripts = (items: (() => AstroIntegration) | (() => AstroInteg
 export default defineConfig({
   output: 'static',
 
-  prefetch: {
-    prefetchAll: true,
-    defaultStrategy: 'viewport',
-  },
+  // Sem pré-baixar tudo que aparece na tela: junto do roteador removido,
+  // era parte do clique que morria em link para fora do blog.
+  prefetch: false,
 
   fonts: [
     {

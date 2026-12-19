@@ -21,20 +21,20 @@ const data = new Date(`${tabela.data_de_geracao}T12:00:00`).toLocaleDateString('
 const dinheiro = (v: unknown) =>
   typeof v === 'number'
     ? v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: v % 1 ? 2 : 0 })
-    : 'não informado';
+    : 'Pergunte o preço no WhatsApp';
 const area = (v: unknown) =>
   typeof v === 'number' ? `${v.toLocaleString('pt-BR', { maximumFractionDigits: 2 })} m²` : null;
 const numero = (v: unknown, rotulo: string) => (typeof v === 'number' ? `${v} ${rotulo}` : null);
 
 const detalhes = (i: Imovel) =>
   [
-    area(i.area_construida_m2) && `${area(i.area_construida_m2)} construídos`,
+    area(i.area_construida_m2) && `${area(i.area_construida_m2)}`,
     area(i.area_total_m2) && `${area(i.area_total_m2)} de terreno`,
     numero(i.quartos, 'quartos'),
     numero(i.suites, 'suítes'),
     numero(i.vagas, 'vagas'),
-    typeof i.condominio_mensal === 'number' ? `condomínio ${dinheiro(i.condominio_mensal)}/mês` : null,
-    typeof i.iptu_mensal === 'number' ? `IPTU ${dinheiro(i.iptu_mensal)}/mês` : null,
+    typeof i.condominio_mensal === 'number' ? `condomínio ${dinheiro(i.condominio_mensal)} por mês` : null,
+    typeof i.iptu_mensal === 'number' ? `IPTU ${dinheiro(i.iptu_mensal)} por mês` : null,
   ].filter(Boolean);
 
 const registro = (i: Imovel) =>
@@ -45,21 +45,31 @@ const registro = (i: Imovel) =>
     i.cartorio ? String(i.cartorio) : null,
   ]
     .filter(Boolean)
-    .join(' · ') || 'registro não informado no nosso cadastro';
+    .join(' · ') || 'A gente ainda não tem o número do registro aqui. Pergunte no WhatsApp';
+
+// Entrega em destaque, em palavras simples: "abr/2029", nunca "2029-04".
+// Lançamento sempre marcado, porque cliente leigo acha que já pode morar.
+const MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+const entrega = (i: Imovel) => {
+  const v = String(i.entrega_prevista_oficial ?? '');
+  const m = v.match(/^(\d{4})-(\d{2})/);
+  return m ? `${MESES[Number(m[2]) - 1]}/${m[1]}` : null;
+};
+const lancamento = (i: Imovel) => i.categoria_crm === 'lancamento';
 
 const secoes = [
   {
     id: 'lotes',
     titulo: 'Loteamentos',
     explicacao:
-      'Uma unidade de cada loteamento, a que está no nosso catálogo. Pode haver outras quadras e metragens: peça a tabela do loteamento que interessou. Onde não há data oficial de entrega no nosso cadastro, está dito isso, sem data inventada.',
+      'Um lote de cada loteamento, para você ter uma ideia de preço. Quase sempre há outros tamanhos e outras quadras. Gostou de um loteamento? Peça a lista completa dele no WhatsApp. E atenção: loteamento novo não está pronto para construir hoje. Quando a empresa já deu uma data de entrega, ela está escrita. Quando não deu, está escrito também.',
     imoveis: tabela.lotes_e_loteamentos.loteamentos as Imovel[],
     loteamento: true,
   },
   {
     id: 'lotes-revenda',
     titulo: 'Lotes de revenda',
-    explicacao: 'Lotes de proprietários, um por bairro, do menor para o maior preço.',
+    explicacao: 'Lotes de donos que querem vender. Um por bairro, do mais barato para o mais caro.',
     imoveis: tabela.lotes_e_loteamentos.lotes_de_revenda as Imovel[],
     loteamento: false,
   },
@@ -67,7 +77,7 @@ const secoes = [
     id: 'primeiro-imovel',
     titulo: 'Primeiro imóvel, até R$ 550 mil',
     explicacao:
-      'Casas e apartamentos nessa faixa com área e quartos no nosso cadastro. Há lançamentos nessa faixa que ainda não estão aqui, porque a ficha deles no nosso cadastro não está completa o bastante para publicar sem risco de erro. Se lançamento é o seu caminho, peça no WhatsApp.',
+      'Casas e apartamentos até R$ 550 mil, do mais barato para o mais caro. Tem imóvel usado e tem lançamento de construtora. Lançamento está marcado na lista: ele ainda não está pronto para morar, e a entrega prevista está escrita. Quando a empresa ainda não deu uma data oficial para a gente, está escrito também.',
     imoveis: tabela.primeiro_imovel_ate_550_mil.imoveis as Imovel[],
     loteamento: false,
   },
@@ -75,37 +85,44 @@ const secoes = [
     id: 'casas-em-condominio',
     titulo: 'Casas em condomínio',
     explicacao:
-      'Só as casas que o nosso cadastro classifica como casa de condomínio, sem confirmação pendente. Lista menor e certa, em vez de lista grande com número em disputa.',
+      'Só as casas em condomínio que a gente tem certeza. Lista curta, mas certa. Melhor assim do que uma lista grande com número errado.',
     imoveis: tabela.casas_em_condominio.imoveis as Imovel[],
     loteamento: false,
   },
 ];
 
-const total = secoes.reduce((s, secao) => s + secao.imoveis.length, 0);
+// Imóvel que cabe em duas listas aparece nas duas; o total é de imóveis distintos.
+const total = new Set(secoes.flatMap((secao) => secao.imoveis.map((i) => i.codigo))).size;
 
 const metadata = {
-  title: 'Tabela conferida de imóveis de Indaiatuba',
-  description: `Lotes, imóveis até R$ 550 mil e casas em condomínio do cadastro da Imobiliária Saber, conferidos em ${data}.`,
+  title: 'Imóveis em Indaiatuba com preço conferido',
+  description: `Lotes, imóveis até R$ 550 mil e casas em condomínio em Indaiatuba. Preços conferidos em ${data} pela Imobiliária Saber.`,
 };
 ---
 
 <Layout metadata={metadata}>
   <section class="px-6 sm:px-6 py-12 sm:py-16 mx-auto max-w-4xl">
     <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">
-      Conferida em {data}
+      Conferimos em {data}
     </p>
     <h1 class="text-3xl sm:text-4xl font-bold font-heading dark:text-slate-100 leading-tight mb-4">
-      A tabela conferida de Indaiatuba
+      Imóveis em Indaiatuba, com preço conferido
     </h1>
     <p class="text-muted dark:text-slate-400 mb-4">
-      São {total} imóveis do cadastro da Imobiliária Saber (CRECI/SP 37538-J), com a data da conferência escrita nesta página.
-      Preço e disponibilidade mudam: imóvel vende, proprietário reajusta, loteamento atualiza a tabela. O que vale na hora
-      de decidir é a confirmação do dia. Onde está escrito "não informado", é porque o dado não está no nosso cadastro. Não
-      há taxa, parcela nem simulação de financiamento aqui, porque isso só faz sentido com os números do dia e o seu caso
-      concreto.
+      São {total} imóveis que a Imobiliária Saber (CRECI/SP 37538-J) tem hoje. A gente conferiu os preços em {data}, e a
+      data fica escrita aqui para você saber de quando é cada número.
+    </p>
+    <p class="text-muted dark:text-slate-400 mb-4">
+      Um aviso simples: imóvel vende e preço muda. Então, antes de decidir, confirme com a gente como está hoje. Se em
+      algum imóvel estiver escrito que a gente ainda não sabe, é isso mesmo: a gente ainda não sabe, e prefere dizer a
+      chutar um número.
+    </p>
+    <p class="text-muted dark:text-slate-400 mb-4">
+      Aqui não tem taxa, parcela nem conta de financiamento. Isso depende do banco, do dia e do seu caso. A gente faz
+      essa conta com você, na conversa, com os números do dia.
     </p>
     <p class="text-muted dark:text-slate-400 mb-10">
-      Quer saber se um destes ainda está disponível? Chame no WhatsApp
+      Gostou de algum? Chame a gente no WhatsApp{' '}
       <a
         class="text-primary font-semibold"
         href="https://wa.me/5519971470708"
@@ -114,7 +131,7 @@ const metadata = {
       >
         (19) 97147-0708
       </a>
-      e diga o código do imóvel.
+      {' '}e diga o código do imóvel. A gente confirma se ele ainda está à venda.
     </p>
 
     {
@@ -139,13 +156,16 @@ const metadata = {
                   {i.tipo} · código {i.codigo}
                   {detalhes(i).length ? ` · ${detalhes(i).join(' · ')}` : ''}
                 </p>
+                {lancamento(i) && !secao.loteamento && (
+                  <p class="text-sm font-semibold mt-2" style="color: #098B18;">
+                    Lançamento: ainda não dá para morar. Entrega prevista:{' '}
+                    {entrega(i) ?? 'a empresa ainda não deu uma data oficial para a gente. Pergunte antes de decidir'}.
+                  </p>
+                )}
                 {secao.loteamento && (
                   <p class="text-sm text-muted dark:text-slate-400 mt-1">
-                    {registro(i)}. Entrega:{' '}
-                    {i.entrega_prevista_oficial
-                      ? String(i.entrega_prevista_oficial)
-                      : 'sem data oficial no nosso cadastro, confirme conosco'}
-                    .
+                    {registro(i)}. Entrega prevista:{' '}
+                    {entrega(i) ?? 'a gente ainda não tem essa data aqui. Pergunte antes de decidir'}.
                   </p>
                 )}
                 <a
@@ -154,7 +174,7 @@ const metadata = {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Ver fotos e ficha completa →
+                  Ver as fotos e os detalhes →
                 </a>
               </li>
             ))}
@@ -166,8 +186,11 @@ const metadata = {
     <CaptacaoEmail />
 
     <p class="text-xs text-muted dark:text-slate-500">
-      Tabela de {data}. Preço e disponibilidade mudam e precisam de confirmação do dia. Imobiliária Saber (CRECI/SP
-      37538-J), Indaiatuba/SP. WhatsApp (19) 97147-0708.
+      Lista conferida em {data}. Imóvel vende e preço muda, então confirme com a gente antes de decidir. Imobiliária
+      Saber (CRECI/SP 37538-J), Indaiatuba/SP. WhatsApp{' '}
+      <a class="text-primary" href="https://wa.me/5519971470708" target="_blank" rel="noopener noreferrer">
+        (19) 97147-0708
+      </a>.
     </p>
   </section>
 </Layout>

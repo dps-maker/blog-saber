@@ -1,5 +1,5 @@
 {
-  "titulo": "Tabela viva da Imobiliária Saber — Indaiatuba/SP",
+  "titulo": "Imóveis em Indaiatuba, com preço conferido",
   "data_de_geracao": "2026-12-18",
   "fonte": "CRM interno da Imobiliária Saber (saber.db), somente imóveis ativos",
   "imobiliaria": "Imobiliária Saber",
@@ -8,7 +8,7 @@
   "catalogo_ativos_no_crm": 138,
   "aviso": "Preço e disponibilidade mudam; esta tabela vale pela data de geração e precisa de confirmação do dia. Campo null = dado ausente no CRM, nunca estimado. Entrega só quando há data oficial no CRM. Sem taxa, parcela ou simulação de financiamento.",
   "lotes_e_loteamentos": {
-    "criterio": "Todos os loteamentos ativos elegíveis (unidade representativa do catálogo) + lotes de revenda com área no nosso cadastro, um por bairro (menor preço do bairro), espaçados por preço.",
+    "criterio": "Um lote de cada loteamento que temos hoje, para você ter uma ideia de preço, e lotes de revenda, um por bairro, do mais barato para o mais caro. Quase sempre há outros tamanhos e outras quadras: peça a lista completa do loteamento que você gostou.",
     "universo_ativos": 37,
     "entraram": 16,
     "ficaram_fora": 21,
@@ -40,9 +40,9 @@
         "decreto": null,
         "cartorio": null,
         "modelo_venda": null,
-        "entrega_prevista_oficial": null,
+        "entrega_prevista_oficial": "2028-08",
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/199"
+        "link": "https://saber.imb.br/imovel/199"
       },
       {
         "codigo": 204,
@@ -68,7 +68,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/204"
+        "link": "https://saber.imb.br/imovel/204"
       },
       {
         "codigo": 207,
@@ -94,7 +94,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/207"
+        "link": "https://saber.imb.br/imovel/207"
       },
       {
         "codigo": 206,
@@ -120,7 +120,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/206"
+        "link": "https://saber.imb.br/imovel/206"
       },
       {
         "codigo": 202,
@@ -146,7 +146,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/202"
+        "link": "https://saber.imb.br/imovel/202"
       },
       {
         "codigo": 205,
@@ -172,7 +172,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/205"
+        "link": "https://saber.imb.br/imovel/205"
       },
       {
         "codigo": 208,
@@ -198,7 +198,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/208"
+        "link": "https://saber.imb.br/imovel/208"
       },
       {
         "codigo": 203,
@@ -224,7 +224,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/203"
+        "link": "https://saber.imb.br/imovel/203"
       }
     ],
     "lotes_de_revenda": [
@@ -252,7 +252,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/138"
+        "link": "https://saber.imb.br/imovel/138"
       },
       {
         "codigo": 14,
@@ -278,7 +278,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/14"
+        "link": "https://saber.imb.br/imovel/14"
       },
       {
         "codigo": 55,
@@ -304,7 +304,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/55"
+        "link": "https://saber.imb.br/imovel/55"
       },
       {
         "codigo": 112,
@@ -330,7 +330,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/112"
+        "link": "https://saber.imb.br/imovel/112"
       },
       {
         "codigo": 31,
@@ -356,7 +356,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/31"
+        "link": "https://saber.imb.br/imovel/31"
       },
       {
         "codigo": 108,
@@ -382,7 +382,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/108"
+        "link": "https://saber.imb.br/imovel/108"
       },
       {
         "codigo": 144,
@@ -408,7 +408,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/144"
+        "link": "https://saber.imb.br/imovel/144"
       },
       {
         "codigo": 17,
@@ -434,18 +434,18 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/17"
+        "link": "https://saber.imb.br/imovel/17"
       }
     ]
   },
   "primeiro_imovel_ate_550_mil": {
-    "criterio": "Residencial ativo até R$ 550.000 com área construída e quartos no nosso cadastro, sem divergência ou alerta grave aberto. Todos os que passam nesse critério entram.",
+    "criterio": "Casas e apartamentos até R$ 550 mil, do mais barato para o mais caro. Tem imóvel usado e tem lançamento de construtora. Lançamento está marcado na lista: ele ainda não está pronto para morar, e a entrega prevista está escrita. Quando a empresa ainda não deu uma data oficial para a gente, está escrito também.",
     "universo_ativos_ate_o_teto": 58,
-    "entraram": 15,
-    "ficaram_fora": 43,
+    "entraram": 24,
+    "ficaram_fora": 34,
     "motivos_fora": {
       "lote/terreno (está na lista de lotes, não na de moradia)": 28,
-      "ficha estruturada do cadastro sem área construída e/ou quartos (inclui lançamentos ainda sem esses campos no cadastro)": 12,
+      "ficha estruturada do cadastro sem área construída e/ou quartos (inclui lançamentos ainda sem esses campos no cadastro)": 3,
       "confirmação pendente antes de publicar": 1,
       "alerta grave aberto no cadastro": 1,
       "divergência aberta no cadastro (preço, área, referência ou identidade)": 1
@@ -475,14 +475,40 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/143"
+        "link": "https://saber.imb.br/imovel/143"
+      },
+      {
+        "codigo": 190,
+        "empreendimento": "Viva Parque Aura",
+        "bairro": "Mato Dentro",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 299900.0,
+        "area_total_m2": null,
+        "area_construida_m2": 48.24,
+        "quartos": 2,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/190"
       },
       {
         "codigo": 15,
         "empreendimento": null,
         "bairro": "Villa VIC",
         "cidade": "Indaiatuba",
-        "tipo": "Casa",
+        "tipo": "Casa de Condomínio",
         "categoria_crm": "usado",
         "referencia_externa": null,
         "preco": 305000.0,
@@ -501,7 +527,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/15"
+        "link": "https://saber.imb.br/imovel/15"
       },
       {
         "codigo": 97,
@@ -527,7 +553,137 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/97"
+        "link": "https://saber.imb.br/imovel/97"
+      },
+      {
+        "codigo": 192,
+        "empreendimento": "Parque das Águas",
+        "bairro": "Jardins do Império",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 312377.0,
+        "area_total_m2": null,
+        "area_construida_m2": 47.78,
+        "quartos": 2,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/192"
+      },
+      {
+        "codigo": 187,
+        "empreendimento": "Gran Vic Tangará",
+        "bairro": "Jardim Bom Sucesso",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 325000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 47.22,
+        "quartos": 2,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/187"
+      },
+      {
+        "codigo": 184,
+        "empreendimento": "Elev",
+        "bairro": "Buru",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 326000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 46.05,
+        "quartos": 2,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": "2028-01",
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/184"
+      },
+      {
+        "codigo": 185,
+        "empreendimento": "Izzi",
+        "bairro": "Centro",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 371862.0,
+        "area_total_m2": null,
+        "area_construida_m2": 39.9,
+        "quartos": 1,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": "2028-06",
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/185"
+      },
+      {
+        "codigo": 183,
+        "empreendimento": "Vettia",
+        "bairro": "Chácaras Alvorada",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 379500.0,
+        "area_total_m2": null,
+        "area_construida_m2": 51.76,
+        "quartos": 2,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": "2029-04",
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/183"
       },
       {
         "codigo": 142,
@@ -553,7 +709,33 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/142"
+        "link": "https://saber.imb.br/imovel/142"
+      },
+      {
+        "codigo": 189,
+        "empreendimento": "Viva Parque Sense",
+        "bairro": "Jardim Bréscia",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 409900.0,
+        "area_total_m2": null,
+        "area_construida_m2": 59.93,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/189"
       },
       {
         "codigo": 159,
@@ -579,7 +761,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/159"
+        "link": "https://saber.imb.br/imovel/159"
       },
       {
         "codigo": 1,
@@ -605,7 +787,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/1"
+        "link": "https://saber.imb.br/imovel/1"
       },
       {
         "codigo": 50,
@@ -631,7 +813,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/50"
+        "link": "https://saber.imb.br/imovel/50"
       },
       {
         "codigo": 100,
@@ -657,7 +839,33 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/100"
+        "link": "https://saber.imb.br/imovel/100"
+      },
+      {
+        "codigo": 198,
+        "empreendimento": "Manai Bosque",
+        "bairro": "Jardim Santiago",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 514900.0,
+        "area_total_m2": null,
+        "area_construida_m2": 65.2,
+        "quartos": 2,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/198"
       },
       {
         "codigo": 169,
@@ -683,7 +891,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/169"
+        "link": "https://saber.imb.br/imovel/169"
       },
       {
         "codigo": 10,
@@ -709,7 +917,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/10"
+        "link": "https://saber.imb.br/imovel/10"
       },
       {
         "codigo": 163,
@@ -735,7 +943,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/163"
+        "link": "https://saber.imb.br/imovel/163"
       },
       {
         "codigo": 99,
@@ -761,7 +969,33 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/99"
+        "link": "https://saber.imb.br/imovel/99"
+      },
+      {
+        "codigo": 197,
+        "empreendimento": "Reserva Laguna",
+        "bairro": "Jardim Bela Vista",
+        "cidade": "Indaiatuba",
+        "tipo": "Apartamento",
+        "categoria_crm": "lancamento",
+        "referencia_externa": null,
+        "preco": 532231.0,
+        "area_total_m2": null,
+        "area_construida_m2": 57.0,
+        "quartos": 2,
+        "suites": null,
+        "banheiros": null,
+        "vagas": null,
+        "condominio_mensal": null,
+        "iptu_mensal": null,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": "2028-07",
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/197"
       },
       {
         "codigo": 136,
@@ -787,7 +1021,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/136"
+        "link": "https://saber.imb.br/imovel/136"
       },
       {
         "codigo": 80,
@@ -813,7 +1047,7 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/80"
+        "link": "https://saber.imb.br/imovel/80"
       },
       {
         "codigo": 168,
@@ -839,24 +1073,76 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/168"
+        "link": "https://saber.imb.br/imovel/168"
       }
     ]
   },
   "casas_em_condominio": {
-    "criterio": "Só o tipo estruturado 'Casa de Condomínio' do nosso cadastro, sem divergência ou confirmação pendente. Amostra pequena porque o cadastro classifica assim poucas casas: há casas com valor mensal de condomínio cadastradas apenas como 'Casa', e elas não entram sem essa confirmação de tipo.",
-    "universo_ativos": 11,
-    "entraram": 7,
+    "criterio": "Só as casas em condomínio que a gente tem certeza. Lista curta, mas certa. Melhor assim do que uma lista grande com número errado.",
+    "universo_ativos": 24,
+    "entraram": 20,
     "ficaram_fora": 4,
     "motivos_fora": {
       "divergência aberta no cadastro (preço, área, referência ou identidade)": 3,
       "confirmação pendente antes de publicar": 1
     },
     "lacuna_do_crm": {
-      "casas_tipo_casa_com_condominio_mensal": 14,
+      "casas_tipo_casa_com_condominio_mensal": 1,
       "nota": "Não incluídas: o tipo estruturado não confirma condomínio."
     },
     "imoveis": [
+      {
+        "codigo": 15,
+        "empreendimento": null,
+        "bairro": "Villa VIC",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 305000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 55.34,
+        "quartos": 2,
+        "suites": null,
+        "banheiros": 1,
+        "vagas": 1,
+        "condominio_mensal": 400.0,
+        "iptu_mensal": 50.0,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/15"
+      },
+      {
+        "codigo": 117,
+        "empreendimento": null,
+        "bairro": "Jardins do Império",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 915000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 105.0,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 1,
+        "vagas": 2,
+        "condominio_mensal": 350.0,
+        "iptu_mensal": 138.98,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/117"
+      },
       {
         "codigo": 165,
         "empreendimento": null,
@@ -881,7 +1167,33 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/165"
+        "link": "https://saber.imb.br/imovel/165"
+      },
+      {
+        "codigo": 13,
+        "empreendimento": null,
+        "bairro": "Chácara Belvedere",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1000000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 128.82,
+        "quartos": 3,
+        "suites": 1,
+        "banheiros": 3,
+        "vagas": 3,
+        "condominio_mensal": 500.0,
+        "iptu_mensal": 178.48,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/13"
       },
       {
         "codigo": 170,
@@ -907,12 +1219,12 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/170"
+        "link": "https://saber.imb.br/imovel/170"
       },
       {
         "codigo": 167,
         "empreendimento": null,
-        "bairro": "Park Gran Reserve",
+        "bairro": "Loteamento Park Gran ReserveGran Reserve",
         "cidade": "Indaiatuba",
         "tipo": "Casa de Condomínio",
         "categoria_crm": "usado",
@@ -933,7 +1245,137 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/167"
+        "link": "https://saber.imb.br/imovel/167"
+      },
+      {
+        "codigo": 29,
+        "empreendimento": null,
+        "bairro": "Jardim Laguna",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1280000.0,
+        "area_total_m2": 300.0,
+        "area_construida_m2": 173.0,
+        "quartos": 3,
+        "suites": 3,
+        "banheiros": 3,
+        "vagas": 2,
+        "condominio_mensal": 560.0,
+        "iptu_mensal": 227.0,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/29"
+      },
+      {
+        "codigo": 40,
+        "empreendimento": null,
+        "bairro": "Park Gran Reserve",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1360000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 156.0,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 4,
+        "vagas": 4,
+        "condominio_mensal": 300.0,
+        "iptu_mensal": 150.0,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/40"
+      },
+      {
+        "codigo": 157,
+        "empreendimento": null,
+        "bairro": "Park Gran Reserve",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1360000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 131.12,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 4,
+        "vagas": 4,
+        "condominio_mensal": 390.0,
+        "iptu_mensal": 215.07,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/157"
+      },
+      {
+        "codigo": 49,
+        "empreendimento": null,
+        "bairro": "Terra Magna",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1490000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 283.0,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 4,
+        "vagas": 4,
+        "condominio_mensal": 425.0,
+        "iptu_mensal": 393.0,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/49"
+      },
+      {
+        "codigo": 152,
+        "empreendimento": null,
+        "bairro": "Park Gran Reserve",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1500000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 156.0,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 4,
+        "vagas": 4,
+        "condominio_mensal": 390.0,
+        "iptu_mensal": 215.08,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/152"
       },
       {
         "codigo": 164,
@@ -959,7 +1401,59 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/164"
+        "link": "https://saber.imb.br/imovel/164"
+      },
+      {
+        "codigo": 150,
+        "empreendimento": null,
+        "bairro": "Park Gran Reserve",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1650000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 187.0,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 4,
+        "vagas": 4,
+        "condominio_mensal": 389.14,
+        "iptu_mensal": 216.53,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/150"
+      },
+      {
+        "codigo": 72,
+        "empreendimento": null,
+        "bairro": "Jardim Residencial Dona Maria José",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1750000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 190.0,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 4,
+        "vagas": 4,
+        "condominio_mensal": 270.0,
+        "iptu_mensal": 250.0,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/72"
       },
       {
         "codigo": 166,
@@ -985,7 +1479,33 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/166"
+        "link": "https://saber.imb.br/imovel/166"
+      },
+      {
+        "codigo": 151,
+        "empreendimento": null,
+        "bairro": "Jardim Vista Verde",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 1950000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 285.82,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 5,
+        "vagas": 4,
+        "condominio_mensal": 778.0,
+        "iptu_mensal": 387.08,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/151"
       },
       {
         "codigo": 173,
@@ -1011,7 +1531,33 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/173"
+        "link": "https://saber.imb.br/imovel/173"
+      },
+      {
+        "codigo": 47,
+        "empreendimento": null,
+        "bairro": "Jardim Residencial Dona Maria José",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 2190000.0,
+        "area_total_m2": null,
+        "area_construida_m2": 190.0,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 4,
+        "vagas": 4,
+        "condominio_mensal": 330.0,
+        "iptu_mensal": 330.0,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/47"
       },
       {
         "codigo": 176,
@@ -1037,7 +1583,33 @@
         "modelo_venda": null,
         "entrega_prevista_oficial": null,
         "condicoes_venda": null,
-        "link": "https://cod.saber.imb.br/176"
+        "link": "https://saber.imb.br/imovel/176"
+      },
+      {
+        "codigo": 153,
+        "empreendimento": null,
+        "bairro": "Jardim Residencial Dona Maria José",
+        "cidade": "Indaiatuba",
+        "tipo": "Casa de Condomínio",
+        "categoria_crm": "usado",
+        "referencia_externa": null,
+        "preco": 2480000.0,
+        "area_total_m2": 300.0,
+        "area_construida_m2": 225.0,
+        "quartos": 3,
+        "suites": null,
+        "banheiros": 3,
+        "vagas": 4,
+        "condominio_mensal": 390.0,
+        "iptu_mensal": 380.91,
+        "registro": null,
+        "matricula": null,
+        "decreto": null,
+        "cartorio": null,
+        "modelo_venda": null,
+        "entrega_prevista_oficial": null,
+        "condicoes_venda": null,
+        "link": "https://saber.imb.br/imovel/153"
       }
     ]
   }

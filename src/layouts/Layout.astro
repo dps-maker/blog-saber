@@ -14,8 +14,9 @@ import SiteVerification from '~/components/common/SiteVerification.astro';
 import Analytics from '~/components/common/Analytics.astro';
 import Intersect from '~/components/common/Intersect.astro';
 
-// Comment the line below to disable View Transitions
-import { ClientRouter } from 'astro:transitions';
+// Sem troca de página sem recarregar (decisão de 18/12/2026): esse truque
+// segurava o clique em link que sai do blog, como saber.imb.br/ e
+// saber.imb.br/imovel/<código>. Navegação normal da internet, sempre.
 
 import type { MetaData as MetaDataType } from '~/types';
 
@@ -40,9 +41,6 @@ const { language, textDirection } = I18N;
     <Analytics />
 
     <link rel="preconnect" href="https://images.unsplash.com" />
-
-    <!-- Comment the line below to disable View Transitions -->
-    <ClientRouter fallback="swap" />
 
     <!-- Extra head content from pages: structured data, rel=prev/next, … -->
     <slot name="head" />
