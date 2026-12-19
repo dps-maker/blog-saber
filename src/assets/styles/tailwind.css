@@ -194,3 +194,80 @@
     font-size: 1.05rem;
   }
 }
+
+/* Cartão de captura de e-mail: uma caixa só, com as palavras do blog.
+   O formulário do Kit vem com título e subtítulo próprios, fundo, borda e
+   respiro grande. Dentro da nossa caixa isso virava caixinha dentro de
+   caixinha, e o título dele saía gigante: 27px no Kit, vezes 1,5 do título
+   de dentro, uns 40px, ocupando meia tela do celular (foto de Diego,
+   18/12/2026). Aqui o formulário fica enxuto: campo de e-mail, caixinhas do
+   que a pessoa procura e botão. Título, texto e data são da nossa caixa,
+   que muda conforme o artigo. A frase de privacidade e a marca do Kit
+   continuam visíveis. */
+.captacao-email .formkit-form {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  max-width: none !important;
+  overflow: visible !important;
+  font: inherit;
+}
+.captacao-email .formkit-form .formkit-header,
+.captacao-email .formkit-form .formkit-subheader,
+.captacao-email .formkit-form .formkit-background {
+  display: none !important;
+}
+.captacao-email .formkit-form [data-style='minimal'] {
+  padding: 0 !important;
+}
+.captacao-email .formkit-form .formkit-fields {
+  margin: 0 !important;
+}
+.captacao-email .formkit-form .formkit-field {
+  margin: 0 0 0.75rem 0 !important;
+  min-width: 0 !important;
+}
+.captacao-email .formkit-form .formkit-input {
+  font-size: 1rem !important; /* menor que isso, o celular dá zoom sozinho */
+  line-height: 1.4;
+  padding: 0.7rem 0.8rem !important;
+  border-radius: 0.5rem !important;
+  color: #111827 !important;
+}
+.captacao-email .formkit-form legend {
+  color: inherit !important;
+  font-size: 0.95rem;
+  font-weight: 600 !important;
+  margin-bottom: 0.5rem !important;
+}
+.captacao-email .formkit-form .formkit-checkboxes {
+  color: inherit !important;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  margin-bottom: 0.45rem !important;
+}
+.captacao-email .formkit-form .formkit-submit {
+  margin: 0.25rem 0 0 0 !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  border-radius: 0.5rem !important;
+}
+.captacao-email .formkit-form .formkit-submit > span {
+  padding: 0.75rem 1.25rem !important;
+}
+.captacao-email .formkit-form .formkit-alert {
+  margin: 0 0 0.75rem 0 !important;
+  font-size: 0.9rem;
+  text-align: left !important;
+}
+.captacao-email .formkit-form .formkit-guarantee {
+  font-size: 0.78rem !important;
+  line-height: 1.45;
+  margin: 0.6rem 0 0 0 !important;
+  text-align: left !important;
+  color: inherit !important;
+  opacity: 0.75;
+}
+.captacao-email .formkit-form .formkit-powered-by-convertkit-container {
+  margin: 0.5rem 0 0 0 !important;
+}

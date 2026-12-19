@@ -17,6 +17,15 @@ export interface Props {
 }
 
 const { intencao = 'geral', id = 'captacao' } = Astro.props;
+
+// O Kit manda o navegador guardar o formulário por 4 horas
+// (Cache-Control: max-age=14400, conferido em 18/12/2026). Marcador fixo
+// prende a versão guardada: foi por isso que o celular continuou mostrando
+// o texto velho depois de duas edições no mesmo dia. Este marcador é a hora
+// da última edição do formulário no painel do Kit. Editou o formulário?
+// Troque esta linha no mesmo trabalho, senão quem já abriu o blog pode ver a
+// versão velha por até 4 horas.
+const FORMULARIO_KIT_VERSAO = '2026-12-18-2142';
 const oferta = OFERTAS[intencao];
 ---
 
@@ -30,16 +39,19 @@ const oferta = OFERTAS[intencao];
 }
 <aside
   id={id}
-  class="not-prose my-10 rounded-2xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm scroll-mt-[90px]"
+  class="captacao-email not-prose my-10 rounded-2xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm scroll-mt-[90px]"
 >
   <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">Preços conferidos em {data}</p>
-  <h2 class="text-xl sm:text-2xl font-bold font-heading dark:text-slate-100 leading-tight mb-3">
+  <h2 class="text-lg sm:text-xl font-bold font-heading dark:text-slate-100 leading-snug mb-2">
     {oferta.titulo}
   </h2>
-  <p class="text-muted dark:text-slate-400 mb-5">{oferta.texto}</p>
-  <script async data-uid="d188d73e78" src="https://sabernovidades.kit.com/d188d73e78/index.js?v=2026-12-18" is:inline
-  ></script>
-  <p class="text-xs text-muted dark:text-slate-500 mt-4">
+  <p class="text-[0.95rem] leading-relaxed text-muted dark:text-slate-400 mb-4">{oferta.texto}</p>
+  <script
+    async
+    data-uid="d188d73e78"
+    src={`https://sabernovidades.kit.com/d188d73e78/index.js?v=${FORMULARIO_KIT_VERSAO}`}
+    is:inline></script>
+  <p class="text-xs text-muted dark:text-slate-500 mt-3 leading-relaxed">
     Imóvel vende e preço muda. Antes de decidir, confirme com a gente. A lista de agora está em{' '}
     <a class="text-primary hover:opacity-80" href={TABELA_URL}>saber.imb.br/blog/tabela-conferida</a>. Imobiliária Saber
     (CRECI/SP 37538-J). Pode sair da lista quando quiser.
