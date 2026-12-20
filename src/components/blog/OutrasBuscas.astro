@@ -1,0 +1,43 @@
+---
+// Links entre as paginas de busca (2026-12-20).
+// Uma lista so, aqui, para pagina nova nao nascer escondida:
+// criou pagina de busca, entra nesta lista e aparece em todas.
+// `atual` e o endereco da pagina onde a pessoa ja esta, para
+// nao oferecer a ela a pagina que ela ja esta lendo.
+
+export interface Props {
+  atual?: string;
+}
+
+const { atual } = Astro.props;
+
+const BUSCAS = [
+  { href: '/blog/casas-ate-400-mil-em-indaiatuba', rotulo: 'Casas até R$ 400 mil' },
+  { href: '/blog/apartamentos-a-venda-em-indaiatuba', rotulo: 'Apartamentos à venda' },
+  { href: '/blog/casas-em-condominio-em-indaiatuba', rotulo: 'Casas em condomínio' },
+  { href: '/blog/lotes-em-condominio-em-indaiatuba', rotulo: 'Lotes em condomínio' },
+  { href: '/blog/lancamentos-em-indaiatuba', rotulo: 'Lançamentos, ainda em obra' },
+  { href: '/blog/tabela-conferida', rotulo: 'Todos os imóveis da lista' },
+  { href: '/blog/vender-seu-imovel-em-indaiatuba', rotulo: 'Quer vender seu imóvel?' },
+];
+
+const outras = BUSCAS.filter((b) => b.href !== atual);
+---
+
+<nav class="not-prose mb-10" aria-label="Outras procuras em Indaiatuba">
+  <h2 class="text-lg font-bold font-heading dark:text-slate-100 mb-3">Procurando outra coisa em Indaiatuba?</h2>
+  <ul class="flex flex-wrap gap-2">
+    {
+      outras.map((b) => (
+        <li>
+          <a
+            class="inline-block rounded-full border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2 text-sm font-semibold text-primary hover:opacity-80"
+            href={b.href}
+          >
+            {b.rotulo}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

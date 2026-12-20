@@ -1,0 +1,25 @@
+---
+import PaginaBusca from '~/components/blog/PaginaBusca.astro';
+
+export const prerender = true;
+---
+
+<PaginaBusca
+  titulo="Casas em condomínio em Indaiatuba"
+  descricao="Casas em condomínio fechado em Indaiatuba com foto, tamanho, quartos, preço e o condomínio por mês quando a gente sabe, na lista da Imobiliária Saber com a data escrita."
+  atual="/blog/casas-em-condominio-em-indaiatuba"
+  intencao="casa-condominio"
+  textos={[
+    'Casa em condomínio troca uma coisa pela outra. Você ganha portão, rua calma e criança brincando lá fora. Você perde em distância, em regra do condomínio e no custo de todo mês. Não tem lado certo. Tem o lado que cabe na sua rotina.',
+    'Casa mais cara nem sempre custa mais por mês. Tem condomínio de casa grande com valor mensal menor que condomínio de casa menor. Por isso, quando a gente sabe o condomínio e o IPTU, os dois estão no cartão, junto do preço. Confira a casa, não só o nome do condomínio.',
+    'Condomínio novo pode ter obra do lado por anos, com betoneira ligada às sete da manhã onde prometeram silêncio. Condomínio pronto, com gente morando, é mais calmo, e costuma vender mais rápido um dia. Passe lá numa segunda-feira, não só no domingo à tarde.',
+    'Para quem não serve: para quem faz tudo a pé, ou não quer regra para fachada, festa e cachorro. E para quem tem filho em escola longe dali: pai que vira motorista do filho cansa rápido. Faça o caminho da escola às 7h15 de uma terça, e olhe o relógio.',
+  ]}
+  filtro={{
+    titulo: 'Casas em condomínio que a gente tem hoje',
+    explicacao: 'Do preço mais baixo para o mais alto, com o custo do mês quando a gente sabe.',
+    secoes: ['casas-condominio'],
+    limite: 60,
+    whatsapp: 'Olá! Vi a página de casas em condomínio em Indaiatuba no blog da Imobiliária Saber e quero saber mais.',
+  }}
+/>

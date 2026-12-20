@@ -1,6 +1,7 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
+import OutrasBuscas from '~/components/blog/OutrasBuscas.astro';
 import tabela from '~/data/tabela-viva.json';
 
 export const prerender = true;
@@ -100,6 +101,8 @@ const metadata = {
       {' '}e diga o código do imóvel. A gente confirma se ele ainda está à venda.
     </p>
 
+
+    <OutrasBuscas atual="/blog/tabela-conferida" />
 
     <div class="mb-10 flex flex-col sm:flex-row gap-3">
       <input id="busca" type="search" placeholder="Procurar por bairro, nome ou código" class="flex-1 border border-gray-300 dark:border-slate-700 dark:bg-slate-900 rounded-xl px-4 py-3 text-sm" />
