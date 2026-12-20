@@ -1,6 +1,6 @@
 {
  "titulo": "Todos os imóveis da Imobiliária Saber em Indaiatuba",
- "data_de_geracao": "2026-12-19",
+ "data_de_geracao": "2026-12-20",
  "catalogo_ativos_no_crm": 139,
  "conferidos": 38,
  "conferidos_dono": 5,
@@ -2476,7 +2476,7 @@
      "cartorio": null,
      "condicoes_venda": null,
      "categoria_crm": "lancamento",
-     "entrega_prevista_oficial": "2029-12",
+     "entrega_prevista_oficial": null,
      "conferido": "empresa",
      "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13593/originals/f6ea6e7a-8c61-447a-9aa3-0620cfabc9f1.webp",
      "link": "https://saber.imb.br/imovel/200"
