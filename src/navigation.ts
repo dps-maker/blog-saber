@@ -4,6 +4,10 @@ export const headerData = {
       text: 'Índice de Artigos',
       href: '/blog/all-posts',
     },
+    {
+      text: 'Vender seu imóvel',
+      href: '/blog/vender-seu-imovel-em-indaiatuba',
+    },
   ],
   actions: [
     {
