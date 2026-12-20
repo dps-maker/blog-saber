@@ -9,6 +9,10 @@ tags:
  - jardim-beija-flor
  - bairros-de-indaiatuba
  - casa-de-rua
+imoveis:
+  titulo: "Imóveis à venda — Jardim Beija Flor, Indaiatuba"
+  bairros: ["Jardim Beija Flor"]
+  temaSecoes: ["casas"]
 ---
 
 <p>Você visita a casa num domingo de manhã.</p>
@@ -89,8 +93,6 @@ tags:
 
 <p>Se o Jardim Beija Flor passar nesses testes, ele merece estar na sua lista. Se não passar, você descobriu antes de assinar. É para isso que serve conferir.</p>
 
-<p>Quer ajuda para olhar casas em Indaiatuba com esse cuidado?</p>
 
-<p><a href="https://wa.me/5519971470708?text=Ola!%20Li%20o%20texto%20sobre%20o%20Jardim%20Beija%20Flor%20no%20blog%20da%20Imobiliaria%20Saber%20e%20quero%20saber%20mais." target="_blank" rel="noopener noreferrer" style="display: inline-block; border-radius: 12px; padding: 12px 20px; font-weight: 700; background: #098B18; color: #ffffff !important; text-decoration: none;">Falar com a Imobiliária Saber no WhatsApp</a></p>
 
 <p>Imobiliária Saber (CRECI/SP 37538-J)</p>
