@@ -5,6 +5,7 @@ import SocialShare from '~/components/common/SocialShare.astro';
 import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
 import ImoveisDoTema from '~/components/blog/ImoveisDoTema.astro';
 import { detectarIntencao } from '~/utils/captacao';
+import tabelaViva from '~/data/tabela-viva.json';
 
 import { getPermalink } from '~/utils/permalinks';
 import { getFormattedDate } from '~/utils/utils';
@@ -23,6 +24,62 @@ const intencao = detectarIntencao([
   post.category?.title,
   post.tags?.map((t) => t.title).join(' '),
 ]);
+// Lista viva em TODO artigo (Diego, 2026-12-20, caso Dona Lucilla).
+// O bloco nasceu dependendo de "imoveis:" no cabecalho, e so 8 de 117
+// textos tinham a marcacao: os outros 109, escritos antes do bloco
+// existir, nao mostravam imovel nenhum. Nao foi a lista que sumiu, foi
+// a marcacao que nunca chegou neles. Esperar a revisao texto a texto
+// deixaria a maioria sem lista por meses, entao o molde decide sozinho
+// quando o artigo nao declara nada:
+// - Bairro escrito no ENDERECO do artigo e presente na lista viva:
+//   mostra primeiro aquele bairro; sem imovel la, o tema em outros
+//   bairros, com o aviso claro que ja existia. So o endereco conta,
+//   porque etiqueta e titulo citam Centro e vizinho de passagem e
+//   dariam bairro errado.
+// - Sem bairro no endereco: mostra o tema do texto (apartamento,
+//   lote, casa em condominio, chacara, ou casas e sobrados), com o
+//   bairro de cada imovel no cartao, sem fingir proximidade.
+// Quem declara "imoveis:" continua mandando: a revisao da madrugada
+// e o SaberGerador refinam bairro e tema, e isso vence o automatico.
+const normalizar = (s: string) =>
+  ` ${s
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()} `;
+const textoDoArtigo = normalizar(
+  [post.slug, post.title, post.category?.title ?? '', ...(post.tags?.map((t) => t.title) ?? [])].join(' ')
+);
+const temaAutomatico = /apartamento|kitnet|studio|loft|cobertura|verticaliza|dois dormitorios/.test(textoDoArtigo)
+  ? 'apartamentos'
+  : /chacara|recreio campestre/.test(textoDoArtigo)
+    ? 'outros'
+    : / (lote|lotes|terreno|terrenos|loteamento) /.test(textoDoArtigo)
+      ? 'lotes'
+      : /condominio/.test(textoDoArtigo)
+        ? 'casas-condominio'
+        : 'casas';
+const TITULOS_TEMA: Record<string, string> = {
+  'casas-condominio': 'Casas em condomínio à venda em Indaiatuba',
+  casas: 'Casas e sobrados à venda em Indaiatuba',
+  apartamentos: 'Apartamentos à venda em Indaiatuba',
+  lotes: 'Lotes e terrenos à venda em Indaiatuba',
+  outros: 'Chácaras e imóveis comerciais à venda em Indaiatuba',
+};
+const bairroNoEndereco = [...new Set(tabelaViva.secoes.flatMap((s) => s.imoveis.map((i) => i.bairro)))]
+  .sort((a, b) => b.length - a.length)
+  .find((b) => normalizar(post.slug).includes(normalizar(b)));
+const filtroImoveis =
+  post.imoveis ??
+  (bairroNoEndereco
+    ? {
+        titulo: `Imóveis à venda — ${bairroNoEndereco}, Indaiatuba`,
+        bairros: [bairroNoEndereco],
+        temaSecoes: [temaAutomatico],
+      }
+    : { titulo: TITULOS_TEMA[temaAutomatico], secoes: [temaAutomatico] });
+
 ---
 
 <section class="py-8 sm:py-16 lg:py-20 mx-auto">
@@ -93,7 +150,7 @@ const intencao = detectarIntencao([
       <slot />
     </div>
     <div class="mx-auto px-6 sm:px-6 max-w-3xl">
-      <ImoveisDoTema filtro={post.imoveis} />
+      <ImoveisDoTema filtro={filtroImoveis} />
       <CaptacaoEmail intencao={intencao} />
     </div>
     <div class="mx-auto px-6 sm:px-6 max-w-3xl mt-8 flex justify-between flex-col sm:flex-row">

@@ -10,6 +10,10 @@ tags:
   - estilo-de-vida
   - jardim-residencial-dona-lucilla
   - indaiatuba
+imoveis:
+  titulo: "Imóveis à venda — Jardim Residencial Dona Lucilla, Indaiatuba"
+  bairros: ["Jardim Residencial Dona Lucilla", "Dona Lucilla"]
+  temaSecoes: ["casas-condominio"]
 ---
 
 Existe uma silenciosa ilusão contemporânea que atribui à força de vontade a capacidade exclusiva de orquestrar a serenidade. Ensina-se, em manuais de produtividade e discursos de autoaperfeiçoamento, que bastam disciplina matinal, alguns minutos de meditação orientada por aplicativos e uma dieta cronometrada para que o indivíduo permaneça imune à fragmentação da atenção e ao desgaste mental. Trata-se de uma promessa sedutora, mas desprovida de ancoragem material. A mente humana não opera no vácuo de intenções abstratas; ela reage, a cada segundo, aos estímulos cinéticos, visuais e acústicos do espaço físico que a cerca.
