@@ -86,9 +86,9 @@ const dinheiro = (v: unknown) =>
     : 'Preço no WhatsApp';
 const detalhes = (i: Imovel) =>
   [
-    typeof i.quartos === 'number' ? `${i.quartos} quartos` : null,
-    typeof i.suites === 'number' ? `${i.suites} suítes` : null,
-    typeof i.vagas === 'number' ? `${i.vagas} vagas` : null,
+    typeof i.quartos === 'number' ? `${i.quartos} ${i.quartos === 1 ? 'quarto' : 'quartos'}` : null,
+    typeof i.suites === 'number' ? `${i.suites} ${i.suites === 1 ? 'suíte' : 'suítes'}` : null,
+    typeof i.vagas === 'number' ? `${i.vagas} ${i.vagas === 1 ? 'vaga' : 'vagas'}` : null,
     typeof i.area_construida_m2 === 'number'
       ? `${i.area_construida_m2.toLocaleString('pt-BR', { maximumFractionDigits: 2 })} m²`
       : typeof i.area_total_m2 === 'number'
@@ -157,8 +157,8 @@ const entrega = (i: Imovel) => {
                   <p class="text-sm font-semibold mt-2 text-amber-700 dark:text-amber-400">
                     Ainda não está pronto para morar
                     {entrega(i)
-                      ? `. Fica pronto em ${entrega(i)}`
-                      : '. A empresa ainda não deu a data para a gente. Pergunte antes de decidir'}
+                      ? `. Fica pronto em ${entrega(i)}.`
+                      : '. A empresa ainda não deu a data para a gente. Pergunte antes de decidir.'}
                   </p>
                 )}
                 {i.conferido && (

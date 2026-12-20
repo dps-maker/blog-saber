@@ -25,7 +25,8 @@ const dinheiro = (v: unknown) =>
     : 'Pergunte o preço no WhatsApp';
 const area = (v: unknown) =>
   typeof v === 'number' ? `${v.toLocaleString('pt-BR', { maximumFractionDigits: 2 })} m²` : null;
-const numero = (v: unknown, rotulo: string) => (typeof v === 'number' ? `${v} ${rotulo}` : null);
+const numero = (v: unknown, rotulo: string) =>
+  typeof v === 'number' ? `${v} ${v === 1 ? rotulo.slice(0, -1) : rotulo}` : null;
 
 const detalhes = (i: Imovel) =>
   [
