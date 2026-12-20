@@ -1,6 +1,5 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
-import tabela from '~/data/tabela-viva.json';
 
 export const prerender = true;
 
@@ -9,15 +8,18 @@ export const prerender = true;
 // vender, e tem um convite só, o WhatsApp. Cartão de e-mail aqui
 // dividiria a atenção e pediria dado de quem só quer conversar.
 // Nenhum documento se pede nesta página, e não há formulário:
-// documento só na conversa. O número de imóveis vem da mesma lista
-// viva da página de imóveis e muda sozinho quando o catálogo muda.
+// documento só na conversa. Aqui se diz "centenas de imóveis", sem
+// número vivo (Diego, 2026-12-20): o número vivo conta anúncios, e
+// anúncio de lançamento é um só para várias unidades. Somando usados
+// e as unidades dos prédios e loteamentos, são centenas de verdade.
+// O texto explica a conta, para não parecer enfeite. O número vivo
+// continua onde ele é a verdade certa: na lista de imóveis, nas
+// páginas de busca e no cartão de e-mail, que contam anúncios.
 // Sem data visível aqui (Diego, 2026-12-20): isto é página de serviço,
 // não artigo nem notícia. Data na tela dá ar de texto velho e não muda
 // a decisão de quem vende. A data continua onde ela importa: na lista
 // de imóveis, que é retrato do catálogo, e no cabeçalho dos artigos,
 // com data de revisão de verdade. Sem promessa de prazo ou de preço.
-
-const total = tabela.catalogo_ativos_no_crm;
 
 const whatsapp = `https://wa.me/5519971470708?text=${encodeURIComponent(
   'Olá! Quero vender meu imóvel em Indaiatuba. Vim pela página do blog da Imobiliária Saber.'
@@ -41,8 +43,10 @@ const metadata = {
       passa direto. Quando alguém chama, é de noite, e a resposta só sai no dia seguinte.
     </p>
     <p class="text-muted dark:text-slate-400 mb-10">
-      A Imobiliária Saber (CRECI/SP 37538-J) faz essa parte por você. Só venda, só em Indaiatuba. São {total} imóveis
-      à venda na cidade na nossa lista. O seu entra nessa lista, com os dados conferidos com você.
+      A Imobiliária Saber (CRECI/SP 37538-J) faz essa parte por você. Só venda, só em Indaiatuba. São centenas de
+      imóveis à venda na cidade com a gente. A conta é simples: além das casas, apartamentos e lotes de proprietário,
+      cada lançamento aparece uma vez no site, mas por trás dele há várias unidades. Em prédio e loteamento grande,
+      são dezenas de apartamentos ou lotes. O seu entra nessa lista, com os dados conferidos com você.
     </p>
 
     <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">Onde o seu imóvel aparece</h2>
