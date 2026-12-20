@@ -3,6 +3,7 @@ import Layout from '~/layouts/PageLayout.astro';
 import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
 import ImoveisDoTema, { type FiltroImoveis } from '~/components/blog/ImoveisDoTema.astro';
 import OutrasBuscas from '~/components/blog/OutrasBuscas.astro';
+import MeAvisa from '~/components/blog/MeAvisa.astro';
 import type { Intencao } from '~/utils/captacao';
 
 // Molde das paginas de busca (2026-12-20).
@@ -25,9 +26,13 @@ export interface Props {
   filtro: FiltroImoveis;
   atual: string;
   intencao?: Intencao;
+  // O que a pagina ja sabe da procura, para a mensagem do
+  // "me avisa" ja ir escrita com isso (ver MeAvisa.astro).
+  avisoProcura?: string;
+  avisoAte?: string;
 }
 
-const { titulo, descricao, textos, filtro, atual, intencao = 'geral' } = Astro.props;
+const { titulo, descricao, textos, filtro, atual, intencao = 'geral', avisoProcura, avisoAte } = Astro.props;
 
 const metadata = { title: titulo, description: descricao };
 ---
@@ -45,6 +50,8 @@ const metadata = { title: titulo, description: descricao };
     <ImoveisDoTema filtro={filtro} />
 
     <OutrasBuscas atual={atual} />
+
+    <MeAvisa procura={avisoProcura} ate={avisoAte} />
 
     <CaptacaoEmail intencao={intencao} />
 
