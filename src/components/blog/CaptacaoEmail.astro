@@ -5,37 +5,39 @@ import { OFERTAS, TABELA_URL, TEMAS_BUSCA, type Intencao } from '~/utils/captaca
 // A data continua escrita na pagina da lista em si
 // (src/pages/blog/tabela-conferida.astro), que e onde ela importa.
 // Nao voltar com "gratis" nem com promessa de frequencia.
+//
+// FORMULARIO COM AS CINCO OPCOES (Diego, 2026-12-20).
+// Diego pediu as cinco paginas de busca virando as opcoes de
+// "O que voce procura?". A primeira tentativa trocava as caixas por
+// script, so nas paginas de busca, depois que o formulario do Kit
+// carregava. Diego abriu o blog e continuou vendo as tres antigas:
+// nos artigos era de proposito, e script que mexe no formulario de
+// outro servico e fragil por natureza. Erro nosso.
+//
+// Agora o formulario e nosso, escrito na pagina: as cinco opcoes
+// aparecem em todo lugar, artigo e pagina de busca, com o tema da
+// pagina ja marcado quando e pagina de busca. O envio vai direto
+// para o mesmo FormBlogSaber no Kit (formulario 8984117, o mesmo
+// endereco e os mesmos campos que o formulario do Kit mandava:
+// email_address e tags[] com o numero da etiqueta). A confirmacao
+// em duas etapas continua sendo do Kit.
+//
+// Pendente no painel do Kit: o formulario la ainda tem as tres
+// caixas antigas. A API do Kit nao edita formulario (so lista), entao
+// acrescentar as cinco etiquetas no painel do FormBlogSaber e passo
+// de navegador, para o Kit reconhecer as etiquetas novas no envio.
 
 export interface Props {
   intencao?: Intencao;
   id?: string;
-  // Pagina de busca: troca as caixas do Kit pelos cinco temas,
-  // com o desta pagina ja marcado (ver TEMAS_BUSCA).
+  // Pagina de busca: o tema desta pagina ja vem marcado.
   paginaBusca?: string;
 }
 
 const { intencao = 'geral', id = 'captacao', paginaBusca } = Astro.props;
-const temas = paginaBusca ? TEMAS_BUSCA.map((x) => ({ ...x, marcado: x.pagina === paginaBusca })) : null;
-
-// O Kit manda o navegador guardar o formulário por 4 horas
-// (Cache-Control: max-age=14400, conferido em 18/12/2026). Marcador fixo
-// prende a versão guardada: foi por isso que o celular continuou mostrando
-// o texto velho depois de duas edições no mesmo dia. Este marcador é a hora
-// da última edição do formulário no painel do Kit. Editou o formulário?
-// Troque esta linha no mesmo trabalho, senão quem já abriu o blog pode ver a
-// versão velha por até 4 horas.
-const FORMULARIO_KIT_VERSAO = '2026-12-18-2142';
 const oferta = OFERTAS[intencao];
 ---
 
-{
-  /*
-  Um formulário só em toda a página. O Kit não gosta do mesmo formulário
-  duas vezes, então a chamada do meio do artigo leva o leitor até aqui.
-  O formulário é o FormBlogSaber que já existe na conta; é nele que a
-  pessoa marca o que procura e ganha a etiqueta.
-*/
-}
 <aside
   id={id}
   class="captacao-email not-prose my-10 rounded-2xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm scroll-mt-[90px]"
@@ -44,58 +46,46 @@ const oferta = OFERTAS[intencao];
     {oferta.titulo}
   </h2>
   <p class="text-[0.95rem] leading-relaxed text-muted dark:text-slate-400 mb-4">{oferta.texto}</p>
-  <script
-    async
-    data-uid="d188d73e78"
-    src={`https://sabernovidades.kit.com/d188d73e78/index.js?v=${FORMULARIO_KIT_VERSAO}`}
-    is:inline></script>
 
-  {
-    temas && (
-      <script is:inline define:vars={{ temas, caixaId: id }}>
-        // O formulario do Kit chega depois, pelo script dele. Quando as
-        // caixas dele aparecerem nesta caixa, trocamos pelas cinco das
-        // paginas de busca. O envio continua sendo o do Kit, com
-        // tags[] e o numero de cada etiqueta. Se o Kit nao carregar,
-        // nada acontece e a pagina fica como estava.
-        (function () {
-          var caixa = document.getElementById(caixaId);
-          if (!caixa) return;
-          function tentar() {
-            var campo = caixa.querySelector('fieldset[data-group="checkboxes"]');
-            if (!campo || campo.dataset.temasBusca) return !!campo;
-            campo.dataset.temasBusca = '1';
-            campo.querySelectorAll('[data-group="checkbox"]').forEach(function (el) { el.remove(); });
-            temas.forEach(function (tema) {
-              var div = document.createElement('div');
-              div.className = 'formkit-checkboxes';
-              div.setAttribute('data-element', 'tags-checkboxes');
-              div.setAttribute('data-group', 'checkbox');
-              var input = document.createElement('input');
-              input.className = 'formkit-checkbox';
-              input.type = 'checkbox';
-              input.name = 'tags[]';
-              input.value = String(tema.tagId);
-              input.id = 'busca-tag-' + tema.tagId;
-              input.checked = !!tema.marcado;
-              var label = document.createElement('label');
-              label.htmlFor = input.id;
-              label.textContent = tema.rotulo;
-              div.appendChild(input);
-              div.appendChild(label);
-              campo.appendChild(div);
-            });
-            return true;
-          }
-          if (!tentar()) {
-            var obs = new MutationObserver(function () { if (tentar()) obs.disconnect(); });
-            obs.observe(caixa, { childList: true, subtree: true });
-            setTimeout(function () { obs.disconnect(); }, 30000);
-          }
-        })();
-      </script>
-    )
-  }
+  <form action="https://app.kit.com/forms/8984117/subscriptions" method="post">
+    <label class="sr-only" for={`${id}-email`}>Seu e-mail</label>
+    <input
+      id={`${id}-email`}
+      type="email"
+      name="email_address"
+      required
+      placeholder="Digite aqui o seu e-mail..."
+      class="w-full rounded-md border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-3 text-[0.95rem] dark:text-slate-100 mb-4"
+    />
+    <fieldset class="mb-4">
+      <legend class="text-[0.95rem] font-semibold dark:text-slate-100 mb-2">O que você procura?</legend>
+      {
+        TEMAS_BUSCA.map((tema) => (
+          <label class="flex items-center gap-2 py-1 text-[0.95rem] dark:text-slate-300 cursor-pointer">
+            <input
+              type="checkbox"
+              name="tags[]"
+              value={tema.tagId}
+              checked={tema.pagina === paginaBusca}
+              class="h-4 w-4"
+            />
+            {tema.rotulo}
+          </label>
+        ))
+      }
+    </fieldset>
+    <button
+      type="submit"
+      class="w-full rounded-md px-6 py-3 font-semibold text-white"
+      style="background-color: #098B18; color: #ffffff;"
+    >
+      Quero receber
+    </button>
+    <p class="text-xs text-muted dark:text-slate-500 mt-3 text-center">
+      Nós respeitamos sua privacidade. Você pode remover o seu cadastro a qualquer momento.
+    </p>
+  </form>
+
   <p class="text-xs text-muted dark:text-slate-500 mt-3 leading-relaxed">
     Imóvel vende e preço muda. Antes de decidir, confirme com a gente. A lista de agora está em{' '}
     <a class="text-primary hover:opacity-80" href={TABELA_URL}>saber.imb.br/blog/tabela-conferida</a>. Imobiliária Saber
