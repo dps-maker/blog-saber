@@ -1,5 +1,5 @@
 ---
-import { OFERTAS, TABELA_URL, type Intencao } from '~/utils/captacao';
+import { OFERTAS, TABELA_URL, TEMAS_BUSCA, type Intencao } from '~/utils/captacao';
 // Sem linha de data no comeco do cartao: Diego reviu em 2026-12-19 e
 // mandou tirar "Precos conferidos em 18 de dezembro de 2026" daqui.
 // A data continua escrita na pagina da lista em si
@@ -9,9 +9,13 @@ import { OFERTAS, TABELA_URL, type Intencao } from '~/utils/captacao';
 export interface Props {
   intencao?: Intencao;
   id?: string;
+  // Pagina de busca: troca as caixas do Kit pelos cinco temas,
+  // com o desta pagina ja marcado (ver TEMAS_BUSCA).
+  paginaBusca?: string;
 }
 
-const { intencao = 'geral', id = 'captacao' } = Astro.props;
+const { intencao = 'geral', id = 'captacao', paginaBusca } = Astro.props;
+const temas = paginaBusca ? TEMAS_BUSCA.map((x) => ({ ...x, marcado: x.pagina === paginaBusca })) : null;
 
 // O Kit manda o navegador guardar o formulário por 4 horas
 // (Cache-Control: max-age=14400, conferido em 18/12/2026). Marcador fixo
@@ -45,6 +49,53 @@ const oferta = OFERTAS[intencao];
     data-uid="d188d73e78"
     src={`https://sabernovidades.kit.com/d188d73e78/index.js?v=${FORMULARIO_KIT_VERSAO}`}
     is:inline></script>
+
+  {
+    temas && (
+      <script is:inline define:vars={{ temas, caixaId: id }}>
+        // O formulario do Kit chega depois, pelo script dele. Quando as
+        // caixas dele aparecerem nesta caixa, trocamos pelas cinco das
+        // paginas de busca. O envio continua sendo o do Kit, com
+        // tags[] e o numero de cada etiqueta. Se o Kit nao carregar,
+        // nada acontece e a pagina fica como estava.
+        (function () {
+          var caixa = document.getElementById(caixaId);
+          if (!caixa) return;
+          function tentar() {
+            var campo = caixa.querySelector('fieldset[data-group="checkboxes"]');
+            if (!campo || campo.dataset.temasBusca) return !!campo;
+            campo.dataset.temasBusca = '1';
+            campo.querySelectorAll('[data-group="checkbox"]').forEach(function (el) { el.remove(); });
+            temas.forEach(function (tema) {
+              var div = document.createElement('div');
+              div.className = 'formkit-checkboxes';
+              div.setAttribute('data-element', 'tags-checkboxes');
+              div.setAttribute('data-group', 'checkbox');
+              var input = document.createElement('input');
+              input.className = 'formkit-checkbox';
+              input.type = 'checkbox';
+              input.name = 'tags[]';
+              input.value = String(tema.tagId);
+              input.id = 'busca-tag-' + tema.tagId;
+              input.checked = !!tema.marcado;
+              var label = document.createElement('label');
+              label.htmlFor = input.id;
+              label.textContent = tema.rotulo;
+              div.appendChild(input);
+              div.appendChild(label);
+              campo.appendChild(div);
+            });
+            return true;
+          }
+          if (!tentar()) {
+            var obs = new MutationObserver(function () { if (tentar()) obs.disconnect(); });
+            obs.observe(caixa, { childList: true, subtree: true });
+            setTimeout(function () { obs.disconnect(); }, 30000);
+          }
+        })();
+      </script>
+    )
+  }
   <p class="text-xs text-muted dark:text-slate-500 mt-3 leading-relaxed">
     Imóvel vende e preço muda. Antes de decidir, confirme com a gente. A lista de agora está em{' '}
     <a class="text-primary hover:opacity-80" href={TABELA_URL}>saber.imb.br/blog/tabela-conferida</a>. Imobiliária Saber
