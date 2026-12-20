@@ -47,7 +47,7 @@ tags:
 
 <p>Na casa de rua, você entra e sai sem passar por portaria. O quintal, do tamanho que ele for, é só seu.</p>
 
-<p>Em geral, casa de rua não tem conta de condomínio todo mês. Mesmo assim, pergunte antes de assinar se existe alguma taxa de associação. IPTU tem, como em qualquer imóvel. IPTU é o imposto da Prefeitura sobre o imóvel.</p>
+<p>Em geral, casa de rua não tem conta de condomínio todo mês. Mesmo assim, pergunte antes de assinar se existe alguma taxa de associação.</p>
 
 <p>O outro lado também é claro. O lazer não fica dentro do portão. O parque é público e fica onde fica, então o caminho conta.</p>
 
