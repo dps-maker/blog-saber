@@ -24,6 +24,9 @@ import tabela from '~/data/tabela-viva.json';
 //     whatsapp: "Ola! Vi a pagina..."     # texto que ja vai escrito
 // Sem "imoveis" no frontmatter, o bloco nao aparece. Com filtro e nada na
 // lista, aparece a verdade, sem encher com imovel de outro tema.
+// Desenho nao e foto (2026-12-20): apartamento em obra sai com a frase
+// na tela. Lote de lancamento fica fora, porque foto aerea real nao e
+// desenho. Caso conferido a mao vem em foto_legenda, da lista viva.
 
 export interface FiltroImoveis {
   titulo?: string;
@@ -121,7 +124,12 @@ const entrega = (i: Imovel) => {
           {mostrados.map((i) => (
             <li class="bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm">
               {typeof i.foto === 'string' && i.foto && (
-                <img src={i.foto} alt={`${i.tipo} no ${i.bairro}, Indaiatuba`} loading="lazy" class="w-full h-40 object-cover" />
+                <img
+                    src={i.foto}
+                    alt={`${i.tipo} no ${i.bairro}, Indaiatuba`}
+                    loading="lazy"
+                    class={`w-full h-40 ${i.foto_inteira ? 'object-contain bg-white' : 'object-cover'}`}
+                  />
               )}
               <div class="p-5">
                 <p class="font-bold text-lg" style="color: #098B18;">
@@ -137,6 +145,11 @@ const entrega = (i: Imovel) => {
                   Código {i.codigo}
                   {detalhes(i) ? ` · ${detalhes(i)}` : ''}
                 </p>
+                {(i.foto_legenda || (i.categoria_crm === 'lancamento' && i.tipo === 'Apartamento')) && (
+                  <p class="text-xs text-muted dark:text-slate-400 mt-2">
+                    {i.foto_legenda ?? 'A imagem é desenho do projeto, não foto do prédio pronto.'}
+                  </p>
+                )}
                 {i.condicoes_venda && (
                   <p class="text-sm font-semibold mt-2 text-amber-700 dark:text-amber-400">{i.condicoes_venda}</p>
                 )}

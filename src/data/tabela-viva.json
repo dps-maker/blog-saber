@@ -150,7 +150,7 @@
     {
      "codigo": 167,
      "empreendimento": null,
-     "bairro": "Loteamento Park Gran ReserveGran Reserve",
+     "bairro": "Park Gran Reserve",
      "cidade": "Indaiatuba",
      "tipo": "Casa de Condomínio",
      "referencia_externa": null,
@@ -604,7 +604,8 @@
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
      "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13809/originals/4c740956-d10b-4efb-9251-70a7fb43149b.webp",
-     "link": "https://saber.imb.br/imovel/210"
+     "link": "https://saber.imb.br/imovel/210",
+     "foto_legenda": "A imagem é desenho do projeto, não foto da casa pronta."
     },
     {
      "codigo": 179,
@@ -712,7 +713,8 @@
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
      "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13795/originals/c14d05cf-12ec-45e4-af55-8fc3fbb2cf66.webp",
-     "link": "https://saber.imb.br/imovel/209"
+     "link": "https://saber.imb.br/imovel/209",
+     "foto_legenda": "A imagem é desenho do projeto, não foto da casa pronta."
     }
    ]
   },
@@ -3078,8 +3080,9 @@
      "categoria_crm": "lancamento",
      "entrega_prevista_oficial": null,
      "conferido": "empresa",
-     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_13778/originals/09a9b814-f2c5-443e-82c7-d66ae0b11c4d.webp",
-     "link": "https://saber.imb.br/imovel/207"
+     "foto": "/blog/images/imoveis/207-jardim-veneza-aerea.jpg",
+     "link": "https://saber.imb.br/imovel/207",
+     "foto_legenda": "Foto aérea do Jardim Veneza. Ela não marca o lote exato."
     },
     {
      "codigo": 206,
@@ -3564,8 +3567,10 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_12628/originals/e6459e9a-a19d-4178-8ebf-6787be1998f5.webp",
-     "link": "https://saber.imb.br/imovel/146"
+     "foto": "/blog/images/imoveis/146-planta-do-lote.jpg",
+     "link": "https://saber.imb.br/imovel/146",
+     "foto_inteira": true,
+     "foto_legenda": "Planta do lote, com as medidas. Não é foto do terreno."
     },
     {
      "codigo": 52,
