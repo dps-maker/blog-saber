@@ -76,6 +76,12 @@ const postCollection = defineCollection({
         precoMin: z.number().optional(),
         precoMax: z.number().optional(),
         limite: z.number().optional(),
+        categorias: z.array(z.string()).optional(),
+        condominioConhecido: z.boolean().optional(),
+        whatsapp: z.string().optional(),
+        // Bairro sem imovel: secoes do tema mostradas em outros
+        // bairros, com aviso claro (ImoveisDoTema.astro).
+        temaSecoes: z.array(z.string()).optional(),
       })
       .optional(),
 
