@@ -7,6 +7,8 @@
 // o que procura. Assim trocar a oferta um dia é editar este arquivo, e não
 // 116 artigos.
 
+import listaViva from '../data/tabela-viva.json';
+
 export type Intencao = 'lote' | 'primeiro-imovel' | 'casa-condominio' | 'geral';
 
 export const TABELA_URL = '/blog/tabela-conferida';
@@ -31,7 +33,10 @@ export const TABELA_URL = '/blog/tabela-conferida';
 // ver antes dos outros, frequencia, gratis, nem preco conferido
 // de todos (conferido e so quem confirmou, e isso a lista mostra).
 const CARTAO = {
-  titulo: '{total} imóveis em Indaiatuba. Quais são para você?',
+  // Resolvido aqui, nunca como {total} para cada consumidor trocar:
+  // o plugin do cartao intermediario (frontmatter.ts) usa o titulo
+  // direto e em 2026-12-20 mostrou {total} literal no meio do artigo.
+  titulo: `${listaViva.catalogo_ativos_no_crm} imóveis em Indaiatuba. Quais são para você?`,
   texto: 'Marque o que você procura e a gente separa os imóveis certos: foto, bairro e preço, direto no seu e-mail. Você fica sabendo das boas opções em dois minutos, sem passar horas procurando.',
   chamada: 'Quero ver os meus imóveis',
 };
