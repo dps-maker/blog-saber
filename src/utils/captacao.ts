@@ -61,3 +61,17 @@ export function detectarIntencao(partes: (string | undefined | null)[]): Intenca
   if (/apartamento|compacto|dois dormitorios|dois-dormitorios/.test(texto)) return 'primeiro-imovel';
   return 'geral';
 }
+
+// As cinco paginas de busca existem para captar interesse, nao sao
+// artigo (Diego, 2026-12-20). Cada uma tem a sua etiqueta no Kit,
+// criada em 2026-12-20. Nas paginas de busca, a pergunta "O que voce
+// procura?" mostra estes cinco temas, com o tema da pagina ja marcado.
+// A pessoa pode desmarcar e marcar outro. Nos artigos continua o
+// formulario como esta no painel do Kit, com as tres etiquetas antigas.
+export const TEMAS_BUSCA = [
+  { pagina: '/blog/casas-ate-400-mil-em-indaiatuba', etiqueta: 'busca-casas-ate-400-mil', tagId: 27623426, rotulo: 'Casa até R$ 400 mil' },
+  { pagina: '/blog/apartamentos-a-venda-em-indaiatuba', etiqueta: 'busca-apartamentos', tagId: 27623427, rotulo: 'Apartamento' },
+  { pagina: '/blog/casas-em-condominio-em-indaiatuba', etiqueta: 'busca-casas-condominio', tagId: 27623428, rotulo: 'Casa em condomínio' },
+  { pagina: '/blog/lotes-em-condominio-em-indaiatuba', etiqueta: 'busca-lotes-condominio', tagId: 27623429, rotulo: 'Lote em condomínio' },
+  { pagina: '/blog/lancamentos-em-indaiatuba', etiqueta: 'busca-lancamentos', tagId: 27623430, rotulo: 'Lançamento, ainda em obra' },
+] as const;
