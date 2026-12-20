@@ -1,0 +1,56 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
+import ImoveisDoTema, { type FiltroImoveis } from '~/components/blog/ImoveisDoTema.astro';
+import OutrasBuscas from '~/components/blog/OutrasBuscas.astro';
+import type { Intencao } from '~/utils/captacao';
+
+// Molde das paginas de busca (2026-12-20).
+// Pagina de busca nao guarda imovel nenhum escrito nela: ela declara
+// o filtro, e quem le a lista viva (src/data/tabela-viva.json) e o
+// ImoveisDoTema, o mesmo bloco dos artigos. Vendeu, saiu da lista,
+// sai da pagina junto. Por isso o texto de cima tambem nao cita
+// quantidade nem preco de imovel: numero escrito a mao envelhece.
+// Quem diz quantos sao hoje, com a data, e o bloco dos imoveis.
+//
+// Pagina com menos de 4 imoveis nao nasce. Foi por isso que nao
+// existe pagina de imoveis que aceitam financiamento: o cadastro
+// ainda nao tem essa confirmacao, e chutar isso seria mentira.
+// Quando o cadastro tiver o dado confirmado, a pagina nasce aqui.
+
+export interface Props {
+  titulo: string;
+  descricao: string;
+  textos: string[];
+  filtro: FiltroImoveis;
+  atual: string;
+  intencao?: Intencao;
+}
+
+const { titulo, descricao, textos, filtro, atual, intencao = 'geral' } = Astro.props;
+
+const metadata = { title: titulo, description: descricao };
+---
+
+<Layout metadata={metadata}>
+  <section class="px-6 sm:px-6 py-12 sm:py-16 mx-auto max-w-4xl">
+    <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">
+      Imóveis em Indaiatuba
+    </p>
+    <h1 class="text-3xl sm:text-4xl font-bold font-heading dark:text-slate-100 leading-tight mb-4">
+      {titulo}
+    </h1>
+    {textos.map((t) => <p class="text-muted dark:text-slate-400 mb-4">{t}</p>)}
+
+    <ImoveisDoTema filtro={filtro} />
+
+    <OutrasBuscas atual={atual} />
+
+    <CaptacaoEmail intencao={intencao} />
+
+    <p class="text-xs text-muted dark:text-slate-500">
+      Imóvel vende e preço muda, então a gente confirma se ele ainda está à venda antes da visita. Imobiliária Saber
+      (CRECI/SP 37538-J), Indaiatuba/SP.
+    </p>
+  </section>
+</Layout>

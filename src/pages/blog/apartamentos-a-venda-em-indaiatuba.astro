@@ -1,0 +1,25 @@
+---
+import PaginaBusca from '~/components/blog/PaginaBusca.astro';
+
+export const prerender = true;
+---
+
+<PaginaBusca
+  titulo="Apartamentos à venda em Indaiatuba"
+  descricao="Apartamentos à venda em Indaiatuba com foto, bairro, quartos, vagas e preço, na lista da Imobiliária Saber com a data escrita. Os que ainda estão em obra estão marcados."
+  atual="/blog/apartamentos-a-venda-em-indaiatuba"
+  intencao="primeiro-imovel"
+  textos={[
+    'Aqui tem apartamento pronto e apartamento ainda em obra, um do lado do outro. Repare no aviso em cada cartão: quando estiver escrito que ainda não está pronto para morar, é isso mesmo, com a data em que fica pronto quando a empresa já deu essa data. Quem precisa mudar agora, olhe só os sem esse aviso.',
+    'Apartamento tem custo todo mês, além do preço. Quando a gente sabe o condomínio e o IPTU, os dois estão no cartão. Prédio com piscina, academia e portaria o dia inteiro costuma custar mais por mês. Não é defeito. Só precisa caber na sua conta.',
+    'Na visita, fique dez minutos em silêncio no quarto, com a janela aberta. Toque a parede que pega o sol da tarde. E olhe onde o carro dorme de verdade, não só o número de vagas do anúncio.',
+    'Para quem não serve: para quem quer quintal, cachorro grande solto ou fazer barulho sem vizinho em cima e embaixo. Aí casa de rua ou de condomínio cabe melhor.',
+  ]}
+  filtro={{
+    titulo: 'Apartamentos que a gente tem hoje',
+    explicacao: 'Prontos e em obra, do preço mais baixo para o mais alto. O que ainda não está pronto está marcado no cartão.',
+    secoes: ['apartamentos'],
+    limite: 60,
+    whatsapp: 'Olá! Vi a página de apartamentos à venda em Indaiatuba no blog da Imobiliária Saber e quero saber mais.',
+  }}
+/>

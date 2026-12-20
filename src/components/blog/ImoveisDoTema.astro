@@ -18,6 +18,10 @@ import tabela from '~/data/tabela-viva.json';
 //     precoMin: 0                         # opcional
 //     precoMax: 550000                    # opcional
 //     limite: 6                           # opcional
+// Paginas de busca (2026-12-20) usam o mesmo bloco, com mais tres:
+//     categorias: ["lancamento"]          # categoria do cadastro
+//     condominioConhecido: true           # so quem tem condominio/mes
+//     whatsapp: "Ola! Vi a pagina..."     # texto que ja vai escrito
 // Sem "imoveis" no frontmatter, o bloco nao aparece. Com filtro e nada na
 // lista, aparece a verdade, sem encher com imovel de outro tema.
 
@@ -30,6 +34,9 @@ export interface FiltroImoveis {
   precoMin?: number;
   precoMax?: number;
   limite?: number;
+  categorias?: string[];
+  condominioConhecido?: boolean;
+  whatsapp?: string;
 }
 
 export interface Props {
@@ -59,6 +66,8 @@ const achados = !filtro
       .filter((i) => !filtro.tipos?.length || filtro.tipos.some((t) => chave(i.tipo).includes(chave(t))))
       .filter((i) => filtro.precoMin == null || (typeof i.preco === 'number' && i.preco >= filtro.precoMin))
       .filter((i) => filtro.precoMax == null || (typeof i.preco === 'number' && i.preco <= filtro.precoMax))
+      .filter((i) => !filtro.categorias?.length || filtro.categorias.includes(String(i.categoria_crm)))
+      .filter((i) => !filtro.condominioConhecido || typeof i.condominio_mensal === 'number')
       .sort((a, b) => (Number(a.preco) || Infinity) - (Number(b.preco) || Infinity));
 
 const mostrados = achados.slice(0, filtro?.limite ?? 6);
@@ -82,6 +91,8 @@ const detalhes = (i: Imovel) =>
       : typeof i.area_total_m2 === 'number'
         ? `${i.area_total_m2.toLocaleString('pt-BR', { maximumFractionDigits: 2 })} m² de terreno`
         : null,
+    typeof i.condominio_mensal === 'number' ? `condomínio ${dinheiro(i.condominio_mensal)} por mês` : null,
+    typeof i.iptu_mensal === 'number' ? `IPTU ${dinheiro(i.iptu_mensal)} por mês` : null,
   ]
     .filter(Boolean)
     .join(' · ');
@@ -101,8 +112,8 @@ const entrega = (i: Imovel) => {
       </h2>
       {filtro.explicacao && <p class="text-muted dark:text-slate-400 mb-2">{filtro.explicacao}</p>}
       <p class="text-sm text-muted dark:text-slate-400 mb-5">
-        Lista de {data}. Imóvel vende e preço muda, então a gente confirma se ainda está à venda antes de qualquer
-        decisão.
+        {achados.length === 1 ? 'É 1 imóvel assim' : `São ${achados.length} imóveis assim`} na lista de {data}.
+        Imóvel vende e preço muda, então a gente confirma se ainda está à venda antes de qualquer decisão.
       </p>
 
       {mostrados.length ? (
@@ -126,9 +137,15 @@ const entrega = (i: Imovel) => {
                   Código {i.codigo}
                   {detalhes(i) ? ` · ${detalhes(i)}` : ''}
                 </p>
+                {i.condicoes_venda && (
+                  <p class="text-sm font-semibold mt-2 text-amber-700 dark:text-amber-400">{i.condicoes_venda}</p>
+                )}
                 {i.categoria_crm === 'lancamento' && (
                   <p class="text-sm font-semibold mt-2 text-amber-700 dark:text-amber-400">
-                    Ainda não está pronto para morar{entrega(i) ? `. Entrega prevista: ${entrega(i)}` : '. Entrega a confirmar'}
+                    Ainda não está pronto para morar
+                    {entrega(i)
+                      ? `. Fica pronto em ${entrega(i)}`
+                      : '. A empresa ainda não deu a data para a gente. Pergunte antes de decidir'}
                   </p>
                 )}
                 {i.conferido && (
@@ -169,7 +186,9 @@ const entrega = (i: Imovel) => {
         <a
           class="inline-block rounded-xl px-5 py-3 font-bold text-white hover:opacity-90"
           style="background: #098B18; color: #ffffff !important; text-decoration: none;"
-          href="https://wa.me/5519971470708?text=Ol%C3%A1%21%20Li%20o%20artigo%20do%20blog%20da%20Imobili%C3%A1ria%20Saber%20e%20quero%20saber%20mais."
+          href={`https://wa.me/5519971470708?text=${encodeURIComponent(
+            filtro.whatsapp ?? 'Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais.'
+          )}`}
           target="_blank"
           rel="noopener noreferrer"
         >

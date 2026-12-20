@@ -1,0 +1,32 @@
+---
+import PaginaBusca from '~/components/blog/PaginaBusca.astro';
+
+export const prerender = true;
+
+// Lote em condominio, com verdade (2026-12-20): o cadastro marcava
+// so 3 lotes com esse tipo, mas 6 tinham o valor do condominio por
+// mes. O filtro usa o valor conhecido, que e dado firme, e o texto
+// avisa que lote sem esse valor ainda nao entra aqui. Nome de
+// bairro conhecido nao vira afirmacao sem o dado no cadastro.
+---
+
+<PaginaBusca
+  titulo="Lotes em condomínio em Indaiatuba"
+  descricao="Lotes em condomínio em Indaiatuba com foto, tamanho, preço e quanto custa o condomínio por mês, na lista da Imobiliária Saber com a data escrita."
+  atual="/blog/lotes-em-condominio-em-indaiatuba"
+  intencao="lote"
+  textos={[
+    'Aqui entram os lotes em condomínio em que a gente sabe quanto é o condomínio por mês. Pode ter lote em condomínio na nossa lista completa que ainda está sem esse valor no cadastro. Ele só entra nesta página quando a gente souber, porque chutar custo mensal é fazer você decidir no escuro.',
+    'Lote vazio também custa dinheiro. Ele paga condomínio e IPTU todo mês, mesmo sem casa nenhuma em cima. O terreno não dorme de graça. Por isso o valor do mês está no cartão, junto do preço.',
+    'Antes de comprar, confira as regras do condomínio: o tamanho mínimo da casa, quantos andares pode, e quanto do lote precisa ficar livre. Lote grande nem sempre deixa construir casa grande. E faça o caminho da escola e do trabalho na hora de verdade.',
+    'Para quem não serve: para quem precisa mudar agora. Lote é começo de obra, não é casa. E para quem quer construir do seu jeito, sem regra de condomínio, lote de rua costuma caber melhor.',
+  ]}
+  filtro={{
+    titulo: 'Lotes em condomínio que a gente tem hoje',
+    explicacao: 'Só lote com o valor do condomínio por mês conhecido, do preço mais baixo para o mais alto.',
+    secoes: ['lotes'],
+    condominioConhecido: true,
+    limite: 60,
+    whatsapp: 'Olá! Vi a página de lotes em condomínio em Indaiatuba no blog da Imobiliária Saber e quero saber mais.',
+  }}
+/>

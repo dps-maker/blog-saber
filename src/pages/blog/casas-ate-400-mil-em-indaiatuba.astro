@@ -1,0 +1,30 @@
+---
+import PaginaBusca from '~/components/blog/PaginaBusca.astro';
+
+export const prerender = true;
+
+// Casa ate R$ 300 mil: em 2026-12-20 eram so 2 na lista, e pagina
+// com menos de 4 nao nasce. A faixa subiu para R$ 400 mil (4 casas
+// naquele dia) e o texto diz isso para a pessoa, sem esconder.
+---
+
+<PaginaBusca
+  titulo="Casas até R$ 400 mil em Indaiatuba"
+  descricao="As casas até R$ 400 mil que a Imobiliária Saber tem hoje em Indaiatuba, com foto, bairro, tamanho e a data da lista. Quando uma casa só aceita pagamento à vista, isso está escrito nela."
+  atual="/blog/casas-ate-400-mil-em-indaiatuba"
+  intencao="primeiro-imovel"
+  textos={[
+    'Muita gente procura casa até R$ 300 mil em Indaiatuba. Casa nessa faixa é rara aqui, e anúncio velho de casa que já vendeu continua no ar em muito lugar. Para esta página não ficar quase vazia, e não mostrar casa que já foi, a gente juntou as casas até R$ 400 mil que temos hoje.',
+    'Preço baixo não quer dizer fácil de pagar. Quando uma casa só aceita pagamento à vista, isso está escrito no cartão dela, logo abaixo do preço. Financiamento depende do banco, dos papéis da casa e do seu caso, então a gente confirma isso com você na conversa, com os números do dia. Chutar parcela aqui só atrapalha.',
+    'Antes de se apaixonar pela foto, confira o dia a dia: faça o caminho do trabalho ou da escola na hora de verdade, e olhe o relógio. Casa barata que come duas horas do seu dia sai cara.',
+    'Para quem não serve: para quem precisa de casa grande, ou de condomínio fechado com portão e área de lazer. Nessa faixa, quase sempre é casa de rua, simples. Simples não é ruim. Só precisa caber na sua vida.',
+  ]}
+  filtro={{
+    titulo: 'Casas até R$ 400 mil que a gente tem hoje',
+    explicacao: 'Casa e sobrado, de rua ou de condomínio, do preço mais baixo para o mais alto.',
+    secoes: ['casas', 'casas-condominio'],
+    precoMax: 400000,
+    limite: 60,
+    whatsapp: 'Olá! Vi a página de casas até R$ 400 mil em Indaiatuba no blog da Imobiliária Saber e quero saber mais.',
+  }}
+/>
