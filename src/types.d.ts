@@ -38,6 +38,10 @@ export interface Post {
     precoMin?: number;
     precoMax?: number;
     limite?: number;
+    categorias?: string[];
+    condominioConhecido?: boolean;
+    whatsapp?: string;
+    temaSecoes?: string[];
   };
 
   /** Rendered Astro component factory for the post body. */

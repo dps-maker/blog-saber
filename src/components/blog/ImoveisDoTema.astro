@@ -24,6 +24,17 @@ import tabela from '~/data/tabela-viva.json';
 //     whatsapp: "Ola! Vi a pagina..."     # texto que ja vai escrito
 // Sem "imoveis" no frontmatter, o bloco nao aparece. Com filtro e nada na
 // lista, aparece a verdade, sem encher com imovel de outro tema.
+// Artigo de bairro sem imovel no bairro (Diego, 2026-12-20): com
+//     temaSecoes: ["casas"]   # mesmas secoes de "secoes"
+// o bloco mostra imoveis DO TEMA em outros bairros de Indaiatuba,
+// dizendo isso com todas as letras, sem fingir proximidade nem falar
+// de distancia. So entra se o filtro do bairro deu zero, ha bairro
+// declarado e ha temaSecoes; pagina de busca, sem bairro, nunca cai
+// nisso. Sem temaSecoes, fica a verdade vazia de antes. Artigo de
+// bairro normalmente NAO declara "secoes", so bairros + temaSecoes,
+// para qualquer imovel futuro naquele bairro aparecer primeiro. O
+// primeiro nome de "bairros" e o nome mostrado no aviso; os outros
+// sao jeitos de escrever o mesmo bairro na lista.
 // Desenho nao e foto (2026-12-20): apartamento em obra sai com a frase
 // na tela. Lote de lancamento fica fora, porque foto aerea real nao e
 // desenho. Caso conferido a mao vem em foto_legenda, da lista viva.
@@ -40,6 +51,7 @@ export interface FiltroImoveis {
   categorias?: string[];
   condominioConhecido?: boolean;
   whatsapp?: string;
+  temaSecoes?: string[];
 }
 
 export interface Props {
@@ -57,21 +69,53 @@ const chave = (s: unknown) =>
     .replace(/[\u0300-\u036f]/g, '')
     .trim();
 
-const todos: Imovel[] = (tabela.secoes as any[]).flatMap((s) =>
-  s.imoveis.map((i: any) => ({ ...i, secao: s.id }))
-);
+const todos: Imovel[] = (tabela.secoes as any[]).flatMap((s) => s.imoveis.map((i: any) => ({ ...i, secao: s.id })));
 
-const achados = !filtro
-  ? []
-  : todos
-      .filter((i) => !filtro.bairros?.length || filtro.bairros.some((b) => chave(b) === chave(i.bairro)))
-      .filter((i) => !filtro.secoes?.length || filtro.secoes.includes(i.secao))
-      .filter((i) => !filtro.tipos?.length || filtro.tipos.some((t) => chave(i.tipo).includes(chave(t))))
-      .filter((i) => filtro.precoMin == null || (typeof i.preco === 'number' && i.preco >= filtro.precoMin))
-      .filter((i) => filtro.precoMax == null || (typeof i.preco === 'number' && i.preco <= filtro.precoMax))
-      .filter((i) => !filtro.categorias?.length || filtro.categorias.includes(String(i.categoria_crm)))
-      .filter((i) => !filtro.condominioConhecido || typeof i.condominio_mensal === 'number')
-      .sort((a, b) => (Number(a.preco) || Infinity) - (Number(b.preco) || Infinity));
+const filtrar = (bairros?: string[], secoes?: string[], foraDosBairros?: string[]) =>
+  !filtro
+    ? []
+    : todos
+        .filter((i) => !bairros?.length || bairros.some((b) => chave(b) === chave(i.bairro)))
+        .filter((i) => !foraDosBairros?.length || !foraDosBairros.some((b) => chave(b) === chave(i.bairro)))
+        .filter((i) => !secoes?.length || secoes.includes(i.secao))
+        .filter((i) => !filtro.tipos?.length || filtro.tipos.some((t) => chave(i.tipo).includes(chave(t))))
+        .filter((i) => filtro.precoMin == null || (typeof i.preco === 'number' && i.preco >= filtro.precoMin))
+        .filter((i) => filtro.precoMax == null || (typeof i.preco === 'number' && i.preco <= filtro.precoMax))
+        .filter((i) => !filtro.categorias?.length || filtro.categorias.includes(String(i.categoria_crm)))
+        .filter((i) => !filtro.condominioConhecido || typeof i.condominio_mensal === 'number')
+        .sort((a, b) => (Number(a.preco) || Infinity) - (Number(b.preco) || Infinity));
+
+const primarios = filtrar(filtro?.bairros, filtro?.secoes);
+
+// Tema em outros bairros: mesmos tipos, preco, categorias e
+// condominioConhecido do filtro, sem prender no bairro, com a secao
+// em temaSecoes. Os bairros declarados ficam de fora para a frase
+// "em outros bairros" ser sempre verdade (o filtro do bairro pode
+// ter dado zero por preco ou tipo, havendo outro imovel la).
+const doTema =
+  filtro && primarios.length === 0 && filtro.bairros?.length && filtro.temaSecoes?.length
+    ? filtrar(undefined, filtro.temaSecoes, filtro.bairros)
+    : [];
+// Tema tambem vazio nao vira anuncio de lista que nao existe:
+// fica a verdade vazia de antes, com o titulo do artigo.
+const emFallback = doTema.length > 0;
+const achados = emFallback ? doTema : primarios;
+
+const TEMAS: Record<string, { titulo: string; nome: string }> = {
+  'casas-condominio': { titulo: 'Casas em condomínio à venda em Indaiatuba', nome: 'casas em condomínio' },
+  casas: { titulo: 'Casas e sobrados à venda em Indaiatuba', nome: 'casas e sobrados' },
+  apartamentos: { titulo: 'Apartamentos à venda em Indaiatuba', nome: 'apartamentos' },
+  lotes: { titulo: 'Lotes e terrenos à venda em Indaiatuba', nome: 'lotes e terrenos' },
+  outros: { titulo: 'Chácaras e imóveis comerciais à venda em Indaiatuba', nome: 'chácaras e imóveis comerciais' },
+};
+const tema = (filtro?.temaSecoes?.length === 1 ? TEMAS[filtro.temaSecoes[0]] : undefined) ?? {
+  titulo: 'Imóveis à venda em Indaiatuba',
+  nome: 'imóveis',
+};
+const titulo = emFallback ? tema.titulo : (filtro?.titulo ?? 'Imóveis à venda em Indaiatuba');
+const avisoFallback = emFallback
+  ? `Hoje a gente não tem imóvel assim em ${filtro?.bairros?.[0]}. Abaixo estão ${tema.nome} que temos em outros bairros de Indaiatuba. O bairro de cada imóvel está no cartão.`
+  : null;
 
 const mostrados = achados.slice(0, filtro?.limite ?? 6);
 
@@ -110,13 +154,16 @@ const entrega = (i: Imovel) => {
 {
   filtro && (
     <aside class="imoveis-do-tema not-prose my-10">
-      <h2 class="text-2xl font-bold font-heading dark:text-slate-100 leading-tight mb-2">
-        {filtro.titulo ?? 'Imóveis à venda em Indaiatuba'}
-      </h2>
-      {filtro.explicacao && <p class="text-muted dark:text-slate-400 mb-2">{filtro.explicacao}</p>}
+      <h2 class="text-2xl font-bold font-heading dark:text-slate-100 leading-tight mb-2">{titulo}</h2>
+      {
+        /* A explicacao descreve o recorte do bairro; em fallback ela
+           sairia errada, e quem explica e o aviso. */
+        !emFallback && filtro.explicacao && <p class="text-muted dark:text-slate-400 mb-2">{filtro.explicacao}</p>
+      }
+      {avisoFallback && <p class="text-muted dark:text-slate-400 mb-2">{avisoFallback}</p>}
       <p class="text-sm text-muted dark:text-slate-400 mb-5">
-        {achados.length === 1 ? 'É 1 imóvel assim' : `São ${achados.length} imóveis assim`} na lista de {data}.
-        Imóvel vende e preço muda, então a gente confirma se ainda está à venda antes de qualquer decisão.
+        {achados.length === 1 ? 'É 1 imóvel assim' : `São ${achados.length} imóveis assim`} na lista de {data}. Imóvel
+        vende e preço muda, então a gente confirma se ainda está à venda antes de qualquer decisão.
       </p>
 
       {mostrados.length ? (
@@ -125,11 +172,11 @@ const entrega = (i: Imovel) => {
             <li class="bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm">
               {typeof i.foto === 'string' && i.foto && (
                 <img
-                    src={i.foto}
-                    alt={`${i.tipo} no ${i.bairro}, Indaiatuba`}
-                    loading="lazy"
-                    class={`w-full h-40 ${i.foto_inteira ? 'object-contain bg-white' : 'object-cover'}`}
-                  />
+                  src={i.foto}
+                  alt={`${i.tipo} no ${i.bairro}, Indaiatuba`}
+                  loading="lazy"
+                  class={`w-full h-40 ${i.foto_inteira ? 'object-contain bg-white' : 'object-cover'}`}
+                />
               )}
               <div class="p-5">
                 <p class="font-bold text-lg" style="color: #098B18;">
@@ -167,7 +214,10 @@ const entrega = (i: Imovel) => {
                   </p>
                 )}
                 <p class="mt-3">
-                  <a class="text-primary font-semibold text-sm hover:opacity-80" href={`https://saber.imb.br/imovel/${i.codigo}`}>
+                  <a
+                    class="text-primary font-semibold text-sm hover:opacity-80"
+                    href={`https://saber.imb.br/imovel/${i.codigo}`}
+                  >
                     Ver fotos e detalhes →
                   </a>
                 </p>
@@ -209,8 +259,8 @@ const entrega = (i: Imovel) => {
         </a>
       </p>
       <p class="text-sm text-muted dark:text-slate-400 mt-2">
-        Diga o código do imóvel que você gostou. A gente confirma se ele ainda está à venda. Imobiliária Saber
-        (CRECI/SP 37538-J).
+        Diga o código do imóvel que você gostou. A gente confirma se ele ainda está à venda. Imobiliária Saber (CRECI/SP
+        37538-J).
       </p>
     </aside>
   )

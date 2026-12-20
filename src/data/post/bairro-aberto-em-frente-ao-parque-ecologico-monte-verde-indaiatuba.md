@@ -11,6 +11,13 @@ tags:
   - parque-ecologico
   - bairros-de-indaiatuba
   - casa-em-bairro-aberto
+imoveis:
+  titulo: "Imóveis à venda no Jardim Monte Verde"
+  explicacao: "O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  bairros: ["Jardim Monte Verde", "Monte Verde"]
+  temaSecoes: ["casas"]
+  limite: 6
+  whatsapp: "Olá! Li o artigo sobre o Jardim Monte Verde no blog da Imobiliária Saber e quero saber mais."
 ---
 
 Você promete que vai caminhar toda manhã.
