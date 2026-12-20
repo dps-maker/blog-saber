@@ -16,31 +16,23 @@ export const TABELA_URL = '/blog/tabela-conferida';
 // data. Vale para as tres ofertas que tinham a frase. A conferencia
 // continua dita no texto do cartao e na pagina da lista.
 
+// Cartao curto (Diego, 2026-12-20): o texto antigo falava de
+// R$ 550 mil e de tres interesses, e ficou desatualizado quando as
+// opcoes viraram cinco. Agora e um texto so, em todo lugar. Quem
+// diz o que procura e a pessoa, marcando abaixo. Sem prometer
+// frequencia, sem "gratis", sem prometer aviso na hora em que o
+// imovel entra (isso e o "me avisa" do WhatsApp, nao o e-mail).
+const CARTAO = {
+  titulo: 'Imóveis de Indaiatuba no seu e-mail',
+  texto: 'Marque o que você procura. A gente manda imóveis com foto e preço, sem encher a sua caixa. Pode sair quando quiser.',
+  chamada: 'Quero receber',
+};
+
 export const OFERTAS: Record<Intencao, { titulo: string; texto: string; chamada: string }> = {
-  lote: {
-    titulo: 'Lotes em Indaiatuba',
-    texto:
-      'A gente junta os loteamentos e os lotes de revenda que temos hoje. Tamanho, preço e a data em que conferimos, tudo escrito. Se a gente ainda não sabe alguma coisa, está escrito também. Sem surpresa. A gente manda a lista nova no seu e-mail.',
-    chamada: 'Quero a lista de lotes',
-  },
-  'primeiro-imovel': {
-    titulo: 'O que dá para comprar até R$ 550 mil em Indaiatuba',
-    texto:
-      'Casas e apartamentos nessa faixa de preço, com tamanho, quartos e a data em que conferimos. Quando a gente sabe o condomínio e o IPTU do mês, eles vão junto. Assim você vê o preço da casa e o custo de morar nela. A gente manda a lista nova no seu e-mail.',
-    chamada: 'Quero ver o que cabe até R$ 550 mil',
-  },
-  'casa-condominio': {
-    titulo: 'Casas em condomínio em Indaiatuba',
-    texto:
-      'As casas em condomínio que temos hoje. Terreno, tamanho da casa, condomínio e IPTU do mês, quando a gente sabe. E a data em que conferimos, escrita na lista. Lista curta, mas só com o que a gente tem certeza. A gente manda a lista nova no seu e-mail.',
-    chamada: 'Quero a lista de casas em condomínio',
-  },
-  geral: {
-    titulo: 'Imóveis em Indaiatuba',
-    texto:
-      'Lotes, casas e apartamentos até R$ 550 mil e casas em condomínio. Preço, tamanho e a data em que conferimos, tudo escrito. A gente manda a lista nova no seu e-mail. Pode sair quando quiser.',
-    chamada: 'Quero receber a lista',
-  },
+  lote: CARTAO,
+  'primeiro-imovel': CARTAO,
+  'casa-condominio': CARTAO,
+  geral: CARTAO,
 };
 
 const semAcento = (s: string) =>
