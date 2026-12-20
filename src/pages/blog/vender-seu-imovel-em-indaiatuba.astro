@@ -10,14 +10,13 @@ export const prerender = true;
 // dividiria a atenção e pediria dado de quem só quer conversar.
 // Nenhum documento se pede nesta página, e não há formulário:
 // documento só na conversa. O número de imóveis vem da mesma lista
-// viva da página de imóveis, com a data, para não envelhecer sozinho.
-// Sem promessa de prazo, de preço ou de comprador.
+// viva da página de imóveis e muda sozinho quando o catálogo muda.
+// Sem data visível aqui (Diego, 2026-12-20): isto é página de serviço,
+// não artigo nem notícia. Data na tela dá ar de texto velho e não muda
+// a decisão de quem vende. A data continua onde ela importa: na lista
+// de imóveis, que é retrato do catálogo, e no cabeçalho dos artigos,
+// com data de revisão de verdade. Sem promessa de prazo ou de preço.
 
-const data = new Date(`${tabela.data_de_geracao}T12:00:00`).toLocaleDateString('pt-BR', {
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
-});
 const total = tabela.catalogo_ativos_no_crm;
 
 const whatsapp = `https://wa.me/5519971470708?text=${encodeURIComponent(
@@ -42,14 +41,14 @@ const metadata = {
       passa direto. Quando alguém chama, é de noite, e a resposta só sai no dia seguinte.
     </p>
     <p class="text-muted dark:text-slate-400 mb-10">
-      A Imobiliária Saber (CRECI/SP 37538-J) faz essa parte por você. Só venda, só em Indaiatuba. Na nossa lista de
-      {' '}{data} são {total} imóveis à venda na cidade. O seu entra nessa lista, com os dados conferidos com você.
+      A Imobiliária Saber (CRECI/SP 37538-J) faz essa parte por você. Só venda, só em Indaiatuba. São {total} imóveis
+      à venda na cidade na nossa lista. O seu entra nessa lista, com os dados conferidos com você.
     </p>
 
     <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">Onde o seu imóvel aparece</h2>
     <p class="text-muted dark:text-slate-400 mb-4">
       No nosso site, saber.imb.br. No Marketplace do Facebook. Na nossa Página do Facebook e no Instagram. E aqui no
-      blog, na lista de imóveis que a gente mantém com a data escrita.
+      blog, na lista de imóveis da Imobiliária Saber.
     </p>
     <p class="text-muted dark:text-slate-400 mb-10">
       O anúncio vai completo: fotos, tamanho, quartos, banheiros, vagas, bairro, e quanto custa por mês de IPTU e de
