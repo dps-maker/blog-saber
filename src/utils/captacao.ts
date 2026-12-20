@@ -22,10 +22,18 @@ export const TABELA_URL = '/blog/tabela-conferida';
 // diz o que procura e a pessoa, marcando abaixo. Sem prometer
 // frequencia, sem "gratis", sem prometer aviso na hora em que o
 // imovel entra (isso e o "me avisa" do WhatsApp, nao o e-mail).
+// Cartao persuasivo (Diego, 2026-12-20): "sem encher a sua caixa"
+// traz a ideia negativa. O que converte e beneficio concreto e
+// especifico: o numero vivo de imoveis ({total} vem da lista viva,
+// nunca cravado), a pessoa diz o que procura e recebe separado,
+// com foto, bairro e preco, economizando horas de procura.
+// Botao diz o ganho, nao "enviar". Sem promessa falsa: nada de
+// ver antes dos outros, frequencia, gratis, nem preco conferido
+// de todos (conferido e so quem confirmou, e isso a lista mostra).
 const CARTAO = {
-  titulo: 'Imóveis de Indaiatuba no seu e-mail',
-  texto: 'Marque o que você procura. A gente manda imóveis com foto e preço, sem encher a sua caixa. Pode sair quando quiser.',
-  chamada: 'Quero receber',
+  titulo: '{total} imóveis em Indaiatuba. Quais são para você?',
+  texto: 'Marque o que você procura e a gente separa os imóveis certos: foto, bairro e preço, direto no seu e-mail. Você fica sabendo das boas opções em dois minutos, sem passar horas procurando.',
+  chamada: 'Quero ver os meus imóveis',
 };
 
 export const OFERTAS: Record<Intencao, { titulo: string; texto: string; chamada: string }> = {

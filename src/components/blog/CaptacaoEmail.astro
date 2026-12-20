@@ -1,5 +1,6 @@
 ---
 import { OFERTAS, TABELA_URL, TEMAS_BUSCA, type Intencao } from '~/utils/captacao';
+import listaViva from '~/data/tabela-viva.json';
 // Sem linha de data no comeco do cartao: Diego reviu em 2026-12-19 e
 // mandou tirar "Precos conferidos em 18 de dezembro de 2026" daqui.
 // A data continua escrita na pagina da lista em si
@@ -36,6 +37,7 @@ export interface Props {
 
 const { intencao = 'geral', id = 'captacao', paginaBusca } = Astro.props;
 const oferta = OFERTAS[intencao];
+const titulo = oferta.titulo.replace('{total}', String(listaViva.catalogo_ativos_no_crm));
 ---
 
 <aside
@@ -43,7 +45,7 @@ const oferta = OFERTAS[intencao];
   class="captacao-email not-prose my-10 rounded-2xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm scroll-mt-[90px]"
 >
   <h2 class="text-lg sm:text-xl font-bold font-heading dark:text-slate-100 leading-snug mb-2">
-    {oferta.titulo}
+    {titulo}
   </h2>
   <p class="text-[0.95rem] leading-relaxed text-muted dark:text-slate-400 mb-4">{oferta.texto}</p>
 
@@ -79,7 +81,7 @@ const oferta = OFERTAS[intencao];
       class="w-full rounded-md px-6 py-3 font-semibold text-white"
       style="background-color: #098B18; color: #ffffff;"
     >
-      Quero receber
+      {oferta.chamada}
     </button>
     <p class="text-xs text-muted dark:text-slate-500 mt-3 text-center">
       Nós respeitamos sua privacidade. Você pode remover o seu cadastro a qualquer momento.
