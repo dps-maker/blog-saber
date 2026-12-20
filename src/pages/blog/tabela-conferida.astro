@@ -2,6 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import CaptacaoEmail from '~/components/blog/CaptacaoEmail.astro';
 import OutrasBuscas from '~/components/blog/OutrasBuscas.astro';
+import MeAvisa from '~/components/blog/MeAvisa.astro';
 import tabela from '~/data/tabela-viva.json';
 
 export const prerender = true;
@@ -178,6 +179,8 @@ const metadata = {
         </div>
       ))
     }
+
+    <MeAvisa />
 
     <CaptacaoEmail />
 

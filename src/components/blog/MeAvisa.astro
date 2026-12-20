@@ -1,0 +1,64 @@
+---
+// "Me avisa quando chegar" (Diego, 2026-12-20).
+//
+// O blog NAO guarda telefone de ninguem e nao tem formulario para isso.
+// O botao so abre o WhatsApp da Imobiliaria Saber com a mensagem ja
+// escrita. A pessoa le, completa o bairro e o valor, muda o que quiser
+// e decide se aperta enviar. O numero chega pelo proprio WhatsApp e o
+// pedido fica escrito na conversa, com as palavras dela.
+//
+// Sem promessa de prazo e sem promessa de que o imovel vai chegar:
+// isso esta dito na tela, nao so aqui. So para esse aviso, sem vender
+// numero e sem propaganda de outra coisa. PARAR para.
+//
+// `procura` e `ate` ja vem da pagina onde a pessoa esta, para ela nao
+// ter que repetir o que a pagina ja sabe: na pagina de casas ate
+// R$ 400 mil, a mensagem ja diz casa e R$ 400.000. Ela pode mudar tudo
+// antes de enviar.
+
+export interface Props {
+  procura?: string;
+  ate?: string;
+}
+
+const { procura = '[casa, apartamento ou lote]', ate } = Astro.props;
+
+const mensagem =
+  'Olá! Quero ser avisado quando chegar um imóvel parecido com o que eu procuro em Indaiatuba. ' +
+  `Procuro: ${procura}. Bairro: [ ]. Até: R$ ${ate ?? '[ ]'}. ` +
+  'Pode me mandar mensagem no WhatsApp quando entrar algo assim. Sei que posso escrever PARAR quando quiser.';
+---
+
+<aside
+  id="me-avisa"
+  class="me-avisa not-prose my-10 rounded-2xl border border-green-200 dark:border-slate-800 bg-green-50 dark:bg-slate-900 p-5 sm:p-6 shadow-sm scroll-mt-[90px]"
+>
+  <h2 class="text-lg sm:text-xl font-bold font-heading dark:text-slate-100 leading-snug mb-2">
+    Não achou o que você procura?
+  </h2>
+  <p class="text-[0.95rem] leading-relaxed text-muted dark:text-slate-400 mb-3">
+    Conte para a gente no WhatsApp: o tipo de imóvel, o bairro e até quanto você quer pagar. Se entrar um imóvel
+    parecido, a Sofia, a Inteligência Artificial da Imobiliária Saber, manda uma mensagem para você.
+  </p>
+  <p class="text-[0.95rem] leading-relaxed text-muted dark:text-slate-400 mb-3">
+    Não dá para prometer quando isso vai acontecer. Pode demorar, e pode não chegar imóvel assim.
+  </p>
+  <p class="text-[0.95rem] leading-relaxed text-muted dark:text-slate-400 mb-4">
+    Só para isso. A gente não vende seu número e não manda propaganda de outra coisa. Para parar, é só escrever
+    PARAR.
+  </p>
+  <p>
+    <a
+      class="inline-block rounded-xl px-5 py-3 font-bold text-white hover:opacity-90"
+      style="background: #098B18; color: #ffffff !important; text-decoration: none;"
+      href={`https://wa.me/5519971470708?text=${encodeURIComponent(mensagem)}`}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Quero ser avisado no WhatsApp
+    </a>
+  </p>
+  <p class="text-sm text-muted dark:text-slate-400 mt-2">
+    A mensagem já vai escrita. Confira, complete o bairro e o valor, e aperte enviar.
+  </p>
+</aside>

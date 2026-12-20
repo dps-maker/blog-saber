@@ -4,7 +4,7 @@ layout: '~/layouts/MarkdownLayout.astro'
 semCaptacao: true
 ---
 
-_Atualizada em 19 de dezembro de 2026._
+_Atualizada em 20 de dezembro de 2026._
 
 A Imobiliária Saber (CRECI/SP 37538-J), de Indaiatuba/SP, cuida dos seus
 dados do jeito que está escrito aqui. Sem letra miúda.
@@ -24,6 +24,22 @@ marcar conversa com um de nossos Corretores de Imóveis e tocar a venda.
 Parte do primeiro atendimento é feita pela Sofia, a Inteligência Artificial
 da Imobiliária Saber, que sempre se apresenta assim. Você pode pedir para
 falar com uma pessoa a qualquer momento.
+
+## Se você pedir para a gente avisar
+
+Em algumas páginas do blog tem um botão para pedir aviso no WhatsApp,
+quando entrar um imóvel parecido com o que você procura. O blog não
+guarda seu telefone. O botão só abre o WhatsApp com uma mensagem já
+escrita, e você decide se envia.
+
+Se você enviar, a Imobiliária Saber guarda o que você procura: o tipo de
+imóvel, o bairro e até quanto você quer pagar. Isso serve só para avisar
+você se entrar imóvel parecido. A gente não vende seu número e não usa
+esse pedido para propaganda de outra coisa. Não dá para prometer quando
+o aviso vem, porque pode não chegar imóvel assim.
+
+Para parar, escreva PARAR no WhatsApp. A gente para de mandar esses
+avisos.
 
 ## O que a gente não faz
 
