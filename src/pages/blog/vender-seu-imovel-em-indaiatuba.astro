@@ -1,0 +1,146 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import tabela from '~/data/tabela-viva.json';
+
+export const prerender = true;
+
+// Página de quem quer vender, aprovada em 20/12/2026.
+// Sem cartão de captação de e-mail de propósito: esta página é para
+// vender, e tem um convite só, o WhatsApp. Cartão de e-mail aqui
+// dividiria a atenção e pediria dado de quem só quer conversar.
+// Nenhum documento se pede nesta página, e não há formulário:
+// documento só na conversa. O número de imóveis vem da mesma lista
+// viva da página de imóveis, com a data, para não envelhecer sozinho.
+// Sem promessa de prazo, de preço ou de comprador.
+
+const data = new Date(`${tabela.data_de_geracao}T12:00:00`).toLocaleDateString('pt-BR', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+const total = tabela.catalogo_ativos_no_crm;
+
+const whatsapp = `https://wa.me/5519971470708?text=${encodeURIComponent(
+  'Olá! Quero vender meu imóvel em Indaiatuba. Vim pela página do blog da Imobiliária Saber.'
+)}`;
+
+const metadata = {
+  title: 'Quer vender seu imóvel em Indaiatuba?',
+  description:
+    'Como a Imobiliária Saber anuncia sua casa, apartamento ou lote em Indaiatuba: onde o anúncio aparece, como funciona, quanto custa e o que a gente não promete.',
+};
+---
+
+<Layout metadata={metadata}>
+  <section class="px-6 sm:px-6 py-12 sm:py-16 mx-auto max-w-4xl">
+    <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">Para quem quer vender</p>
+    <h1 class="text-3xl sm:text-4xl font-bold font-heading dark:text-slate-100 leading-tight mb-4">
+      Quer vender seu imóvel em Indaiatuba?
+    </h1>
+    <p class="text-muted dark:text-slate-400 mb-4">
+      Anunciar sozinho cansa. A foto fica escura, falta o tamanho da casa, falta o valor do IPTU, e quem procura
+      passa direto. Quando alguém chama, é de noite, e a resposta só sai no dia seguinte.
+    </p>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      A Imobiliária Saber (CRECI/SP 37538-J) faz essa parte por você. Só venda, só em Indaiatuba. Na nossa lista de
+      {' '}{data} são {total} imóveis à venda na cidade. O seu entra nessa lista, com os dados conferidos com você.
+    </p>
+
+    <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">Onde o seu imóvel aparece</h2>
+    <p class="text-muted dark:text-slate-400 mb-4">
+      No nosso site, saber.imb.br. No Marketplace do Facebook. Na nossa Página do Facebook e no Instagram. E aqui no
+      blog, na lista de imóveis que a gente mantém com a data escrita.
+    </p>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      O anúncio vai completo: fotos, tamanho, quartos, banheiros, vagas, bairro, e quanto custa por mês de IPTU e de
+      condomínio, quando você souber esses valores. Quem procura casa compara isso antes de chamar. Anúncio pela
+      metade perde gente boa sem você nem saber.
+    </p>
+
+    <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">Quem responde quem chama</h2>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      A Sofia. Ela é a Inteligência Artificial da Imobiliária Saber, e sempre se apresenta assim, sem fingir que é
+      gente. Ela atende na hora, também à noite, responde com os dados que você confirmou e não inventa o que não
+      sabe. Preço, proposta e visita quem trata é um de nossos Corretores de Imóveis, com você. Visita só combinada
+      com você antes.
+    </p>
+
+    <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">Como funciona, passo a passo</h2>
+    <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400 mb-10">
+      <li>Você chama a gente no WhatsApp e conta o básico: que imóvel é, em que bairro e por quanto pensa em vender.</li>
+      <li>
+        Se você já tem fotos, manda as que tem. Não precisa esperar visita para começar. Se for tirar agora, a gente
+        manda umas dicas curtas de celular: de dia, casa arrumada, fachada primeiro e todos os cômodos. Foto que veio
+        fraca, a gente pede para refazer só aquela. Só se você não tiver foto nenhuma é que a gente combina de ir
+        fotografar.
+      </li>
+      <li>
+        A gente monta o anúncio com o que você confirmou e mostra para você antes de publicar. Você corrige o que
+        estiver errado.
+      </li>
+      <li>Com o seu sim, o imóvel entra no site e nos outros lugares, sempre com o mesmo preço em todos.</li>
+      <li>
+        A gente conta para você o que aconteceu de verdade: quem chamou, o que perguntou e o que pesou. Sem inventar
+        interessado.
+      </li>
+    </ol>
+
+    <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">E se eu não sei por quanto vender?</h2>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      A gente olha imóveis parecidos com o seu, no mesmo bairro ou perto, e conversa com você sobre o preço. Preço
+      alto demais faz a casa ficar parada. Preço baixo demais tira dinheiro do seu bolso. Quem decide o preço é você.
+    </p>
+
+    <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">Quanto custa</h2>
+    <p class="text-muted dark:text-slate-400 mb-4">
+      A comissão da Imobiliária Saber é de 6% sobre o preço final da venda feita com a gente. Só se vender. Numa venda
+      de R$ 500 mil, são R$ 30 mil. Se não vender, você não paga comissão.
+    </p>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      Isso é dito na conversa, antes de publicar, e a gente só publica com o seu sim. Sem letra miúda. E a gente não
+      exige exclusividade para começar: exclusividade é quando só uma imobiliária pode vender o seu imóvel.
+    </p>
+
+    <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">O que a gente precisa de você</h2>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      As fotos, os dados da casa e, na conversa, os documentos que mostram que o imóvel é seu e que você autoriza a
+      venda. A lei pede isso, e é o que protege você e quem compra. Documento só na conversa com a gente: nesta página
+      não tem formulário e a gente não pede documento nenhum aqui.
+    </p>
+
+    <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">O que a gente não promete</h2>
+    <p class="text-muted dark:text-slate-400 mb-4">
+      A gente não promete em quanto tempo vende. Não promete o preço que você vai conseguir. Não diz que já tem
+      comprador quando não tem. Quem promete isso está chutando.
+    </p>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      O que dá para prometer é o trabalho: anúncio completo, preço igual em todo lugar, resposta na hora para quem
+      chama e a verdade para você sobre o que aconteceu.
+    </p>
+
+    <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-3">Para quem não serve</h2>
+    <p class="text-muted dark:text-slate-400 mb-10">
+      Para quem quer alugar, porque a gente só trabalha com venda. Para imóvel fora de Indaiatuba. E para quem precisa
+      de certeza de prazo ou de preço: essa certeza não existe, em imobiliária nenhuma.
+    </p>
+
+    <p class="text-muted dark:text-slate-400 mb-6">
+      Se o seu imóvel é em Indaiatuba e você quer vender, chame a gente. Conte o bairro e o que é o imóvel. A conversa
+      não obriga você a nada.
+    </p>
+    <p class="mb-3">
+      <a
+        class="inline-block rounded-xl px-5 py-3 font-bold text-white hover:opacity-90"
+        style="background: #098B18; color: #ffffff !important; text-decoration: none;"
+        href={whatsapp}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Quero vender meu imóvel — falar no WhatsApp
+      </a>
+    </p>
+    <p class="text-sm text-muted dark:text-slate-400">
+      WhatsApp (19) 97147-0708. Imobiliária Saber (CRECI/SP 37538-J), Indaiatuba/SP.
+    </p>
+  </section>
+</Layout>
