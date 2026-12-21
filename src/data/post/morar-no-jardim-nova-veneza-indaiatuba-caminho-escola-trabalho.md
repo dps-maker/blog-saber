@@ -1,9 +1,9 @@
 ---
 publishDate: 2026-12-21
 author: "Imobiliária Saber"
-title: "Morar no Jardim Nova Veneza, em Indaiatuba: confira o caminho da escola e do trabalho"
-excerpt: "Nova Veneza e Veneza são bairros diferentes. Antes de trocar de casa, meça no relógio o caminho real da escola e do trabalho."
-description: "Quem pensa em mudar para o Jardim Residencial Nova Veneza, em Indaiatuba, precisa separar o bairro do Jardim Veneza e testar a rotina em dia de aula, na hora de sair e na hora de voltar."
+title: "Casas à venda no Jardim Nova Veneza, em Indaiatuba: preços, escola e para quem o bairro funciona"
+excerpt: "Casa térrea nova, sem taxa de condomínio, na faixa de R$ 450 mil a R$ 750 mil nos anúncios de dezembro de 2026. É isso que o Nova Veneza oferece — veja se é o seu caso."
+description: "Quanto custam casas e lotes no Jardim Residencial Nova Veneza, em Indaiatuba, como é a estrutura de escola e comércio da região e quem costuma comprar ali."
 category: "Bairros de Indaiatuba"
 tags:
   - indaiatuba
@@ -15,62 +15,38 @@ imoveis:
   bairros: ["Jardim Residencial Nova Veneza"]
   temaSecoes: ["casas"]
   limite: 6
-  whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
+  whatsapp: "Olá! Li o artigo sobre o Jardim Nova Veneza no blog da Imobiliária Saber e quero saber mais."
 ---
 
-Você já mora em Indaiatuba e conhece o seu caminho de cor.
+O Jardim Nova Veneza é hoje uma das respostas mais honestas de Indaiatuba para uma pergunta muito comum no nosso balcão: “quero casa nova, com quintal, mas não quero pagar taxa de condomínio”. Casa térrea de 2 ou 3 dormitórios, em lote de 100 m² a 150 m², em bairro novo e já com escola, creche e comércio na região. Quem procura sobrado em condomínio fechado ou vida a pé no Centro deve olhar outro endereço; quem procura a primeira casa boa, ou sair do apartamento, deve olhar este.
 
-Sabe a hora em que a fila anda. Sabe onde parar o carro na escola. Sabe quanto tempo sobra para tomar café sem correr.
+## Os preços, em dezembro de 2026
 
-Ao trocar de bairro, essa conta começa de novo. Uma casa maior não compensa, sozinha, uma manhã mais apertada todos os dias.
+Nos anúncios deste mês, o bairro se organiza em três degraus bem claros:
 
-## Nova Veneza não é o mesmo bairro que Veneza
+| O que é | Faixa de anúncios |
+|---|---|
+| Lote de 150 m² | R$ 235 mil a R$ 256 mil |
+| Casa compacta, 2 dormitórios, lote menor | a partir de R$ 450 mil |
+| Casa térrea de 2 a 3 dormitórios, 75 m² a 100 m² construídos, lote de 150 m² | R$ 529 mil a R$ 580 mil |
+| Casa mais nova e maior, 3 dormitórios, cerca de 130 m² | na casa de R$ 700 mil a R$ 750 mil |
 
-O nome parecido engana.
+Sem taxa de condomínio, e o IPTU é baixo: lote de 150 m² no nosso catálogo tem IPTU de cerca de R$ 80 por mês, e casas anunciadas mostram IPTU anual na casa de R$ 600 a R$ 960. Para quem compara com apartamento, essa conta mensal costuma surpreender a favor da casa.
 
-Muita gente ouve falar da escola grande da região e imagina que ela fica dentro do Jardim Residencial Nova Veneza. Não é isso que a Prefeitura diz.
+Um detalhe que vale dinheiro: há lotes de uso misto no bairro, residencial e comercial, principalmente nas avenidas, como a Padre Arthur Lupurini Sampaio. Para quem trabalha por conta própria — ateliê, escritório, pequeno comércio — morar e trabalhar no mesmo endereço, com a papelada certa, é uma possibilidade real ali, e não em todo bairro novo.
 
-A EMEB Professora Maria José Arruda Salvadori Martinhão é a escola do Complexo Educacional Jardim Residencial Veneza. A Prefeitura informa que ela atende do 1º ao 5º ano do Ensino Fundamental. O endereço na página da Prefeitura é Rua Adhemar João Moller, 125.
+## Escola, comércio e o dia a dia
 
-Isso muda a decisão de um jeito simples. Você não deve comprar pensando em “escola dentro do bairro” sem conferir o endereço da casa, o endereço da escola e o caminho entre os dois.
+A região foi planejada com equipamento público, e isso já saiu do papel. O Complexo Educacional da região tem a EMEB Professora Maria José Arruda Salvadori Martinhão, do 1º ao 5º ano do Ensino Fundamental, na Rua Adhemar João Moller, e a creche nova entregue pela Prefeitura. A praça do bairro, na Rua Padre Arthur Lupurini Sampaio, tem parquinho, espaço pet, aparelhos de exercício e meia quadra de basquete. Comércio de bairro, mercados e serviços se concentram nas avenidas, com supermercado grande na Avenida Manoel Ruz Peres, o eixo que liga a região ao resto da cidade.
 
-Também não basta olhar os quilômetros no mapa. Quilômetro não é minuto. O que pesa é sair de casa, deixar a criança, seguir para o trabalho e, no fim do dia, fazer o caminho de volta.
+Traduzindo para a rotina: é bairro de carro para trabalhar e de perto para a vida da criança. Quem tem filho no Ensino Fundamental municipal resolve escola e praça sem atravessar Indaiatuba. Quem depende de escola particular no Centro ou na região do Parque Ecológico vai dirigir todos os dias — dá para fazer, muita gente faz, mas entre na conta antes, não depois.
 
-O Jardim Residencial Nova Veneza tem pontos próprios para você ver com os seus olhos. Segundo a Prefeitura, a praça do bairro foi entregue em 2023, na Rua Padre Arthur Lupurini Sampaio, ao lado do Ecoponto. Ela tem espaço para cachorro, aparelhos de exercício ao ar livre, parquinho e meia quadra de basquete.
+## Quem compra aqui
 
-O Ecoponto fica na esquina com a Rua José Vilalta. A Prefeitura diz que ele entrou em operação em abril de 2023 e recebe material reciclável e entulho de pequenas reformas, das 7h às 19h, de segunda a domingo.
+Casal saindo do aluguel ou do apartamento, com financiamento aprovado na faixa de R$ 500 mil a R$ 600 mil, é o retrato mais comum. Depois vem quem compra o lote de 150 m² para construir a própria casa, fugindo do preço do lote em condomínio fechado. E há um terceiro grupo que a gente vê crescer: quem quer o lote misto para juntar casa e trabalho.
 
-Praça boa ajuda no fim da tarde. Ela não resolve a ida para a escola. São duas contas diferentes, e as duas precisam fechar.
+O bairro ainda tem casa em construção e lote vazio, e isso tem dois lados que a gente fala sem enfeite: rua nova, casa nova e vizinhança na mesma fase de vida; em troca, algumas quadras ainda estão se formando. Escolher a rua importa mais aqui do que num bairro de trinta anos.
 
-## Ficar onde você está ou mudar para o Nova Veneza
-
-Ficar no bairro onde você já mora tem uma vantagem clara: a rotina já foi testada. Você sabe o tempo da escola, do trabalho e do mercado. O que você perde é o que fez você procurar outra casa, como espaço ou um quintal melhor.
-
-Mudar para o Jardim Residencial Nova Veneza pode dar a casa que a família quer, e o bairro tem a praça da Rua Padre Arthur Lupurini Sampaio. O que você pode perder é tempo, se a escola e o trabalho ficarem para lados que não combinam com a sua manhã.
-
-Não há resposta igual para todo mundo. Quem trabalha num sentido pode ganhar tempo. Quem leva criança para outro sentido pode perder o mesmo tempo.
-
-Por isso, compare a sua semana real, não a semana de outra família. Anote quem leva, quem busca, em que hora cada um sai e onde cada um precisa chegar.
-
-Se o caminho novo só funciona quando tudo dá certo, ele não funciona bem. Criança demora. Chove. Um dia o carro precisa parar. A rotina boa é a que ainda cabe num dia comum, com um pouco de atraso.
-
-## Para quem não serve
-
-Não serve para quem precisa da escola do Jardim Veneza dentro do próprio bairro, a poucos passos da porta. A escola citada pela Prefeitura é de outro bairro, e o caminho precisa ser medido casa por casa.
-
-Também não serve para quem conta com essa escola para criança fora do 1º ao 5º ano, sem antes confirmar onde a criança vai estudar.
-
-E não serve para quem só pode visitar casa no domingo e quer decidir sem testar dia de aula. Domingo mostra a rua calma. Ele não mostra a sua manhã de terça.
-
-## O que conferir, com hora marcada
-
-1. Numa terça de aula, saia do endereço da casa que você está olhando na mesma hora em que sairia com a criança. Vá até a escola de verdade e marque o tempo no relógio.
-2. Continue da escola até o seu trabalho, sem pausar a conta. O tempo que importa é o da manhã inteira, não só o primeiro pedaço.
-3. Repita o caminho de volta na hora em que você busca a criança. Se der, teste também numa quinta, para não decidir por um dia só.
-4. Confirme com a escola a série, a vaga e o endereço exato antes de fechar a compra. Nome de bairro parecido não garante vaga.
-5. Passe na praça da Rua Padre Arthur Lupurini Sampaio no fim de uma tarde de semana. Veja se é um lugar que a sua família usaria de verdade.
-6. O mapa oficial do loteamento está na [página de mapas da Prefeitura de Indaiatuba](https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/), com o nome Jardim Residencial Nova Veneza. A própria Prefeitura avisa que o mapa é para consultar, e o papel que vale é o do Cartório de Registro de Imóveis.
-
-Casa perto, no mapa, pode ficar longe no relógio.
+Por isso, numa visita, olhe três coisas: quantas casas prontas e moradas há naquela rua, a posição do sol no quintal e o caminho real até a escola ou a avenida. Matrícula, habite-se e se a casa aceita financiamento, a gente confere antes de você se apaixonar pela foto.
 
 Imobiliária Saber (CRECI/SP 37538-J)
