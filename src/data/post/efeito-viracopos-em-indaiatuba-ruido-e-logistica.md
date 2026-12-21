@@ -11,7 +11,7 @@ tags:
   - aeroporto-de-viracopos
 imoveis:
   titulo: "Casas à venda em Indaiatuba"
-  explicacao: "O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  explicacao: "A lista não separa casa por barulho de avião. Isso se ouve na casa, nos horários do texto. O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
   secoes: ["casas"]
   limite: 6
   whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
