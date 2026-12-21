@@ -12,7 +12,7 @@ tags:
   - sem-carro
 imoveis:
   titulo: "Casas à venda em Indaiatuba"
-  explicacao: "O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  explicacao: "A lista não separa onde dá para viver sem carro. Isso se confere a pé, com o relógio, rua por rua. O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
   secoes: ["casas"]
   limite: 6
   whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."

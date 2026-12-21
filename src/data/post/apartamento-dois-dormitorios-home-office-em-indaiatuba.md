@@ -12,7 +12,7 @@ tags:
   - trabalhar em casa
 imoveis:
   titulo: "Apartamentos à venda em Indaiatuba"
-  explicacao: "A lista não separa quem tem quarto bom para trabalhar. Isso se confere na visita. O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  explicacao: "A lista traz apartamentos de tamanhos diferentes, e não separa quem tem quarto bom para trabalhar. Isso se confere na visita. O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
   secoes: ["apartamentos"]
   limite: 6
   whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
