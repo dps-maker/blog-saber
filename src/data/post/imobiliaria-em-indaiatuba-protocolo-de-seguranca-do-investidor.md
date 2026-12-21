@@ -2,62 +2,52 @@
 publishDate: 2026-09-15
 updateDate: 2026-12-21
 author: "Imobiliária Saber"
-title: "O que conferir antes de pagar o sinal de um imóvel em Indaiatuba"
-excerpt: "Antes de o dinheiro sair da conta, os papéis precisam dizer quem é o dono, o que está sendo vendido e o que acontece se algo der errado."
-description: "Papéis e perguntas para conferir antes de pagar o sinal de um imóvel em Indaiatuba: matrícula, dono, dívidas, contrato e registro de quem atende você."
+title: "Sinal e compromisso de compra e venda em Indaiatuba: o que a imobiliária confere antes"
+excerpt: "O sinal não se paga na confiança nem se confere sozinho no cartório. Matrícula atualizada, certidões, alienação fiduciária e ITBI: o que a Imobiliária Saber verifica antes de o seu dinheiro sair da conta."
+description: "Antes de pagar o sinal de um imóvel em Indaiatuba: compromisso de compra e venda, matrícula atualizada, certidões do vendedor, alienação fiduciária, registro de incorporação e o ITBI de 2026."
 category: "Dúvidas de quem compra"
 tags:
   - indaiatuba
   - compra-de-imoveis
+  - compromisso de compra e venda
+imoveis:
+  titulo: "Imóveis à venda em Indaiatuba"
+  explicacao: "O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  secoes: ["casas", "apartamentos"]
+  limite: 6
+  whatsapp: "Olá! Li o artigo sobre sinal e compromisso de compra e venda e quero saber mais."
 ---
 
-A casa agradou. O preço coube na conversa. Aí vem o pedido do sinal, o dinheiro que segura o negócio enquanto o resto se resolve.
+O sinal é o primeiro dinheiro sério da compra — em geral, uma parte relevante do preço, paga quando comprador e vendedor assinam o compromisso de compra e venda. É esse o nome do documento: compromisso de compra e venda, com o sinal registrado nele como arras. Quem te apresenta um papel de sinal solto, sem o compromisso inteiro, já começou mal.
 
-É nessa hora que muita gente acelera. Com medo de perder o imóvel, paga primeiro e pergunta depois.
+E a segunda verdade: conferir os papéis não é tarefa que o cliente deva fazer sozinho, de balcão em balcão. É o trabalho da imobiliária. Você tem o direito de ver tudo e de perguntar tudo; quem levanta, lê e te explica é a gente. É assim que a Imobiliária Saber trabalha, e é o mínimo que você deve exigir de qualquer imobiliária em Indaiatuba — a nossa incluída.
 
-Perguntar depois sai mais caro em tempo e em preocupação. Sinal bom é sinal pago com os papéis na mesa.
+## O que se confere antes de o dinheiro sair
 
-## Foto bonita não prova quem é o dono
+**Matrícula atualizada.** É a certidão recente do Registro de Imóveis, e nela está quem é o dono de verdade e o que pesa sobre o imóvel: alienação fiduciária para um banco, penhora, usufruto, inventário em aberto. Alienação fiduciária, por exemplo, não impede a venda — é comum em imóvel financiado — mas muda o caminho do dinheiro: parte do pagamento quita o banco do vendedor, e isso precisa estar escrito no compromisso, não combinado de boca.
 
-Anúncio mostra fachada, sala e quintal. Não mostra quem pode vender.
+**Quem assina é quem pode assinar.** Dono casado, dono que é empresa, imóvel de herança ainda não partilhada, procurador com procuração vencida: cada caso pede um papel. Assinatura errada no compromisso é problema que só aparece meses depois, no cartório, quando o sinal já foi gasto.
 
-Quem mostra isso é a matrícula. A matrícula é a certidão de nascimento do imóvel: nela o Cartório de Registro de Imóveis guarda quem é o dono e o que foi registrado sobre aquele imóvel. A lei que organiza esses registros no Brasil é a Lei nº 6.015, de 1973.
+**Certidões do vendedor e do imóvel.** Dívida trabalhista, fiscal ou processo em andamento do vendedor pode alcançar o imóvel se a venda for feita para fugir de credor. As certidões existem para mostrar isso antes. A gente levanta, lê e, se aparecer apontamento, te mostra e te explica o que ele significa — inclusive quando a resposta honesta é "este imóvel, nestas condições, não compre".
 
-Peça uma certidão recente da matrícula e leia com calma, com quem está atendendo você. O nome de quem vende bate com o nome que está lá? O endereço e a descrição batem com o imóvel que você visitou? Há alguma anotação que você não entendeu?
+**O imóvel construído é o imóvel do papel.** Área construída averbada na matrícula, habite-se, IPTU e, em condomínio, taxa de condomínio em dia. Casa ampliada sem averbação financia mal, avalia mal e pode travar o banco. Isso se descobre antes do sinal, não na avaliação do financiamento.
 
-Não entendeu, pergunte até entender. Palavra difícil em papel de cartório é comum. Assinar sem entender é que não precisa ser comum.
+**Se for lançamento, registro de incorporação.** Prédio ou loteamento em obra só pode ser vendido com a incorporação registrada no cartório, com número de registro. Sem registro confirmado, a Imobiliária Saber não anuncia — e você não deveria pagar sinal. Render bonito e estande cheio não substituem o registro.
 
-Também confira quem está no meio do negócio. O CRECI-SP, o conselho que registra corretores e imobiliárias no estado de São Paulo, tem busca pública no site dele: dá para procurar corretor e imobiliária credenciados. Número de registro no anúncio é um começo. Conferir na fonte é melhor.
+## O que o compromisso precisa dizer, em português claro
 
-## Conferir antes ou pagar antes: os dois lados
+Preço total e como ele se divide: sinal, parcelas se houver, parte financiada e prazos de cada uma. O que acontece se o financiamento não for aprovado. O que acontece com o sinal se o vendedor desistir, e se você desistir — arras tem consequência dos dois lados, e você deve assinar sabendo qual é. Quando a chave é entregue, em que estado o imóvel fica, e quem paga o quê até a escritura.
 
-Pagar o sinal rápido tem uma vantagem real. Mostra que você quer o imóvel e pode tirar ele da disputa enquanto os papéis andam.
+Se alguma dessas respostas não estiver no documento, ela não existe. Conversa de WhatsApp ajuda a provar intenção; quem manda é o compromisso assinado.
 
-O preço dessa pressa aparece se surgir um problema. Dono com pendência, dívida ligada ao imóvel, inventário por fazer, obra feita sem papel na Prefeitura. Nada disso quer dizer, sozinho, que o negócio acabou. Quer dizer que você precisa saber, por escrito, quem resolve, em quanto tempo e o que acontece com o seu sinal se não resolver.
+## A conta que vem depois do sinal
 
-Conferir antes também tem custo. Leva dias, pede certidão, pede leitura. Outra pessoa pode chegar nesse meio tempo.
+Em Indaiatuba, o ITBI é de 2% sobre o valor até R$ 576.300 em 2026, e de 2,5% só sobre a parte que passar disso, pela Lei Complementar municipal 102/2023. Numa compra de R$ 600 mil, são cerca de R$ 12,1 mil de ITBI — fora escritura, quando a compra é à vista, e o registro no cartório de imóveis, que é o ato que passa o imóvel para o seu nome. No financiamento, o contrato do banco faz o papel da escritura. A gente monta essa conta inteira, com os valores do seu caso, antes de você assinar o compromisso — surpresa de cartório é falha de corretor, não azar do cliente.
 
-O caminho do meio costuma ser o mais sensato: não travar tudo por medo, nem pagar no escuro. Papéis básicos na mesa, contrato lido linha a linha e as regras do sinal escritas antes de o dinheiro sair.
+## Para quem investe, o cuidado é o mesmo, só que mais rápido
 
-E uma verdade simples: nenhuma conferência promete risco nenhum. Quem promete isso está vendendo certeza que não tem. Conferir bem diminui surpresa e deixa claro o que fazer se ela aparecer.
+Quem compra o segundo ou o terceiro imóvel não precisa de aula; precisa de uma imobiliária que não o faça perder tempo nem dinheiro. Matrícula limpa, vendedor sem apontamento, averbação em dia e compromisso bem amarrado são o que permite revender ou financiar depois sem desconto por papelada. Imóvel com papel torto até se compra — comprando o desconto junto, e sabendo exatamente qual é o torto. O que não se faz é pagar preço de imóvel limpo por imóvel com problema escondido.
 
-## Para quem não serve
-
-Este cuidado não serve para quem quer fechar tudo no mesmo dia, sem ler papel nenhum. Pressa assim e compra segura não andam juntas.
-
-Não serve para quem aceita comprar sem registro no cartório, só com papel assinado entre as partes. Sem registro, a sua proteção fica bem menor, e isso precisa ser dito antes, não depois.
-
-E não serve para quem não quer ouvir problema. Papel conferido às vezes traz notícia ruim. Notícia ruim antes do sinal é cuidado. Depois, é dor de cabeça.
-
-## O que conferir, com hora marcada
-
-1. Antes de pagar qualquer valor, peça a certidão recente da matrícula. Leia o nome do dono, o endereço e as anotações, e anote toda palavra que você não entender.
-2. No site do CRECI-SP, procure o corretor e a imobiliária que atendem você. Confira se o nome e o número batem com o que foi apresentado.
-3. Pergunte quais certidões serão tiradas do vendedor e do imóvel, quem tira e quem paga. Peça a lista por escrito, com prazo.
-4. Pergunte na Prefeitura, ou peça o papel, sobre dívidas ligadas ao imóvel e sobre a obra: o que está construído é o que está no papel?
-5. Leia o contrato do sinal antes de assinar, de preferência em casa, sem pressa. Procure três respostas: quanto é, quando vence o resto e o que acontece com o sinal se os papéis não fecharem.
-6. Guarde tudo junto, com data: certidões, contrato, comprovante e conversas importantes. Se algo mudar no caminho, você sabe o que foi combinado.
-
-O sinal é o primeiro dinheiro da compra. Ele merece o mesmo cuidado que o último.
+Para quem está para pagar um sinal em Indaiatuba, é antes de assinar que a conferência da Imobiliária Saber vale dinheiro — depois, o papel já está assinado.
 
 Imobiliária Saber (CRECI/SP 37538-J)

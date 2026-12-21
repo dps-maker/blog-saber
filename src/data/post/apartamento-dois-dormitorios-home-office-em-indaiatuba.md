@@ -2,75 +2,65 @@
 publishDate: 2026-09-14
 updateDate: 2026-12-21
 author: "Imobiliária Saber"
-title: "Apartamento de 2 quartos em Indaiatuba para trabalhar em casa: o que conferir"
-excerpt: "O segundo quarto só vira lugar de trabalho se a porta fecha, a janela ajuda e o barulho do prédio deixa."
-description: "Vai usar o segundo quarto do apartamento para trabalhar em casa em Indaiatuba? Veja o que olhar na visita: barulho, sol, tomadas, internet e as regras do prédio."
+title: "Apartamento de 2 dormitórios em Indaiatuba para home office: preços e metragens"
+excerpt: "Em dezembro de 2026, o 2 dormitórios de lançamento tem de 46 a 52 m² e custa cerca de R$ 300 mil a R$ 380 mil. O pronto do Jardim Santiago, com suíte nas fichas que temos, aparece a partir de cerca de R$ 540 mil; na Vila Sfeir, a ficha do pronto de 2 dormitórios não confirma suíte. Para home office, são dois produtos diferentes."
+description: "Apartamento de 2 dormitórios em Indaiatuba para home office: faixa de preço, metragem, suíte, vagas e taxa de condomínio dos lançamentos e dos prontos, com números de dezembro de 2026."
 category: "Prédios e lançamentos"
 tags:
   - indaiatuba
   - apartamento
-  - trabalhar em casa
+  - home office
 imoveis:
   titulo: "Apartamentos à venda em Indaiatuba"
-  explicacao: "A lista traz apartamentos de tamanhos diferentes, e não separa quem tem quarto bom para trabalhar. Isso se confere na visita. O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  explicacao: "A lista traz apartamentos de metragens diferentes. O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
   secoes: ["apartamentos"]
   limite: 6
-  whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
+  whatsapp: "Olá! Li o artigo sobre apartamento de 2 dormitórios para home office e quero saber mais."
 ---
 
-Você está numa reunião pelo computador. Atrás da porta, a máquina de lavar gira. Em cima, alguém arrasta uma cadeira. Na rua, um carro buzina bem na hora em que você ia falar.
+Dá para trabalhar em casa num apartamento de 2 dormitórios em Indaiatuba. Só que "2 dormitórios", aqui, são dois produtos bem diferentes — e o home office muda completamente de um para o outro.
 
-O apartamento tinha dois quartos. No anúncio, o segundo quarto parecia resolver o trabalho em casa. Na vida, quarto sobrando não é a mesma coisa que quarto bom para trabalhar.
+Na lista da Imobiliária Saber em dezembro de 2026, o retrato é este:
 
-## Dois quartos no papel não garantem silêncio
+| | Lançamento | Pronto para morar |
+|---|---|---|
+| Preço | cerca de R$ 300 mil a R$ 380 mil | cerca de R$ 540 mil a R$ 640 mil |
+| Metragem | 46 a 52 m² | 71 a 75 m² |
+| Suíte | em geral, não tem | nos do Jardim Santiago, sim |
+| Vagas | 1 | 2 |
+| Onde aparece | Buru, Jardim Bom Sucesso, Jardim Beija Flor, Mato Dentro | Jardim Santiago, Vila Sfeir |
+| Mudança | entrega entre 2027 e 2029, conforme o prédio | agora |
 
-A ideia comum é contar quartos e pronto. Um para dormir, um para a mesa. Só que em prédio o barulho vem de todos os lados: do vizinho de cima, do corredor, do elevador e da rua.
+Preço de dezembro de 2026, da nossa lista — não é a cidade inteira, e o preço pode mudar. Mas a diferença de tamanho é real, e é ela que decide o home office.
 
-Por isso, olhe onde fica o segundo quarto. Quarto colado no elevador escuta a porta abrindo o dia todo. Quarto com janela para uma avenida movimentada escuta a rua. Quarto encostado na sala escuta a televisão.
+## O que 48 m² significam para quem trabalha em casa
 
-Também olhe o que fica do outro lado da parede. Se for a sala do vizinho, a conversa da noite pode atravessar. Se for a área de lazer do prédio, o fim de semana muda de som.
+Numa planta de 46 a 52 m², o segundo dormitório foi desenhado para uma cama de solteiro ou um quarto de criança. Cabe uma escrivaninha e uma cadeira boa, sim. Não cabe escrivaninha, estante, sofá-cama para visita e espaço para fechar a porta com folga.
 
-Nada disso aparece na foto. Só aparece ficando quieto dentro do quarto, com a porta fechada.
+Para quem trabalha sozinho, de notebook, e mora sozinho ou em casal sem filho, funciona — e é a porta de entrada mais barata da cidade para sair do aluguel. Para quem passa o dia em reunião, tem dois monitores ou divide a casa com outra pessoa também em home office, a planta aperta rápido. Nesse caso, o problema não é o bairro nem o prédio: é metragem, e metragem não se resolve com móvel planejado.
 
-## O sol, o calor e a mesa
+Outro ponto que pesa: lançamento ainda não está pronto para morar. Quem precisa do home office funcionando no mês que vem não pode esperar a entrega de 2028. Quem pode esperar, paga menos e entra num prédio novo.
 
-Trabalhar é ficar horas no mesmo lugar. Quarto que pega o sol da tarde esquenta bem na hora em que o dia já está longo. E a luz batendo na tela cansa a vista.
+## O pronto de 71 a 75 m² é outra conversa
 
-Na visita, pense onde a mesa vai ficar. A janela fica de lado, na frente ou atrás de você? Tem tomada perto da mesa, ou o fio vai atravessar o chão? Cabe uma cadeira boa, com espaço para afastar e levantar?
+Nos apartamentos prontos de 2 dormitórios que temos hoje, no Jardim Santiago e na Vila Sfeir, a planta tem 2 vagas, suíte nos do Jardim Santiago e um segundo quarto de tamanho de quarto mesmo. A taxa de condomínio que consta nas nossas fichas fica na casa dos R$ 350 a R$ 400 por mês no Jardim Santiago — valor de dezembro de 2026, que a gente confirma prédio a prédio antes de você decidir, porque taxa de condomínio muda em assembleia.
 
-Se você usa ar-condicionado, veja se o quarto já tem o ponto pronto para instalar. Ponto pronto é o lugar na parede, com fio e cano, esperando o aparelho. Sem ele, a obra é maior. E em prédio, obra segue a regra do condomínio.
+É esse tamanho que o profissional que trabalha em casa costuma procurar: porta que fecha, segundo quarto utilizável e vaga para o segundo carro ou para a visita — com suíte confirmada nas fichas do Jardim Santiago, não presumida em todo pronto. Custa bem mais que o lançamento de 46 a 52 m². A diferença está na metragem, nas vagas e no bairro pronto; suíte, quando consta da ficha, entra na conta daquele imóvel.
 
-Pergunte também da internet naquele endereço. A gente não promete sinal bom em prédio nenhum. Quem responde é a empresa de internet, pelo endereço certo, e os vizinhos, pelo uso de todo dia.
+## Três coisas que a planta não mostra
 
-## O que você ganha e o que você perde
+Numa visita normal, sem transformar a compra em perícia:
 
-Com o segundo quarto só para trabalhar, você fecha a porta no fim do dia. A sala volta a ser sala. A mesa não precisa ser desmontada para o jantar.
+1. **Para onde a janela do segundo quarto olha.** Quarto de trabalho virado para avenida movimentada ou para a área de lazer do condomínio cansa em reunião. Quarto virado para dentro da quadra costuma ser mais quieto.
+2. **Sol da tarde.** Quem fica oito horas sentado sente o quarto que pega sol direto depois das 15h. Ar-condicionado resolve, se houver infraestrutura pronta para instalar — a gente confere isso na ficha e na visita.
+3. **A regra do condomínio sobre trabalho em casa.** Home office silencioso, sem cliente subindo, raramente é problema. Atender cliente no apartamento, com movimento na portaria, pode ser. Se o seu trabalho recebe gente, diga antes: a gente lê a convenção do condomínio com você, em vez de você descobrir depois da escritura.
 
-Em prédio, você ainda ganha portaria e menos cuidado com quintal e telhado. Para quem trabalha em casa, sobra tempo.
+Internet, em prédio pronto de bairro consolidado de Indaiatuba, em geral não é o gargalo. Em lançamento, a gente confirma quais operadoras já atendem o endereço antes de você assinar — é pergunta nossa para a construtora, não tarefa sua.
 
-Em troca, você perde o quarto de visita. Se a família crescer, o quarto de trabalho é o primeiro a sair. E duas pessoas em reunião ao mesmo tempo não cabem num quarto só: uma vai parar na sala ou no quarto de dormir.
+## E se o orçamento é o do lançamento, mas o trabalho pede espaço?
 
-Tem ainda a conta do mês. Condomínio se paga todo mês, trabalhe você em casa ou não. Pergunte o valor do mês e o que ele cobre, antes de decidir. Valor de um prédio não serve para outro.
+Aí vale olhar de lado: na mesma faixa de R$ 500 mil e pouco aparecem apartamentos de 3 dormitórios prontos, e um terceiro quarto pequeno costuma servir melhor de home office do que um segundo quarto apertado. Também há lançamento de 3 dormitórios por volta de R$ 410 mil na nossa lista de dezembro de 2026. Quem compra pensando só no número de quartos do anúncio perde essa comparação; quem compra pensando no dia de trabalho, não.
 
-## Para quem não serve
-
-Não serve para quem já sabe que precisa de dois quartos de dormir. Nesse caso, o trabalho vai ficar sem lugar em pouco tempo.
-
-Não serve para casal em que os dois passam o dia em reunião, se não houver um segundo canto fechado na casa.
-
-Não serve para quem recebe cliente em casa todo dia, sem antes ler as regras do prédio. A convenção é o livro de regras do condomínio. Nela está o que pode e o que não pode, inclusive receber gente de fora e fazer obra.
-
-E não serve para quem precisa de silêncio total. Prédio tem vizinho. O que dá para escolher é um quarto mais quieto, não um quarto sem som nenhum.
-
-## O que conferir, com hora marcada
-
-1. Visite em dia de semana, em horário de trabalho. Domingo à tarde o prédio está quieto e engana.
-2. Fique dez minutos em silêncio no segundo quarto, com a porta fechada e a janela aberta. Depois feche a janela e escute de novo.
-3. Volte ou passe na frente no fim da tarde, por volta das 16h, e veja se o sol bate direto naquele quarto.
-4. Meça onde a mesa vai ficar, conte as tomadas perto dela e veja se há ponto pronto para o ar-condicionado.
-5. Pergunte à empresa de internet se ela atende aquele endereço, e a dois vizinhos como é o sinal no dia a dia.
-6. Peça a convenção do condomínio e leia as regras de obra, de visita e de barulho antes de assinar.
-
-Quarto de trabalho bom não é o maior. É o que deixa você terminar a frase.
+Se você me disser quantas pessoas trabalham em casa, se recebe cliente e até quando precisa mudar, a Imobiliária Saber separa os apartamentos que servem dos que só parecem servir.
 
 Imobiliária Saber (CRECI/SP 37538-J)

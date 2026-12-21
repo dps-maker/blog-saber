@@ -1,9 +1,9 @@
 ---
 publishDate: 2026-12-21
 author: "Imobiliária Saber"
-title: "Jardim Sevilha em Indaiatuba com criança pequena: o que conferir na praça antes de comprar"
-excerpt: "Praça no mapa não é tarde garantida com seu filho. No Jardim Sevilha, vale olhar a grama, o parquinho e o caminho a pé."
-description: "Quem pensa em morar no Jardim Sevilha, em Indaiatuba, com criança pequena pode conferir duas praças do bairro, os pedidos feitos na Câmara e o que olhar numa visita."
+title: "Jardim Sevilha, em Indaiatuba: casa de 3 quartos perto do Centro, sem taxa de condomínio"
+excerpt: "Bairro formado, entre a Avenida Visconde de Indaiatuba e a Presidente Vargas, com casas de 3 dormitórios de R$ 720 mil a R$ 820 mil nos anúncios de dezembro de 2026."
+description: "Quanto custa morar no Jardim Sevilha, em Indaiatuba, quem compra casa ali, o que há de escola, mercado e praça na região e como o bairro se compara a condomínio fechado e a bairro novo."
 category: "Bairros de Indaiatuba"
 tags:
   - indaiatuba
@@ -13,102 +13,31 @@ imoveis:
   bairros: ["Jardim Sevilha"]
   temaSecoes: ["casas"]
   limite: 6
-  whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
+  whatsapp: "Olá! Li o artigo sobre o Jardim Sevilha no blog da Imobiliária Saber e quero saber mais."
 ---
 
-Você arruma a mochila, pega a água e sai com a criança.
+Tem cliente que chega pedindo condomínio fechado e sai comprando casa de rua em bairro formado. Quase sempre, a conta foi esta: pelo preço de um lote em condomínio bom, ele leva a casa pronta, de 3 dormitórios, a poucos minutos do Centro, sem taxa de condomínio todo mês. Em Indaiatuba, o Jardim Sevilha é um dos bairros onde essa conta fecha melhor.
 
-A ideia era simples: uma hora fora da tela, pé na grama e ar no rosto.
+Não é bairro novo nem bairro de vitrine. É bairro de rua pronta, vizinho conhecido e tudo perto — que é exatamente o que família com criança pequena usa no dia a dia.
 
-Aí o mato está alto. O brinquedo está quebrado. Não tem onde sentar.
+## Preços de dezembro de 2026
 
-Você volta para casa em dez minutos. E a tela vence de novo.
+O anúncio típico do Sevilha neste mês é a casa térrea de 3 dormitórios, sendo 1 suíte, 108 m² a 125 m² construídos, 2 vagas, entre R$ 720 mil e R$ 820 mil — ruas como Emile Rouede, Cezira Borsari Barnabé, Orlando Tisiani e João Michaluca aparecem nessa faixa, várias com móveis planejados e churrasqueira. Abaixo disso, aparece casa de 118 m² por R$ 636 mil; acima, casas e sobrados de 175 m² a 280 m², de 3 a 4 dormitórios, entre R$ 900 mil e R$ 950 mil, e sobrado maior acima de R$ 1,2 milhão.
 
-É por isso que praça se confere antes de comprar a casa. Não depois.
+Dois números para guardar: taxa de condomínio, zero; e o metro quadrado construído da casa típica fica abaixo do que custa construir hoje, somando lote, projeto, obra e o tempo de obra. Quem tem pressa de morar — filho chegando, aluguel vencendo — costuma descobrir isso comparando.
 
-## Praça no mapa não é praça pronta para brincar
+## Por que família com criança olha o Sevilha
 
-Muita gente olha o mapa, vê uma área verde e pronto. Acha que o problema está resolvido.
+Pela combinação de endereço e estrutura. O bairro tem acesso fácil à Avenida Visconde de Indaiatuba, à Avenida Presidente Vargas, à Avenida Conceição e à Rodovia Santos Dumont, a SP-75 — ou seja, Centro, Parque Ecológico e Viracopos sem atravessar a cidade inteira. Anúncios atuais de ruas centrais do bairro colocam supermercado Covabra a cerca de 500 a 650 metros, farmácia, centro comercial e escolas municipais como a EMEB Miyoji Takahara e a EMEB Professor Osório Germano e Silva Filho a poucos minutos a pé, além do Colégio Renovação na região. Para lazer, o bairro tem as suas praças, como a Heitor Zocolan, e o Parque das Frutas fica a menos de 1 km de boa parte das ruas.
 
-Não está. Área verde pode ser só grama. Pode faltar sombra, banco, lixeira e brinquedo em ordem.
+Isso muda a rotina de um jeito que foto de anúncio não mostra: mercado, farmácia e escola viram caminho curto, e não expedição de carro. Em bairro novo da borda da cidade, a casa pode ser mais nova pelo mesmo dinheiro — e a vida, mais longe de tudo. Essa é a troca real, e cada família pesa de um jeito; a nossa experiência é que, com criança pequena, proximidade ganha de casa zerada na maioria dos casos.
 
-O guia do Governo Federal sobre crianças e telas, de 2025, fala em até uma hora de tela por dia para criança de 2 a 5 anos, de preferência com um adulto junto.
+Quem compra no Sevilha, então: família que já mora em Indaiatuba e quer continuar perto do Centro, casal trocando apartamento por quintal sem ir para longe, e quem trabalha fora — Viracopos, Campinas, São Paulo — e valoriza a saída rápida para a SP-75.
 
-Sobra muito dia para preencher. E esse dia precisa de um lugar que funcione de verdade.
+## O que olhar numa casa do bairro
 
-No Jardim Sevilha, a Prefeitura registrou, na lista de trabalhos de 2020, um parquinho e um espaço para estacionar no bairro.
+Casa em bairro formado pede olho de casa usada, mesmo quando está reformada e bonita. Na visita, repare em três coisas: telhado e sinais de infiltração, a parte elétrica e hidráulica — casa de vinte anos com fiação original pede orçamento — e o quintal de verdade, com sombra à tarde, que é onde a criança vai viver. Documentação, averbação da construção na matrícula e possibilidade de financiamento a gente confere antes da proposta, porque casa antiga com ampliação não averbada é o tropeço mais comum nesse tipo de compra, e tem solução quando aparece cedo.
 
-Naquela página, a Prefeitura não diz a rua desse parquinho. Então não dá para apontar o lugar só com essa frase.
-
-A Câmara de Indaiatuba dá nomes e ruas. E mostra pedidos de cuidado em anos diferentes.
-
-Uma praça fica na rua Édison de Barros Ferreira. Em março de 2024, entrou na Câmara um pedido de limpeza da praça e de cuidado com o parquinho dela.
-
-Em abril de 2026, entrou outro pedido para o mesmo lugar: limpeza e corte da grama.
-
-Pedido na Câmara não prova como a praça está no dia da sua visita. Ele prova que alguém pediu cuidado. O resto, você vê com os seus olhos.
-
-A outra é a Praça Heitor Zocolan. Um papel da Câmara de fevereiro de 2022 diz que ela fica entre a rua Vicente Urrejola y Careche e a rua Massaharo Kanesaki.
-
-Em agosto de 2023, foi pedida a arrumação dessa praça. Em fevereiro de 2026, entrou um pedido novo de reforma dela.
-
-De novo: pedido não é obra pronta. E nome bonito na placa não segura criança brincando.
-
-## Contar com a praça ou garantir espaço em casa
-
-São duas escolhas de verdade. Nenhuma é certa para todo mundo.
-
-Se a praça do bairro estiver boa no seu caminho, você ganha espaço sem precisar cuidar dele.
-
-Ganha outras crianças por perto, quando elas aparecem. Ganha um passeio curto, sem pegar o carro.
-
-O que você perde é o controle. A grama, o brinquedo e a luz dependem do cuidado da cidade.
-
-Se o cuidado atrasar, a sua tarde atrasa junto.
-
-Se você garantir quintal ou um canto de terra em casa, o controle é seu.
-
-Você decide a sombra, a rede e a hora de sair. Chuva parou, a criança já está lá fora.
-
-O que você perde também é claro. Quintal dá trabalho e custa tempo toda semana.
-
-E quintal sozinho não traz vizinho da mesma idade para brincar.
-
-Para família com criança pequena, o melhor teste não é escolher no papel.
-
-É ver se a casa que você olha tem algum espaço fora e se a praça mais perto serve mesmo.
-
-Uma coisa pode salvar a outra num dia ruim.
-
-## Para quem não serve
-
-Não serve para quem precisa de parquinho pronto sem conferir nada.
-
-Os pedidos de 2026 na Câmara mostram que cuidado foi pedido. Eles não dizem que tudo ficou pronto.
-
-Não serve para quem só consegue sair com a criança depois que escurece e não quer testar a luz do lugar.
-
-Luz de praça se olha de noite, não em foto de manhã.
-
-Também não serve para quem conta com a rua como lugar de brincar.
-
-Rua tem carro passando. Criança pequena precisa de um lugar pensado para ela e de um adulto junto.
-
-E não serve para quem quer decidir só pelo nome do bairro.
-
-No Jardim Sevilha, a diferença está na rua da casa e no caminho até a praça.
-
-## O que conferir, com hora marcada
-
-- Num sábado, às 9h, vá à praça da rua Édison de Barros Ferreira. Olhe a altura da grama, cada brinquedo e se há onde sentar.
-- No mesmo sábado, passe na Praça Heitor Zocolan, entre a rua Vicente Urrejola y Careche e a rua Massaharo Kanesaki. Compare sombra, bancos e lixeiras.
-- Faça a pé o caminho da casa que você olha até a praça, com a criança ou com o carrinho. Marque o tempo no relógio e olhe cada travessia.
-- Volte numa terça, às 17h30. Veja se há famílias usando o lugar e como fica o movimento de carros nessa hora.
-- Se você pensa em usar a praça no começo da noite, passe lá às 19h30. Olhe a luz acesa, não a promessa de luz.
-- Em casa, olhe onde a criança brinca num dia em que a praça não serve. Um canto com sombra já muda a tarde.
-
-Os mapas oficiais dos loteamentos ficam na [página de mapas da Prefeitura de Indaiatuba](https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/). O mapa é para consultar. O papel que vale é o do Cartório de Registro de Imóveis.
-
-Praça boa é a que funciona na terça, não a que aparece no mapa.
+Se a sua lista é casa pronta, 3 dormitórios, perto do Centro e sem taxa de condomínio, o Sevilha merece visita antes de você decidir pelo condomínio fechado.
 
 Imobiliária Saber (CRECI/SP 37538-J)
