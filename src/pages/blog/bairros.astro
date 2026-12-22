@@ -89,15 +89,14 @@ const metadata = {
                   </p>
                 ) : (
                   <p class="text-sm text-muted dark:text-slate-400 mt-2">
-                    Este bairro não tem mapa disponível na Prefeitura. O link abre o mapa completo da cidade de
-                    Indaiatuba.{' '}
+                    Este bairro não tem mapa disponível na Prefeitura.{' '}
                     <a
                       class="font-semibold text-primary hover:opacity-80"
                       href={b.mapa_url}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Mapa completo da cidade (Prefeitura)
+                      Mapa completo da cidade
                     </a>
                   </p>
                 )}
@@ -113,14 +112,20 @@ const metadata = {
                     {s.endereco ? ` — ${s.endereco}` : ''}
                   </p>
                 ))}
-                {b.postagens.map((p) => (
-                  <p class="text-sm mt-2">
-                    No blog:{' '}
-                    <a class="font-semibold text-primary hover:opacity-80" href={p.url}>
-                      {p.titulo}
-                    </a>
-                  </p>
-                ))}
+                {b.postagens.length > 0 && (
+                  <div class="text-sm mt-2">
+                    <p>No blog:</p>
+                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                      {b.postagens.map((p) => (
+                        <li>
+                          <a class="font-semibold text-primary hover:opacity-80" href={p.url}>
+                            {p.titulo}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </li>
             ))}
     </ul>
