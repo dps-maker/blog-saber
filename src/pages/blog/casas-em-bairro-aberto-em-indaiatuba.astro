@@ -1,0 +1,34 @@
+---
+import PaginaBusca from '~/components/blog/PaginaBusca.astro';
+
+export const prerender = true;
+
+// Casa em bairro aberto (Diego, 2026-12-22): esta pagina assume o
+// lugar da antiga pagina de casas ate R$ 400 mil, que saiu do ar.
+// Sai o teto de preco e entra o recorte pelo tipo do cadastro:
+// aqui so entra a secao "casas" da lista viva (tipo Casa e
+// Sobrado), que e o contrario da pagina de casas em condominio
+// (tipo Casa de Condominio). O endereco antigo redireciona para
+// esta pagina em public/_redirects.
+---
+
+<PaginaBusca
+  titulo="Casas em bairro aberto em Indaiatuba"
+  descricao="Casas e sobrados em bairro aberto em Indaiatuba, fora de condomínio: foto, bairro, tamanho e preço, na lista da Imobiliária Saber com a data escrita."
+  atual="/blog/casas-em-bairro-aberto-em-indaiatuba"
+  avisoProcura="casa em bairro aberto"
+  intencao="geral"
+  textos={[
+    'Bairro aberto é a casa de rua de sempre: sem portão de condomínio, sem portaria e sem taxa de condomínio todo mês. Você sai da garagem e já está na rua do bairro, perto de comércio, de escola e da vida acontecendo.',
+    'Sem taxa de condomínio, a conta do mês é outra: IPTU e a manutenção da própria casa, que é sua e de mais ninguém. Quando a gente sabe o IPTU, ele está no cartão, junto do preço. Em troca, portão, segurança e área de lazer de condomínio não vêm junto. Quem quer isso tem a página de casas em condomínio.',
+    'Casa de rua pede outro tipo de visita. Passe no bairro em horários diferentes, também à noite e no fim de semana. Faça o caminho do trabalho e da escola na hora de verdade, e converse com quem já mora na rua: vizinho conta o que anúncio nenhum conta.',
+    'Para quem não serve: para quem quer portão, rua fechada e área de lazer pronta dentro do condomínio. E para quem não quer cuidar de calçada, de muro e de jardim por conta própria. Casa de rua dá liberdade, e liberdade vem com trabalho junto.',
+  ]}
+  filtro={{
+    titulo: 'Casas em bairro aberto que a gente tem hoje',
+    explicacao: 'Casa e sobrado fora de condomínio, do preço mais baixo para o mais alto.',
+    secoes: ['casas'],
+    limite: 60,
+    whatsapp: 'Olá! Vi a página de casas em bairro aberto em Indaiatuba no blog da Imobiliária Saber e quero saber mais.',
+  }}
+/>
