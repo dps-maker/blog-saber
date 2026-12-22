@@ -45,7 +45,7 @@ const CARTAO = {
   // neste numero quando o total do CRM se aproximar do piso.
   titulo: 'Mais de 2.600 imóveis em Indaiatuba. Quais são para você?',
   texto: 'Marque o que você procura e a gente separa os imóveis certos: foto, bairro e preço, direto no seu e-mail. Você fica sabendo das boas opções em dois minutos, sem passar horas procurando.',
-  chamada: 'Quero ver os meus imóveis',
+  chamada: 'Quero ver os imóveis',
 };
 
 export const OFERTAS: Record<Intencao, { titulo: string; texto: string; chamada: string }> = {
