@@ -5,6 +5,10 @@ export const headerData = {
       href: '/blog/all-posts',
     },
     {
+      text: 'Bairros',
+      href: '/blog/bairros',
+    },
+    {
       text: 'Vender seu imóvel',
       href: '/blog/vender-seu-imovel-em-indaiatuba',
     },
