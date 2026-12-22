@@ -7,19 +7,6 @@
  "com_postagem": 14,
  "bairros": [
   {
-   "nome": "Aqui Se Vive",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52225/",
-   "mapa_tipo": "bairro",
-   "escolas": [],
-   "saude": [],
-   "postagens": [
-    {
-     "titulo": "Casa com energia solar em Indaiatuba: quanto vale o sistema fotovoltaico na compra, do Aqui Se Vive à cidade inteira",
-     "url": "/blog/casa-energia-solar-agua-chuva-aqui-se-vive-indaiatuba"
-    }
-   ]
-  },
-  {
    "nome": "Buru",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
@@ -31,24 +18,6 @@
      "url": "/blog/morar-no-bairro-buru-indaiatuba-caminhar-todo-dia"
     }
    ]
-  },
-  {
-   "nome": "Carlos Aldrovandi",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/9355/",
-   "mapa_tipo": "bairro",
-   "escolas": [
-    {
-     "nome": "EMEB Prof.ª Vera Tosca Magnusson Belluomini",
-     "endereco": "Rua Jorge da Cruz Pereira, 38 - Núcleo Residencial Aldrovandi, CEP 13337-149"
-    }
-   ],
-   "saude": [
-    {
-     "nome": "Unidade Básica de Saúde - Jd. Carlos Aldrovandi (UBS Jd. Carlos Aldrovandi)",
-     "endereco": "Avenida Angelo Bertelli Neto, 1000 - Carlos Aldrovandi, CEP 13337-140"
-    }
-   ],
-   "postagens": []
   },
   {
    "nome": "Centro",
@@ -68,7 +37,7 @@
    ]
   },
   {
-   "nome": "Chácara Alvorada",
+   "nome": "Chacaras Alvorada",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
    "mapa_tipo": "bairro",
    "escolas": [],
@@ -76,16 +45,16 @@
    "postagens": []
   },
   {
-   "nome": "Chácara Belvedere",
+   "nome": "Chacaras Alvorada",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Chácaras Belvedere",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10933/",
-   "mapa_tipo": "bairro",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
-   "nome": "Chácaras Alvorada",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
    "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
@@ -134,6 +103,14 @@
    ]
   },
   {
+   "nome": "Jardim Alpes Suiços",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/3433/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
    "nome": "Jardim América",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/54178/",
    "mapa_tipo": "bairro",
@@ -155,7 +132,7 @@
    "postagens": []
   },
   {
-   "nome": "Jardim Beija Flor",
+   "nome": "Jardim Beija-Flor",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/45729/",
    "mapa_tipo": "bairro",
    "escolas": [],
@@ -216,7 +193,7 @@
    "postagens": []
   },
   {
-   "nome": "Jardim Bréscia",
+   "nome": "Jardim Brescia",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52764/",
    "mapa_tipo": "bairro",
    "escolas": [],
@@ -224,7 +201,7 @@
    "postagens": []
   },
   {
-   "nome": "Jardim Casablanca",
+   "nome": "Jardim CasaBlanca",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -301,6 +278,22 @@
   },
   {
    "nome": "Jardim Laguna",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Lauro Bueno de Camargo",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Montreal Residence",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -396,7 +389,7 @@
    "postagens": []
   },
   {
-   "nome": "Jardim Residencial Di Itália",
+   "nome": "Jardim Residencial di Itália",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -420,7 +413,7 @@
    "postagens": []
   },
   {
-   "nome": "Jardim Residencial Helvétia Park I",
+   "nome": "Jardim Residencial Helvetia Park I",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -433,7 +426,7 @@
    ]
   },
   {
-   "nome": "Jardim Residencial Helvétia Park II",
+   "nome": "Jardim Residencial Helvetia Park II",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -444,6 +437,30 @@
      "url": "/blog/morar-no-helvetia-park-indaiatuba-regiao-do-polo"
     }
    ]
+  },
+  {
+   "nome": "Jardim Residencial London Park",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial London Park",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Milano",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/43754/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
   },
   {
    "nome": "Jardim Residencial Monte Carmelo",
@@ -540,14 +557,6 @@
    "postagens": []
   },
   {
-   "nome": "Jardim Villa Sapezal",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
    "nome": "Jardim Vista Verde",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
@@ -564,23 +573,20 @@
    "postagens": []
   },
   {
-   "nome": "Lagos de Shanadu",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
+   "nome": "Loteamento Aquisevive",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52225/",
+   "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
-   "postagens": []
+   "postagens": [
+    {
+     "titulo": "Casa com energia solar em Indaiatuba: quanto vale o sistema fotovoltaico na compra, do Aqui Se Vive à cidade inteira",
+     "url": "/blog/casa-energia-solar-agua-chuva-aqui-se-vive-indaiatuba"
+    }
+   ]
   },
   {
-   "nome": "Lauro Bueno de Camargo",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
-   "nome": "London Park",
+   "nome": "Loteamento Lagos do Shanadú",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -589,6 +595,30 @@
   },
   {
    "nome": "Loteamento Park Gran Reserve",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/39589/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Park Gran Reserve",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Quinta do Lago",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/59448/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Reserva da Colina",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -609,7 +639,7 @@
    ]
   },
   {
-   "nome": "Mato Dentro",
+   "nome": "Loteamento Terras de Itaici",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -617,7 +647,15 @@
    "postagens": []
   },
   {
-   "nome": "Montreal Residence",
+   "nome": "Loteamento Vale do Sol",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Mato Dentro",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -643,17 +681,27 @@
    "postagens": []
   },
   {
-   "nome": "Palm Tree Residence",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
+   "nome": "Núcleo Residencial Prof. Dr. Carlos Aldrovandi",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/9355/",
+   "mapa_tipo": "bairro",
+   "escolas": [
+    {
+     "nome": "EMEB Prof.ª Vera Tosca Magnusson Belluomini",
+     "endereco": "Rua Jorge da Cruz Pereira, 38 - Núcleo Residencial Aldrovandi, CEP 13337-149"
+    }
+   ],
+   "saude": [
+    {
+     "nome": "Unidade Básica de Saúde - Jd. Carlos Aldrovandi (UBS Jd. Carlos Aldrovandi)",
+     "endereco": "Avenida Angelo Bertelli Neto, 1000 - Carlos Aldrovandi, CEP 13337-140"
+    }
+   ],
    "postagens": []
   },
   {
-   "nome": "Park Gran Reserve",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/39589/",
-   "mapa_tipo": "bairro",
+   "nome": "Palm Tree Residence",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
    "postagens": []
@@ -704,7 +752,7 @@
    "postagens": []
   },
   {
-   "nome": "Parque Residencial Indaiá",
+   "nome": "Parque Residencial Indaia",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/54012/",
    "mapa_tipo": "bairro",
    "escolas": [
@@ -730,14 +778,6 @@
    "postagens": []
   },
   {
-   "nome": "Parque Vila dos Pinheiros",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
    "nome": "Parque Villa dos Pinheiros",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/51166/",
    "mapa_tipo": "bairro",
@@ -746,9 +786,9 @@
    "postagens": []
   },
   {
-   "nome": "Quinta do Lago",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/59448/",
-   "mapa_tipo": "bairro",
+   "nome": "Parque Villa dos Pinheiros",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
    "postagens": []
@@ -778,30 +818,6 @@
    "postagens": []
   },
   {
-   "nome": "Residencial London Park",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
-   "nome": "Residencial Milano",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/43754/",
-   "mapa_tipo": "bairro",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
-   "nome": "Residencial Reserva da Colina",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
    "nome": "Terra Magna",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
@@ -810,23 +826,7 @@
    "postagens": []
   },
   {
-   "nome": "Terras de Itaici",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
    "nome": "Tombadouro",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
-   "nome": "Vale do Sol",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -851,14 +851,6 @@
    ]
   },
   {
-   "nome": "Vila Alpes Suíços",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/3433/",
-   "mapa_tipo": "bairro",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
    "nome": "Vila Brizzola",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
@@ -872,14 +864,6 @@
    ]
   },
   {
-   "nome": "Vila Costa e Silva",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
-   "mapa_tipo": "cidade",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
-  },
-  {
    "nome": "Vila Homero",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/11012/",
    "mapa_tipo": "bairro",
@@ -889,6 +873,14 @@
   },
   {
    "nome": "Vila Maria Helena",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Vila Pres.Costa e Silva",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
@@ -922,6 +914,14 @@
   },
   {
    "nome": "Vila Todos os Santos",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Villa Sapezal",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
    "mapa_tipo": "cidade",
    "escolas": [],
