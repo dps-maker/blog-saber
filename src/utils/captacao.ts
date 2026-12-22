@@ -43,7 +43,9 @@ const CARTAO = {
   // com o piso arredondado para a centena, para a frase continuar
   // verdadeira por muito tempo sem precisar de atualizacao. So mexer
   // neste numero quando o total do CRM se aproximar do piso.
-  titulo: 'Mais de 2.600 imóveis em Indaiatuba. Quais são para você?',
+  // A segunda parte do titulo ("Seu novo lar pode estar aqui") e
+  // texto de Diego em 2026-12-22; o numero segue a regra acima.
+  titulo: 'Mais de 2.600 imóveis em Indaiatuba. Seu novo lar pode estar aqui',
   texto: 'Marque o que você procura e a gente separa os imóveis certos: foto, bairro e preço, direto no seu e-mail. Você fica sabendo das boas opções em dois minutos, sem passar horas procurando.',
   chamada: 'Quero ver os imóveis',
 };
