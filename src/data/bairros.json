@@ -1,7 +1,7 @@
 {
  "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
- "total": 93,
- "com_mapa_do_bairro": 34,
+ "total": 92,
+ "com_mapa_do_bairro": 33,
  "com_escola": 8,
  "com_saude": 8,
  "com_postagem": 14,
@@ -35,14 +35,6 @@
      "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
     }
    ]
-  },
-  {
-   "nome": "Chacaras Alvorada",
-   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
-   "mapa_tipo": "bairro",
-   "escolas": [],
-   "saude": [],
-   "postagens": []
   },
   {
    "nome": "Chacaras Alvorada",
