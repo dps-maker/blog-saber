@@ -20,9 +20,6 @@ export const prerender = true;
 const bairros = dados.bairros as any[];
 const total = dados.total;
 const comMapa = dados.com_mapa_do_bairro;
-const metade = Math.ceil(bairros.length / 2);
-const primeiraMetade = bairros.slice(0, metade);
-const segundaMetade = bairros.slice(metade);
 
 const metadata = {
   title: 'Bairros de Indaiatuba: mapa oficial de cada bairro',
@@ -46,7 +43,7 @@ const metadata = {
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
       Dos {total} bairros, {comMapa} têm mapa próprio na Prefeitura: nesses, o link abre o mapa daquele bairro. Nos
-      outros, a Prefeitura ainda não tem o mapa separado, e o link abre o mapa completo da cidade. Está escrito em
+      outros, a Prefeitura não tem o mapa separado, e o link abre o mapa completo da cidade. Está escrito em
       cada bairro, para não confundir um mapa com o outro.
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
@@ -72,11 +69,8 @@ const metadata = {
       Nenhum bairro com esse nome nesta lista. Confira a grafia ou chame a gente no WhatsApp.
     </p>
 
-    {
-      [primeiraMetade, segundaMetade].map((metadeBairros, idx) => (
-        <>
-          <ul class="space-y-3">
-            {metadeBairros.map((b) => (
+    <ul class="space-y-3">
+      {bairros.map((b) => (
               <li
                 data-busca={b.nome.toLowerCase()}
                 class="bairro-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl shadow-sm p-5"
@@ -95,8 +89,8 @@ const metadata = {
                   </p>
                 ) : (
                   <p class="text-sm text-muted dark:text-slate-400 mt-2">
-                    Este bairro ainda não tem mapa próprio na Prefeitura. O link abre o mapa completo da cidade
-                    inteira:{' '}
+                    Este bairro não tem mapa disponível na Prefeitura. O link abre o mapa completo da cidade de
+                    Indaiatuba.{' '}
                     <a
                       class="font-semibold text-primary hover:opacity-80"
                       href={b.mapa_url}
@@ -129,11 +123,8 @@ const metadata = {
                 ))}
               </li>
             ))}
-          </ul>
-          {idx === 0 && <CaptacaoEmail />}
-        </>
-      ))
-    }
+    </ul>
+    <CaptacaoEmail />
 
     <p class="text-xs text-muted dark:text-slate-500 mt-10">
       Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da
