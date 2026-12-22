@@ -1,0 +1,940 @@
+{
+ "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+ "total": 93,
+ "com_mapa_do_bairro": 34,
+ "com_escola": 8,
+ "com_saude": 8,
+ "com_postagem": 14,
+ "bairros": [
+  {
+   "nome": "Buru",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar no Bairro Buru e no Campo Bonito, em Indaiatuba: Parque do Buru, preços de casa e apartamento",
+     "url": "/blog/morar-no-bairro-buru-indaiatuba-caminhar-todo-dia"
+    }
+   ]
+  },
+  {
+   "nome": "Centro",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
+     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
+    },
+    {
+     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
+     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
+    }
+   ]
+  },
+  {
+   "nome": "Chacaras Alvorada",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Chacaras Alvorada",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Chácaras Belvedere",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10933/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Cidade Nova",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Cidade Nova I",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
+     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
+    },
+    {
+     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
+     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
+    }
+   ]
+  },
+  {
+   "nome": "Cidade Nova II",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
+     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
+    },
+    {
+     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
+     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
+    }
+   ]
+  },
+  {
+   "nome": "Jardim Alpes Suiços",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/3433/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim América",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/54178/",
+   "mapa_tipo": "bairro",
+   "escolas": [
+    {
+     "nome": "EMEB Miyoji Takahara",
+     "endereco": "Rua Colômbia, 600 - Jardim América, CEP 13338-140"
+    }
+   ],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Barcelona",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/49862/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Beija-Flor",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/45729/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar no Jardim Beija Flor, em Indaiatuba: o que conferir antes de comprar",
+     "url": "/blog/morar-no-jardim-beija-flor-indaiatuba-o-que-conferir"
+    }
+   ]
+  },
+  {
+   "nome": "Jardim Bela Vista",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/17442/",
+   "mapa_tipo": "bairro",
+   "escolas": [
+    {
+     "nome": "Creche Dom Paulo de Tarso Campos",
+     "endereco": "Rua Jorge Alves Brown, 162 - Jardim Bela Vista, CEP 13332-556"
+    }
+   ],
+   "saude": [
+    {
+     "nome": "Unidade Básica de Saúde - Jd. Bela Vista (UBS Jd. Bela Vista)",
+     "endereco": "Rua Jorge Alves Brown, 178 - Jardim Bela Vista, CEP 13332-556"
+    }
+   ],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Bom Sucesso",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/56144/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Brasil",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [
+    {
+     "nome": "EMEB Dom Ildefonso Stehle",
+     "endereco": "Rua Tereza Bonito, s/nº - Jardim Brasil"
+    },
+    {
+     "nome": "Creche Prof.ª Dalva Coltro Denny",
+     "endereco": "Rua Tereza Bonito, 181 - Jardim Brasil"
+    }
+   ],
+   "saude": [
+    {
+     "nome": "Unidade Básica de Saúde - Jd. Brasil (UBS Jd. Brasil)",
+     "endereco": "Avenida Luiz Carlos Prestes, 305 - Jardim Brasil, CEP 13340-111"
+    }
+   ],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Brescia",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52764/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim CasaBlanca",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim das Araras",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/59509/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Casas e lotes à venda no Jardim das Araras, em Indaiatuba",
+     "url": "/blog/jardim-das-araras-indaiatuba-casas-terreas-e-expansao"
+    }
+   ]
+  },
+  {
+   "nome": "Jardim dos Colibris",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim dos Tucanos",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Esplanada II",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [
+    {
+     "nome": "Unidade Básica de Saúde - Jardim Esplanada (UBS Jardim Esplanada)",
+     "endereco": "Rua Pedro Donda, 171 - Jardim Esplanada II"
+    }
+   ],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Hubert",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Itamaracá",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [
+    {
+     "nome": "EMEB Prof. João Emílio Angelieri",
+     "endereco": "Rua Teotônio Vilela, 136 - Jardim Itamaracá"
+    }
+   ],
+   "saude": [
+    {
+     "nome": "Unidade Básica de Saúde - Itamaracá (UBS Itamaracá)",
+     "endereco": "Rua Romário Capossoli, 86 - Jardim Itamaracá"
+    }
+   ],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Laguna",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Lauro Bueno de Camargo",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Montreal Residence",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Montreal Residence",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Morada do Sol",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Morumbi",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Park Meraki",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/49787/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Park Real",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Park Vista Real",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Pedroso",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Piemonte",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Regina",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/53890/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Alpnach",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Belle Vista",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial di Itália",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Dona Maria Candida",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/55418/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Dona Maria José",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52369/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Helvetia Park I",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar no Helvetia Park, em Indaiatuba: condomínio fechado na região do polo",
+     "url": "/blog/morar-no-helvetia-park-indaiatuba-regiao-do-polo"
+    }
+   ]
+  },
+  {
+   "nome": "Jardim Residencial Helvetia Park II",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar no Helvetia Park, em Indaiatuba: condomínio fechado na região do polo",
+     "url": "/blog/morar-no-helvetia-park-indaiatuba-regiao-do-polo"
+    }
+   ]
+  },
+  {
+   "nome": "Jardim Residencial London Park",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial London Park",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Milano",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/43754/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Monte Carmelo",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Nova Veneza",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52579/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Casas à venda no Jardim Nova Veneza, em Indaiatuba: preços, escola e para quem o bairro funciona",
+     "url": "/blog/morar-no-jardim-nova-veneza-indaiatuba-caminho-escola-trabalho"
+    },
+    {
+     "titulo": "Sair de São Paulo para morar no Jardim Residencial Nova Veneza, em Indaiatuba: o que conferir",
+     "url": "/blog/sair-de-sao-paulo-para-morar-no-jardim-residencial-nova-veneza-indaiatuba"
+    }
+   ]
+  },
+  {
+   "nome": "Jardim Residencial Ravello",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Veneza",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/29386/",
+   "mapa_tipo": "bairro",
+   "escolas": [
+    {
+     "nome": "EMEB Professora Maria José Arruda Salvadori Martinhão (Complexo Educacional Jardim Residencial Veneza)",
+     "endereco": null
+    }
+   ],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Residencial Viena",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Santa Cruz",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Santhiago",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/35156/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Turim",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Umuarama",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Veneza",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardim Vista Verde",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Jardins do Império",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52871/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Aquisevive",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52225/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Casa com energia solar em Indaiatuba: quanto vale o sistema fotovoltaico na compra, do Aqui Se Vive à cidade inteira",
+     "url": "/blog/casa-energia-solar-agua-chuva-aqui-se-vive-indaiatuba"
+    }
+   ]
+  },
+  {
+   "nome": "Loteamento Lagos do Shanadú",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Park Gran Reserve",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/39589/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Park Gran Reserve",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Quinta do Lago",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/59448/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Reserva da Colina",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Residencial Monte Verde",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/3484/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar no Jardim Monte Verde, em Indaiatuba, perto do Parque Ecológico: o que conferir antes de comprar",
+     "url": "/blog/bairro-aberto-em-frente-ao-parque-ecologico-monte-verde-indaiatuba"
+    }
+   ]
+  },
+  {
+   "nome": "Loteamento Terras de Itaici",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Loteamento Vale do Sol",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Mato Dentro",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Núcleo Habitacional Brigadeiro Faria Lima",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [
+    {
+     "nome": "EMEB Prof.ª Suely Terezinha Amstalden",
+     "endereco": "Rua Lúcio Artoni, s/nº - Núcleo Habitacional Brigadeiro Faria Lima (Cecap)"
+    }
+   ],
+   "saude": [
+    {
+     "nome": "UBS Cecap",
+     "endereco": "Praça Vital Barnabé, s/nº - Cecap"
+    }
+   ],
+   "postagens": []
+  },
+  {
+   "nome": "Núcleo Residencial Prof. Dr. Carlos Aldrovandi",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/9355/",
+   "mapa_tipo": "bairro",
+   "escolas": [
+    {
+     "nome": "EMEB Prof.ª Vera Tosca Magnusson Belluomini",
+     "endereco": "Rua Jorge da Cruz Pereira, 38 - Núcleo Residencial Aldrovandi, CEP 13337-149"
+    }
+   ],
+   "saude": [
+    {
+     "nome": "Unidade Básica de Saúde - Jd. Carlos Aldrovandi (UBS Jd. Carlos Aldrovandi)",
+     "endereco": "Avenida Angelo Bertelli Neto, 1000 - Carlos Aldrovandi, CEP 13337-140"
+    }
+   ],
+   "postagens": []
+  },
+  {
+   "nome": "Palm Tree Residence",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Parque Barnabé",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52566/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Parque Boa Esperança",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/54183/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [
+    {
+     "nome": "UBS I - Hospital Dia",
+     "endereco": "Avenida Visconde de Indaiatuba, 199 - Parque Boa Esperança"
+    }
+   ],
+   "postagens": []
+  },
+  {
+   "nome": "Parque Campo Bonito",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Parque da Grama",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10994/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Parque Imperattore",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Parque Residencial Indaia",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/54012/",
+   "mapa_tipo": "bairro",
+   "escolas": [
+    {
+     "nome": "Escola Estadual Carlos Tancler Professor (CIE 909415)",
+     "endereco": "Rua Ricieri Delboni, 330 - Parque Residencial Indaia, CEP 13332-053"
+    },
+    {
+     "nome": "EMEB Prof. Antonio Luiz Balaminuti",
+     "endereco": "Rua Ricieri Delboni, 310 - Parque Residencial Indaiá"
+    },
+    {
+     "nome": "EMEB / Creche Prof.ª Joanna Gurgel",
+     "endereco": "Rua José Fanger, s/n° - Parque Residencial Indaiá"
+    }
+   ],
+   "saude": [
+    {
+     "nome": "Unidade Básica de Saúde - Parque Indaiá (UBS Parque Residencial Indaiá)",
+     "endereco": "Rua Cristiano Selleguin, 139"
+    }
+   ],
+   "postagens": []
+  },
+  {
+   "nome": "Parque Villa dos Pinheiros",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/51166/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Parque Villa dos Pinheiros",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Reserva Petrus",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Residencial Casa do Lago",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Residencial Evidências",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/44065/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Terra Magna",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Tombadouro",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Vila Almeida",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/3489/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
+     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
+    },
+    {
+     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
+     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
+    }
+   ]
+  },
+  {
+   "nome": "Vila Brizzola",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar na Vila Brizzola, em Indaiatuba: criança a pé para a escola, o que conferir na rua",
+     "url": "/blog/morar-na-vila-brizzola-indaiatuba-crianca-a-pe-para-a-escola"
+    }
+   ]
+  },
+  {
+   "nome": "Vila Homero",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/11012/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Vila Maria Helena",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Vila Pres.Costa e Silva",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Vila Rica",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Vila Sfeir",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/54217/",
+   "mapa_tipo": "bairro",
+   "escolas": [],
+   "saude": [],
+   "postagens": [
+    {
+     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
+     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
+    },
+    {
+     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
+     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
+    }
+   ]
+  },
+  {
+   "nome": "Vila Todos os Santos",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Villa Sapezal",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  },
+  {
+   "nome": "Villa VIC",
+   "mapa_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "escolas": [],
+   "saude": [],
+   "postagens": []
+  }
+ ]
+}
