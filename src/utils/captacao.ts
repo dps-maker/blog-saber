@@ -81,8 +81,13 @@ export function detectarIntencao(partes: (string | undefined | null)[]): Intenca
 // pagina de busca. Na pagina de busca, o tema dela ja vem marcado.
 // As tres etiquetas antigas sairam da tela (Diego viu as tres em
 // 2026-12-20 e mandou corrigir).
+// Em 2026-12-22 Diego trocou o primeiro tema: saiu a faixa de
+// preco (casa ate R$ 400 mil), entrou casa em bairro aberto. O
+// numero da etiqueta no Kit e o mesmo (27623426); o que mudou foi
+// o rotulo, a pagina e o recorte dela (ver a pagina nova). A pagina
+// antiga redireciona para a nova em public/_redirects.
 export const TEMAS_BUSCA = [
-  { pagina: '/blog/casas-ate-400-mil-em-indaiatuba', etiqueta: 'busca-casas-ate-400-mil', tagId: 27623426, rotulo: 'Casa até R$ 400 mil' },
+  { pagina: '/blog/casas-em-bairro-aberto-em-indaiatuba', etiqueta: 'busca-casas-bairro-aberto', tagId: 27623426, rotulo: 'Casa em bairro aberto' },
   { pagina: '/blog/apartamentos-a-venda-em-indaiatuba', etiqueta: 'busca-apartamentos', tagId: 27623427, rotulo: 'Apartamento' },
   { pagina: '/blog/casas-em-condominio-em-indaiatuba', etiqueta: 'busca-casas-condominio', tagId: 27623428, rotulo: 'Casa em condomínio' },
   { pagina: '/blog/lotes-em-condominio-em-indaiatuba', etiqueta: 'busca-lotes-condominio', tagId: 27623429, rotulo: 'Lote em condomínio' },
