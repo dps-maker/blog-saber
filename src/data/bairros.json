@@ -4,7 +4,7 @@
  "com_mapa_do_bairro": 33,
  "com_escola": 8,
  "com_saude": 8,
- "com_postagem": 14,
+ "com_postagem": 0,
  "bairros": [
   {
    "nome": "Buru",
@@ -12,12 +12,7 @@
    "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar no Bairro Buru e no Campo Bonito, em Indaiatuba: Parque do Buru, preços de casa e apartamento",
-     "url": "/blog/morar-no-bairro-buru-indaiatuba-caminhar-todo-dia"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Centro",
@@ -25,19 +20,10 @@
    "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
-     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
-    },
-    {
-     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
-     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
-    }
-   ]
+   "postagens": []
   },
   {
-   "nome": "Chacaras Alvorada",
+   "nome": "Chácaras Alvorada",
    "mapa_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
    "mapa_tipo": "bairro",
    "escolas": [],
@@ -66,16 +52,7 @@
    "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
-     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
-    },
-    {
-     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
-     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Cidade Nova II",
@@ -83,16 +60,7 @@
    "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
-     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
-    },
-    {
-     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
-     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Jardim Alpes Suiços",
@@ -129,12 +97,7 @@
    "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar no Jardim Beija Flor, em Indaiatuba: o que conferir antes de comprar",
-     "url": "/blog/morar-no-jardim-beija-flor-indaiatuba-o-que-conferir"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Jardim Bela Vista",
@@ -206,12 +169,7 @@
    "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Casas e lotes à venda no Jardim das Araras, em Indaiatuba",
-     "url": "/blog/jardim-das-araras-indaiatuba-casas-terreas-e-expansao"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Jardim dos Colibris",
@@ -410,12 +368,7 @@
    "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar no Helvetia Park, em Indaiatuba: condomínio fechado na região do polo",
-     "url": "/blog/morar-no-helvetia-park-indaiatuba-regiao-do-polo"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Jardim Residencial Helvetia Park II",
@@ -423,12 +376,7 @@
    "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar no Helvetia Park, em Indaiatuba: condomínio fechado na região do polo",
-     "url": "/blog/morar-no-helvetia-park-indaiatuba-regiao-do-polo"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Jardim Residencial London Park",
@@ -468,16 +416,7 @@
    "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Casas à venda no Jardim Nova Veneza, em Indaiatuba: preços, escola e para quem o bairro funciona",
-     "url": "/blog/morar-no-jardim-nova-veneza-indaiatuba-caminho-escola-trabalho"
-    },
-    {
-     "titulo": "Sair de São Paulo para morar no Jardim Residencial Nova Veneza, em Indaiatuba: o que conferir",
-     "url": "/blog/sair-de-sao-paulo-para-morar-no-jardim-residencial-nova-veneza-indaiatuba"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Jardim Residencial Ravello",
@@ -570,12 +509,7 @@
    "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Casa com energia solar em Indaiatuba: quanto vale o sistema fotovoltaico na compra, do Aqui Se Vive à cidade inteira",
-     "url": "/blog/casa-energia-solar-agua-chuva-aqui-se-vive-indaiatuba"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Loteamento Lagos do Shanadú",
@@ -623,12 +557,7 @@
    "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar no Jardim Monte Verde, em Indaiatuba, perto do Parque Ecológico: o que conferir antes de comprar",
-     "url": "/blog/bairro-aberto-em-frente-ao-parque-ecologico-monte-verde-indaiatuba"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Loteamento Terras de Itaici",
@@ -831,16 +760,7 @@
    "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
-     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
-    },
-    {
-     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
-     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Vila Brizzola",
@@ -848,12 +768,7 @@
    "mapa_tipo": "cidade",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar na Vila Brizzola, em Indaiatuba: criança a pé para a escola, o que conferir na rua",
-     "url": "/blog/morar-na-vila-brizzola-indaiatuba-crianca-a-pe-para-a-escola"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Vila Homero",
@@ -893,16 +808,7 @@
    "mapa_tipo": "bairro",
    "escolas": [],
    "saude": [],
-   "postagens": [
-    {
-     "titulo": "Morar perto de restaurante em Indaiatuba: Kennedy, Centro e Itaici",
-     "url": "/blog/circuito-gastronomico-em-indaiatuba-lazer-e-valorizacao"
-    },
-    {
-     "titulo": "Dá para viver sem carro em Indaiatuba? Dá no Centro. No resto, não.",
-     "url": "/blog/indaiatuba-e-a-cidade-de-15-minutos-autonomia-e-mobilidade"
-    }
-   ]
+   "postagens": []
   },
   {
    "nome": "Vila Todos os Santos",
