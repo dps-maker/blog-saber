@@ -63,6 +63,8 @@ const lancamento = (i: Imovel) => i.categoria_crm === 'lancamento';
 const secoes = (tabela.secoes as any[]).map((s) => ({ ...s, loteamento: false }));
 const total = tabela.catalogo_ativos_no_crm;
 const conferidos = tabela.conferidos;
+const unidades = (tabela as any).unidades_disponiveis_total as number | undefined;
+const unidadesFmt = unidades ? unidades.toLocaleString('pt-BR') : null;
 
 const metadata = {
   title: 'Todos os imóveis em Indaiatuba',
@@ -79,7 +81,7 @@ const metadata = {
       Todos os imóveis da Imobiliária Saber em Indaiatuba
     </h1>
     <p class="text-muted dark:text-slate-400 mb-4">
-      São {total} imóveis, a lista completa do que a Imobiliária Saber (CRECI/SP 37538-J) tem hoje, em {data}. Os que a gente conferiu recentemente, com o dono ou com a empresa do empreendimento, estão marcados: são {conferidos}. Os outros estão no nosso cadastro, mas o dono ainda não confirmou de novo.
+      São {total} imóveis, a lista completa do que a Imobiliária Saber (CRECI/SP 37538-J) tem hoje, em {data}.{unidadesFmt && <> Contando unidade por unidade dos lançamentos, são {unidadesFmt} unidades disponíveis para venda.</>} Os que a gente conferiu recentemente, com o dono ou com a empresa do empreendimento, estão marcados: são {conferidos}. Os outros estão no nosso cadastro, mas o dono ainda não confirmou de novo.
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
       Um aviso simples e verdadeiro: imóvel vende e preço muda, e cadastro antigo às vezes fica no ar depois da venda. Por isso a disponibilidade sempre se confirma com o proprietário antes de qualquer decisão. Chame a gente e a gente confirma para você. Se em
