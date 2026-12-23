@@ -7,7 +7,18 @@
 // o que procura. Assim trocar a oferta um dia é editar este arquivo, e não
 // 116 artigos.
 
+import listaViva from '~/data/tabela-viva.json';
+
 export type Intencao = 'lote' | 'primeiro-imovel' | 'casa-condominio' | 'geral';
+
+// Numero exato sincronizado (Diego, 2026-12-23): o total absoluto de
+// unidades disponiveis para venda do CRM interno aparece igual em tres
+// lugares: a pagina da tabela conferida, este cartao e o titulo do
+// formulario de captura do site. A fonte e uma so: o campo
+// unidades_disponiveis_total da lista viva, recalculado do CRM a cada
+// geracao da lista. Sem "mais de": o numero e o exato do dia.
+const UNIDADES = (listaViva as any).unidades_disponiveis_total as number | undefined;
+const UNIDADES_FMT = UNIDADES ? UNIDADES.toLocaleString('pt-BR') : null;
 
 export const TABELA_URL = '/blog/tabela-conferida';
 
@@ -24,8 +35,8 @@ export const TABELA_URL = '/blog/tabela-conferida';
 // imovel entra (isso e o "me avisa" do WhatsApp, nao o e-mail).
 // Cartao persuasivo (Diego, 2026-12-20): "sem encher a sua caixa"
 // traz a ideia negativa. O que converte e beneficio concreto e
-// especifico: o numero de imoveis no titulo (frase fixa desde
-// 2026-12-22, regra junto do titulo abaixo), a pessoa diz o que
+// especifico: o numero de imoveis no titulo (numero exato da lista
+// viva desde 2026-12-23, regra junto do titulo abaixo), a pessoa diz o que
 // procura e recebe separado,
 // com foto, bairro e preco, economizando horas de procura.
 // Botao diz o ganho, nao "enviar". Sem promessa falsa: nada de
@@ -35,17 +46,15 @@ const CARTAO = {
   // O titulo continua resolvido aqui: o plugin do cartao
   // intermediario (frontmatter.ts) e o componente usam oferta.titulo
   // direto, sem trocar nada.
-  // Frase fixa "mais de 2.600" (Diego, 2026-12-22): o titulo nao usa
-  // mais o numero da lista viva, que so mudava quando a lista era
-  // regenerada e o site reconstruido. A frase usa o total de unidades
-  // absolutas do CRM interno: imoveis avulsos ativos mais as unidades
-  // disponiveis dos lancamentos (em 2026-12-22, 132 + 2.519 = 2.651),
-  // com o piso arredondado para a centena, para a frase continuar
-  // verdadeira por muito tempo sem precisar de atualizacao. So mexer
-  // neste numero quando o total do CRM se aproximar do piso.
+  // O numero do titulo e o total exato da lista viva (regra de
+  // 2026-12-23 junto da constante UNIDADES, no topo deste arquivo):
+  // sincroniza com a pagina da tabela e com o formulario do site a
+  // cada geracao da lista. Sem o numero, o titulo sai sem ele.
   // A segunda parte do titulo ("Seu novo lar pode estar aqui") e
-  // texto de Diego em 2026-12-22; o numero segue a regra acima.
-  titulo: 'Mais de 2.600 imóveis em Indaiatuba. Seu novo lar pode estar aqui',
+  // texto de Diego em 2026-12-22.
+  titulo: UNIDADES_FMT
+    ? `${UNIDADES_FMT} imóveis em Indaiatuba. Seu novo lar pode estar aqui`
+    : 'Imóveis em Indaiatuba. Seu novo lar pode estar aqui',
   texto: 'Marque o que você procura e a gente separa os imóveis certos: foto, bairro e preço, direto no seu e-mail. Você fica sabendo das boas opções em dois minutos, sem passar horas procurando.',
   chamada: 'Quero ver os imóveis',
 };
