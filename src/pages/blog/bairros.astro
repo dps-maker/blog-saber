@@ -100,13 +100,13 @@ const metadata = {
                     </a>
                   </p>
                 )}
-                {b.escolas.map((e) => (
+                {b.escolas.map((e: any) => (
                   <p class="text-sm text-muted dark:text-slate-400 mt-2">
                     Escola no bairro: {e.nome}
                     {e.endereco ? ` — ${e.endereco}` : ''}
                   </p>
                 ))}
-                {b.saude.map((s) => (
+                {b.saude.map((s: any) => (
                   <p class="text-sm text-muted dark:text-slate-400 mt-2">
                     Unidade de saúde no bairro: {s.nome}
                     {s.endereco ? ` — ${s.endereco}` : ''}
@@ -116,7 +116,7 @@ const metadata = {
                   <div class="text-sm mt-2">
                     <p>No blog:</p>
                     <ul class="list-disc pl-5 mt-1 space-y-1">
-                      {b.postagens.map((p) => (
+                      {b.postagens.map((p: any) => (
                         <li>
                           <a class="font-semibold text-primary hover:opacity-80" href={p.url}>
                             {p.titulo}
@@ -137,16 +137,16 @@ const metadata = {
     </p>
 
     <script>
-      const busca = document.getElementById('busca');
+      const busca = document.getElementById('busca') as HTMLInputElement;
       const filtrar = () => {
         const q = (busca.value || '').toLowerCase().trim();
         let visiveis = 0;
-        document.querySelectorAll('.bairro-lista').forEach((el) => {
-          const ok = !q || el.dataset.busca.includes(q);
+        document.querySelectorAll<HTMLElement>('.bairro-lista').forEach((el) => {
+          const ok = !q || (el.dataset.busca ?? '').includes(q);
           el.style.display = ok ? '' : 'none';
           if (ok) visiveis++;
         });
-        document.getElementById('nada').classList.toggle('hidden', visiveis > 0);
+        document.getElementById('nada')?.classList.toggle('hidden', visiveis > 0);
       };
       busca.addEventListener('input', filtrar);
     </script>
