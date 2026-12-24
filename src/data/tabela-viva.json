@@ -2157,7 +2157,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14078/originals/0579fe96-0778-4e7f-b90f-8c81011cdf36.webp",
      "link": "https://saber.imb.br/imovel/228"
     },
     {
@@ -4122,7 +4122,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14700/originals/155ef5b7-3321-4090-aae3-0ae610558f86.webp",
      "link": "https://saber.imb.br/imovel/283"
     },
     {
@@ -4203,7 +4203,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14706/originals/75bed12e-cc7a-47cc-8972-1adf3d53e242.webp",
      "link": "https://saber.imb.br/imovel/286"
     },
     {
@@ -4311,7 +4311,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14723/originals/07bcbabd-8cd2-4463-b383-e7b275938627.webp",
      "link": "https://saber.imb.br/imovel/289"
     },
     {
@@ -4419,7 +4419,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14672/originals/209a695b-8372-4805-ac82-b460e4f68109.webp",
      "link": "https://saber.imb.br/imovel/273"
     },
     {
@@ -4452,7 +4452,7 @@
     {
      "codigo": 277,
      "empreendimento": null,
-     "bairro": null,
+     "bairro": "Jardim Pau Preto",
      "cidade": "Indaiatuba",
      "tipo": "Sala comercial",
      "referencia_externa": "9145",
@@ -4965,7 +4965,7 @@
     {
      "codigo": 252,
      "empreendimento": null,
-     "bairro": "(Quadra V / Lote 15)",
+     "bairro": "Jardim Casablanca",
      "cidade": "Indaiatuba",
      "tipo": "Casa em rua",
      "referencia_externa": "11591",
