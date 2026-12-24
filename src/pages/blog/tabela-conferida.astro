@@ -60,10 +60,12 @@ const entrega = (i: Imovel) => {
 };
 const lancamento = (i: Imovel) => i.categoria_crm === 'lancamento';
 
-const secoes = (tabela.secoes as any[]).map((s) => ({ ...s, loteamento: false }));
+type Secao = { id: string; titulo: string; explicacao?: string; imoveis: Imovel[] };
+
+const secoes = (tabela.secoes as Secao[]).map((s) => ({ ...s, loteamento: false }));
 const total = tabela.catalogo_ativos_no_crm;
 const conferidos = tabela.conferidos;
-const unidades = (tabela as any).unidades_disponiveis_total as number | undefined;
+const unidades = tabela.unidades_disponiveis_total as number | undefined;
 const unidadesFmt = unidades ? unidades.toLocaleString('pt-BR') : null;
 
 const metadata = {
@@ -81,12 +83,22 @@ const metadata = {
       Todos os imóveis da Imobiliária Saber em Indaiatuba
     </h1>
     <p class="text-muted dark:text-slate-400 mb-4">
-      {unidadesFmt && <>São {unidadesFmt} unidades disponíveis para venda. É o total de hoje, em {data}, contando unidade por unidade dos lançamentos. </>}São {total} imóveis, a lista completa do que a Imobiliária Saber (CRECI/SP 37538-J) tem hoje. Os que a gente conferiu recentemente, com o dono ou com a empresa do empreendimento, estão marcados: são {conferidos}. Os demais estão pendentes de atualização, isso significa que estamos sem contato com o proprietário há mais de 30 dias.
+      {
+        unidadesFmt && (
+          <>
+            São {unidadesFmt} unidades disponíveis para venda. É o total de hoje, em {data}, contando unidade por
+            unidade dos lançamentos.{' '}
+          </>
+        )
+      }São {total} imóveis, a lista completa do que a Imobiliária Saber (CRECI/SP 37538-J) tem hoje. Os que a gente conferiu
+      recentemente, com o dono ou com a empresa do empreendimento, estão marcados: são {conferidos}. Os demais estão
+      pendentes de atualização, isso significa que estamos sem contato com o proprietário há mais de 30 dias.
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
-      Um aviso simples e verdadeiro: imóvel vende e preço muda, e cadastro antigo às vezes fica no ar depois da venda. Por isso a disponibilidade sempre se confirma com o proprietário antes de qualquer decisão. Chame a gente e a gente confirma para você. Se em
-      algum imóvel estiver escrito que a gente ainda não sabe, é isso mesmo: a gente ainda não sabe, e prefere dizer a
-      chutar um número.
+      Um aviso simples e verdadeiro: imóvel vende e preço muda, e cadastro antigo às vezes fica no ar depois da venda.
+      Por isso a disponibilidade sempre se confirma com o proprietário antes de qualquer decisão. Chame a gente e a
+      gente confirma para você. Se em algum imóvel estiver escrito que a gente ainda não sabe, é isso mesmo: a gente
+      ainda não sabe, e prefere dizer a chutar um número.
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
       Aqui não tem taxa, parcela nem conta de financiamento. Isso depende do banco, do dia e do seu caso. A gente faz
@@ -105,75 +117,97 @@ const metadata = {
       {' '}e diga o código do imóvel. A gente confirma se ele ainda está à venda.
     </p>
 
-
     <OutrasBuscas atual="/blog/tabela-conferida" />
 
     <div class="mb-10 flex flex-col sm:flex-row gap-3">
-      <input id="busca" type="search" placeholder="Procurar por bairro, nome ou código" class="flex-1 border border-gray-300 dark:border-slate-700 dark:bg-slate-900 rounded-xl px-4 py-3 text-sm" />
-      <select id="faixa" class="border border-gray-300 dark:border-slate-700 dark:bg-slate-900 rounded-xl px-4 py-3 text-sm">
+      <input
+        id="busca"
+        type="search"
+        placeholder="Procurar por bairro, nome ou código"
+        class="flex-1 border border-gray-300 dark:border-slate-700 dark:bg-slate-900 rounded-xl px-4 py-3 text-sm"
+      />
+      <select
+        id="faixa"
+        class="border border-gray-300 dark:border-slate-700 dark:bg-slate-900 rounded-xl px-4 py-3 text-sm"
+      >
         <option value="0">Qualquer preço</option><option value="550000">Até R$ 550 mil</option>
         <option value="1000000">Até R$ 1 milhão</option><option value="2000000">Até R$ 2 milhões</option>
       </select>
     </div>
-    <p id="nada" class="hidden text-muted dark:text-slate-400 mb-10">Nada com essa procura. Limpe a busca ou chame a gente no WhatsApp.</p>
+    <p id="nada" class="hidden text-muted dark:text-slate-400 mb-10">
+      Nada com essa procura. Limpe a busca ou chame a gente no WhatsApp.
+    </p>
     {
       secoes.map((secao) => (
         <div class="mb-14 secao-lista" id={secao.id}>
           <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-2">{secao.titulo}</h2>
           {secao.explicacao && <p class="text-sm text-muted dark:text-slate-400 mb-6">{secao.explicacao}</p>}
           <ul class="space-y-3">
-            {secao.imoveis.map((i: any) => (
-              <li data-preco={i.preco} data-busca={`${i.empreendimento ?? ''} ${i.bairro} ${i.codigo} ${i.tipo}`.toLowerCase()} class="imovel-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm sm:flex">
+            {secao.imoveis.map((i) => (
+              <li
+                data-preco={i.preco}
+                data-busca={`${i.empreendimento ?? ''} ${i.bairro} ${i.codigo} ${i.tipo}`.toLowerCase()}
+                class="imovel-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm sm:flex"
+              >
                 {typeof i.foto === 'string' && i.foto && (
                   <a href={String(i.link)} target="_blank" rel="noopener noreferrer" class="block sm:w-64 shrink-0">
-                    <img src={i.foto} alt={`${i.tipo} no ${i.bairro}, Indaiatuba`} loading="lazy" class={`w-full h-48 sm:h-full ${i.foto_inteira ? 'object-contain bg-white' : 'object-cover'}`} />
+                    <img
+                      src={i.foto}
+                      alt={`${i.tipo} no ${i.bairro}, Indaiatuba`}
+                      loading="lazy"
+                      class={`w-full h-48 sm:h-full ${i.foto_inteira ? 'object-contain bg-white' : 'object-cover'}`}
+                    />
                   </a>
                 )}
                 <div class="p-5 flex-1">
-                <div class="flex flex-wrap items-baseline justify-between gap-2">
-                  <h3 class="font-bold font-heading dark:text-slate-100">
-                    {i.empreendimento ? `${i.empreendimento} · ` : ''}
-                    {i.bairro}
-                    {i.referencia_externa ? ` (${i.referencia_externa})` : ''}
-                  </h3>
-                  <span class="font-bold" style="color: #098B18;">
-                    {dinheiro(i.preco)}
-                  </span>
-                </div>
-                <p class="text-sm text-muted dark:text-slate-400 mt-1">
-                  {i.tipo} · código {i.codigo}
-                  {detalhes(i).length ? ` · ${detalhes(i).join(' · ')}` : ''}
-                </p>
-                {(i.foto_legenda || (lancamento(i) && i.tipo === 'Apartamento')) && (
-                  <p class="text-xs text-muted dark:text-slate-400 mt-2">
-                    {i.foto_legenda ?? 'A imagem é desenho do projeto, não foto do prédio pronto.'}
-                  </p>
-                )}
-                {i.conferido && (
-                  <p class="text-sm font-semibold mt-2" style="color: #098B18;">
-                    ✓ {i.conferido === 'dono' ? 'Conferido com o dono recentemente' : 'Conferido com a empresa recentemente'}
-                  </p>
-                )}
-                {lancamento(i) && (
-                  <p class="text-sm font-semibold mt-2" style="color: #098B18;">
-                    Lançamento: ainda não dá para morar nem construir hoje. Entrega prevista:{' '}
-                    {entrega(i) ?? 'a empresa ainda não deu uma data oficial para a gente. Pergunte antes de decidir'}.
-                  </p>
-                )}
-                {secao.loteamento && (
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <h3 class="font-bold font-heading dark:text-slate-100">
+                      {i.empreendimento ? `${i.empreendimento} · ` : ''}
+                      {i.bairro}
+                      {i.referencia_externa ? ` (${i.referencia_externa})` : ''}
+                    </h3>
+                    <span class="font-bold" style="color: #098B18;">
+                      {dinheiro(i.preco)}
+                    </span>
+                  </div>
                   <p class="text-sm text-muted dark:text-slate-400 mt-1">
-                    {registro(i)}. Entrega prevista:{' '}
-                    {entrega(i) ?? 'a gente ainda não tem essa data aqui. Pergunte antes de decidir'}.
+                    {i.tipo} · código {i.codigo}
+                    {detalhes(i).length ? ` · ${detalhes(i).join(' · ')}` : ''}
                   </p>
-                )}
-                <a
-                  class="inline-block mt-3 text-sm font-semibold text-primary hover:opacity-80"
-                  href={String(i.link)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Ver as fotos e os detalhes →
-                </a>
+                  {(i.foto_legenda || (lancamento(i) && i.tipo === 'Apartamento')) && (
+                    <p class="text-xs text-muted dark:text-slate-400 mt-2">
+                      {i.foto_legenda ?? 'A imagem é desenho do projeto, não foto do prédio pronto.'}
+                    </p>
+                  )}
+                  {i.conferido && (
+                    <p class="text-sm font-semibold mt-2" style="color: #098B18;">
+                      ✓{' '}
+                      {i.conferido === 'dono'
+                        ? 'Conferido com o dono recentemente'
+                        : 'Conferido com a empresa recentemente'}
+                    </p>
+                  )}
+                  {lancamento(i) && (
+                    <p class="text-sm font-semibold mt-2" style="color: #098B18;">
+                      Lançamento: ainda não dá para morar nem construir hoje. Entrega prevista:{' '}
+                      {entrega(i) ?? 'a empresa ainda não deu uma data oficial para a gente. Pergunte antes de decidir'}
+                      .
+                    </p>
+                  )}
+                  {secao.loteamento && (
+                    <p class="text-sm text-muted dark:text-slate-400 mt-1">
+                      {registro(i)}. Entrega prevista:{' '}
+                      {entrega(i) ?? 'a gente ainda não tem essa data aqui. Pergunte antes de decidir'}.
+                    </p>
+                  )}
+                  <a
+                    class="inline-block mt-3 text-sm font-semibold text-primary hover:opacity-80"
+                    href={String(i.link)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver as fotos e os detalhes →
+                  </a>
                 </div>
               </li>
             ))}
@@ -187,8 +221,8 @@ const metadata = {
     <CaptacaoEmail />
 
     <p class="text-xs text-muted dark:text-slate-500">
-      Lista de {data}. Imóvel vende e preço muda, então confirme com a gente antes de decidir. Imobiliária
-      Saber (CRECI/SP 37538-J), Indaiatuba/SP. WhatsApp{' '}
+      Lista de {data}. Imóvel vende e preço muda, então confirme com a gente antes de decidir. Imobiliária Saber
+      (CRECI/SP 37538-J), Indaiatuba/SP. WhatsApp{' '}
       <a class="text-primary" href="https://wa.me/5519971470708" target="_blank" rel="noopener noreferrer">
         (19) 97147-0708
       </a>.
@@ -198,18 +232,25 @@ const metadata = {
       const busca = document.getElementById('busca') as HTMLInputElement;
       const faixa = document.getElementById('faixa') as HTMLSelectElement;
       const filtrar = () => {
-        const q = (busca.value || '').toLowerCase().trim(), max = Number(faixa.value);
+        const q = (busca.value || '').toLowerCase().trim(),
+          max = Number(faixa.value);
         let visiveis = 0;
         document.querySelectorAll<HTMLElement>('.imovel-lista').forEach((el) => {
           const ok = (!q || (el.dataset.busca ?? '').includes(q)) && (!max || Number(el.dataset.preco) <= max);
-          el.style.display = ok ? '' : 'none'; if (ok) visiveis++;
+          el.style.display = ok ? '' : 'none';
+          if (ok) visiveis++;
         });
         document.querySelectorAll<HTMLElement>('.secao-lista').forEach((s) => {
-          s.style.display = [...s.querySelectorAll<HTMLElement>('.imovel-lista')].some((e) => e.style.display !== 'none') ? '' : 'none';
+          s.style.display = [...s.querySelectorAll<HTMLElement>('.imovel-lista')].some(
+            (e) => e.style.display !== 'none'
+          )
+            ? ''
+            : 'none';
         });
         document.getElementById('nada')?.classList.toggle('hidden', visiveis > 0);
       };
-      busca.addEventListener('input', filtrar); faixa.addEventListener('change', filtrar);
+      busca.addEventListener('input', filtrar);
+      faixa.addEventListener('change', filtrar);
     </script>
   </section>
 </Layout>
