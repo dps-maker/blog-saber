@@ -94,9 +94,7 @@ export const captacaoMeioRehypePlugin: RehypePlugin = () => {
     type No = { type: string; tagName?: string; value?: string; children?: No[] };
     type Ponto = { indice: number; posicao?: number; antes: number; secao: boolean };
     const tamanhoCru = (html: string): number =>
-      html
-        .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
-        .replace(/<[^>]+>/g, ' ').length;
+      html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').length;
     const tamanhoVisivel = (no: No): number => {
       if (no.type === 'text') return (no.value ?? '').length;
       if (no.type === 'raw') return tamanhoCru(no.value ?? '');

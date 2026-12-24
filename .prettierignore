@@ -2,3 +2,11 @@ dist
 node_modules
 .github
 .changeset
+# Conteudo editorial, dados gerados por maquina e arquivo morto:
+# a formatacao de codigo vale para o codigo-fonte, nao para eles.
+Arquivo/
+src/data/post/
+src/data/tabela-viva.json
+src/data/bairros.json
+AGENTS.md
+.agents/

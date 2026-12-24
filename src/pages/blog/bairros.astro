@@ -17,7 +17,16 @@ export const prerender = true;
 // Campo nao confirmado nao aparece como fato. A pagina cresce
 // sozinha quando a pesquisa do arquivo anda e o JSON e regerado.
 
-const bairros = dados.bairros as any[];
+interface Bairro {
+  nome: string;
+  mapa_url?: string | null;
+  mapa_tipo?: string | null;
+  escolas: { nome: string; endereco?: string | null }[];
+  saude: { nome: string; endereco?: string | null }[];
+  postagens: { titulo: string; url: string }[];
+}
+
+const bairros = dados.bairros as Bairro[];
 const total = dados.total;
 const comMapa = dados.com_mapa_do_bairro;
 
@@ -30,31 +39,29 @@ const metadata = {
 
 <Layout metadata={metadata}>
   <section class="px-6 sm:px-6 py-12 sm:py-16 mx-auto max-w-4xl">
-    <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">
-      Guia de bairros
-    </p>
+    <p class="text-xs font-bold uppercase tracking-wider mb-2" style="color: #098B18;">Guia de bairros</p>
     <h1 class="text-3xl sm:text-4xl font-bold font-heading dark:text-slate-100 leading-tight mb-4">
       Bairros de Indaiatuba: o mapa oficial de cada um
     </h1>
     <p class="text-muted dark:text-slate-400 mb-4">
-      Esta página junta os {total} bairros de Indaiatuba que a Imobiliária Saber acompanha, com o link do mapa
-      oficial de cada um, direto da Prefeitura. Quem está escolhendo onde morar usa o mapa para ver as ruas e os
-      limites do bairro antes de visitar.
+      Esta página junta os {total} bairros de Indaiatuba que a Imobiliária Saber acompanha, com o link do mapa oficial de
+      cada um, direto da Prefeitura. Quem está escolhendo onde morar usa o mapa para ver as ruas e os limites do bairro antes
+      de visitar.
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
-      Dos {total} bairros, {comMapa} têm mapa próprio na Prefeitura: nesses, o link abre o mapa daquele bairro. Nos
-      outros, a Prefeitura não tem o mapa separado, e o link abre o mapa completo da cidade. Está escrito em
-      cada bairro, para não confundir um mapa com o outro.
+      Dos {total} bairros, {comMapa} têm mapa próprio na Prefeitura: nesses, o link abre o mapa daquele bairro. Nos outros,
+      a Prefeitura não tem o mapa separado, e o link abre o mapa completo da cidade. Está escrito em cada bairro, para não
+      confundir um mapa com o outro.
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
-      Escola e unidade de saúde só aparecem aqui quando a gente confirmou, em documento oficial, que ficam dentro
-      do bairro. Bairro sem essa linha é bairro que a gente ainda não confirmou. Não é bairro sem escola nem sem
-      posto de saúde.
+      Escola e unidade de saúde só aparecem aqui quando a gente confirmou, em documento oficial, que ficam dentro do
+      bairro. Bairro sem essa linha é bairro que a gente ainda não confirmou. Não é bairro sem escola nem sem posto de
+      saúde.
     </p>
     <p class="text-muted dark:text-slate-400 mb-10">
-      A Prefeitura avisa que os mapas são só informativos. O papel que vale, na hora de conferir limite e lote, é o
-      do Cartório de Registro de Imóveis. A gente confere os bairros um por um, e esta página cresce conforme a
-      conferência anda.
+      A Prefeitura avisa que os mapas são só informativos. O papel que vale, na hora de conferir limite e lote, é o do
+      Cartório de Registro de Imóveis. A gente confere os bairros um por um, e esta página cresce conforme a conferência
+      anda.
     </p>
 
     <div class="mb-10">
@@ -70,83 +77,85 @@ const metadata = {
     </p>
 
     <ul class="space-y-3">
-      {bairros.map((b) => (
-              <li
-                data-busca={b.nome.toLowerCase()}
-                class="bairro-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl shadow-sm p-5"
-              >
-                <h2 class="text-lg font-bold font-heading dark:text-slate-100">{b.nome}</h2>
-                {b.mapa_tipo === 'bairro' ? (
-                  <p class="text-sm mt-2">
-                    <a
-                      class="font-semibold text-primary hover:opacity-80"
-                      href={b.mapa_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Mapa oficial do bairro (Prefeitura)
-                    </a>
-                  </p>
-                ) : (
-                  <p class="text-sm text-muted dark:text-slate-400 mt-2">
-                    Este bairro não tem mapa disponível na Prefeitura.{' '}
-                    <a
-                      class="font-semibold text-primary hover:opacity-80"
-                      href={b.mapa_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Mapa completo da cidade
-                    </a>
-                  </p>
-                )}
-                {b.escolas.map((e) => (
-                  <p class="text-sm text-muted dark:text-slate-400 mt-2">
-                    Escola no bairro: {e.nome}
-                    {e.endereco ? ` — ${e.endereco}` : ''}
-                  </p>
-                ))}
-                {b.saude.map((s) => (
-                  <p class="text-sm text-muted dark:text-slate-400 mt-2">
-                    Unidade de saúde no bairro: {s.nome}
-                    {s.endereco ? ` — ${s.endereco}` : ''}
-                  </p>
-                ))}
-                {b.postagens.length > 0 && (
-                  <div class="text-sm mt-2">
-                    <p>No blog:</p>
-                    <ul class="list-disc pl-5 mt-1 space-y-1">
-                      {b.postagens.map((p) => (
-                        <li>
-                          <a class="font-semibold text-primary hover:opacity-80" href={p.url}>
-                            {p.titulo}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </li>
+      {
+        bairros.map((b) => (
+          <li
+            data-busca={b.nome.toLowerCase()}
+            class="bairro-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl shadow-sm p-5"
+          >
+            <h2 class="text-lg font-bold font-heading dark:text-slate-100">{b.nome}</h2>
+            {b.mapa_tipo === 'bairro' ? (
+              <p class="text-sm mt-2">
+                <a
+                  class="font-semibold text-primary hover:opacity-80"
+                  href={b.mapa_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Mapa oficial do bairro (Prefeitura)
+                </a>
+              </p>
+            ) : (
+              <p class="text-sm text-muted dark:text-slate-400 mt-2">
+                Este bairro não tem mapa disponível na Prefeitura.{' '}
+                <a
+                  class="font-semibold text-primary hover:opacity-80"
+                  href={b.mapa_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Mapa completo da cidade
+                </a>
+              </p>
+            )}
+            {b.escolas.map((e) => (
+              <p class="text-sm text-muted dark:text-slate-400 mt-2">
+                Escola no bairro: {e.nome}
+                {e.endereco ? ` — ${e.endereco}` : ''}
+              </p>
             ))}
+            {b.saude.map((s) => (
+              <p class="text-sm text-muted dark:text-slate-400 mt-2">
+                Unidade de saúde no bairro: {s.nome}
+                {s.endereco ? ` — ${s.endereco}` : ''}
+              </p>
+            ))}
+            {b.postagens.length > 0 && (
+              <div class="text-sm mt-2">
+                <p>No blog:</p>
+                <ul class="list-disc pl-5 mt-1 space-y-1">
+                  {b.postagens.map((p) => (
+                    <li>
+                      <a class="font-semibold text-primary hover:opacity-80" href={p.url}>
+                        {p.titulo}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </li>
+        ))
+      }
     </ul>
     <CaptacaoEmail />
 
     <p class="text-xs text-muted dark:text-slate-500 mt-10">
-      Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da
-      Prefeitura). Imobiliária Saber (CRECI/SP 37538-J), Indaiatuba/SP.
+      Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).
+      Imobiliária Saber (CRECI/SP 37538-J), Indaiatuba/SP.
     </p>
 
     <script>
-      const busca = document.getElementById('busca');
+      const busca = document.getElementById('busca') as HTMLInputElement;
       const filtrar = () => {
         const q = (busca.value || '').toLowerCase().trim();
         let visiveis = 0;
-        document.querySelectorAll('.bairro-lista').forEach((el) => {
-          const ok = !q || el.dataset.busca.includes(q);
+        document.querySelectorAll<HTMLElement>('.bairro-lista').forEach((el) => {
+          const ok = !q || (el.dataset.busca ?? '').includes(q);
           el.style.display = ok ? '' : 'none';
           if (ok) visiveis++;
         });
-        document.getElementById('nada').classList.toggle('hidden', visiveis > 0);
+        document.getElementById('nada')?.classList.toggle('hidden', visiveis > 0);
       };
       busca.addEventListener('input', filtrar);
     </script>

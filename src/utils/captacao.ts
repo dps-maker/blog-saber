@@ -17,7 +17,7 @@ export type Intencao = 'lote' | 'primeiro-imovel' | 'casa-condominio' | 'geral';
 // formulario de captura do site. A fonte e uma so: o campo
 // unidades_disponiveis_total da lista viva, recalculado do CRM a cada
 // geracao da lista. Sem "mais de": o numero e o exato do dia.
-const UNIDADES = (listaViva as any).unidades_disponiveis_total as number | undefined;
+const UNIDADES = listaViva.unidades_disponiveis_total as number | undefined;
 const UNIDADES_FMT = UNIDADES ? UNIDADES.toLocaleString('pt-BR') : null;
 
 export const TABELA_URL = '/blog/tabela-conferida';
@@ -55,7 +55,8 @@ const CARTAO = {
   titulo: UNIDADES_FMT
     ? `${UNIDADES_FMT} imóveis em Indaiatuba. Seu novo lar pode estar aqui`
     : 'Imóveis em Indaiatuba. Seu novo lar pode estar aqui',
-  texto: 'Marque o que você procura e a gente separa os imóveis certos: foto, bairro e preço, direto no seu e-mail. Você fica sabendo das boas opções em dois minutos, sem passar horas procurando.',
+  texto:
+    'Marque o que você procura e a gente separa os imóveis certos: foto, bairro e preço, direto no seu e-mail. Você fica sabendo das boas opções em dois minutos, sem passar horas procurando.',
   chamada: 'Quero ver os imóveis',
 };
 
@@ -98,9 +99,34 @@ export function detectarIntencao(partes: (string | undefined | null)[]): Intenca
 // o rotulo, a pagina e o recorte dela (ver a pagina nova). A pagina
 // antiga redireciona para a nova em public/_redirects.
 export const TEMAS_BUSCA = [
-  { pagina: '/blog/casas-em-bairro-aberto-em-indaiatuba', etiqueta: 'busca-casas-bairro-aberto', tagId: 27623426, rotulo: 'Casa em bairro aberto' },
-  { pagina: '/blog/apartamentos-a-venda-em-indaiatuba', etiqueta: 'busca-apartamentos', tagId: 27623427, rotulo: 'Apartamento' },
-  { pagina: '/blog/casas-em-condominio-em-indaiatuba', etiqueta: 'busca-casas-condominio', tagId: 27623428, rotulo: 'Casa em condomínio' },
-  { pagina: '/blog/lotes-em-condominio-em-indaiatuba', etiqueta: 'busca-lotes-condominio', tagId: 27623429, rotulo: 'Lote em condomínio' },
-  { pagina: '/blog/lancamentos-em-indaiatuba', etiqueta: 'busca-lancamentos', tagId: 27623430, rotulo: 'Lançamento, ainda em obra' },
+  {
+    pagina: '/blog/casas-em-bairro-aberto-em-indaiatuba',
+    etiqueta: 'busca-casas-bairro-aberto',
+    tagId: 27623426,
+    rotulo: 'Casa em bairro aberto',
+  },
+  {
+    pagina: '/blog/apartamentos-a-venda-em-indaiatuba',
+    etiqueta: 'busca-apartamentos',
+    tagId: 27623427,
+    rotulo: 'Apartamento',
+  },
+  {
+    pagina: '/blog/casas-em-condominio-em-indaiatuba',
+    etiqueta: 'busca-casas-condominio',
+    tagId: 27623428,
+    rotulo: 'Casa em condomínio',
+  },
+  {
+    pagina: '/blog/lotes-em-condominio-em-indaiatuba',
+    etiqueta: 'busca-lotes-condominio',
+    tagId: 27623429,
+    rotulo: 'Lote em condomínio',
+  },
+  {
+    pagina: '/blog/lancamentos-em-indaiatuba',
+    etiqueta: 'busca-lancamentos',
+    tagId: 27623430,
+    rotulo: 'Lançamento, ainda em obra',
+  },
 ] as const;

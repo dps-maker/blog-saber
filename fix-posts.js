@@ -15,10 +15,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const POSTS_DIR = path.join(__dirname, 'src', 'data', 'post');
-const BACKUP_DIR = path.join(
-  __dirname,
-  'backup-posts-' + new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-')
-);
+const BACKUP_DIR = path.join(__dirname, 'backup-posts-' + new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-'));
 const DRY_RUN = process.argv.includes('--dry-run');
 
 if (!fs.existsSync(POSTS_DIR)) {
@@ -44,10 +41,7 @@ function cleanBody(body) {
   //    Só remove o lixo que ficou solto
 
   // 3. Remover JSON-LD (o tema já gera o schema correto)
-  content = content.replace(
-    /<script\s+type=["']application\/ld\+json["'][\s\S]*?<\/script>/gi,
-    ''
-  );
+  content = content.replace(/<script\s+type=["']application\/ld\+json["'][\s\S]*?<\/script>/gi, '');
 
   // 4. NÃO remover scripts do Kit
   // 5. NÃO remover div.separator (imagens)
@@ -107,9 +101,7 @@ for (const file of files) {
 }
 
 console.log(
-  `\n${DRY_RUN ? '🔍 Dry-run' : '✨'} Concluído: ${changed} arquivo(s) ${
-    DRY_RUN ? 'seriam alterados' : 'corrigidos'
-  }.`
+  `\n${DRY_RUN ? '🔍 Dry-run' : '✨'} Concluído: ${changed} arquivo(s) ${DRY_RUN ? 'seriam alterados' : 'corrigidos'}.`
 );
 if (!DRY_RUN && changed > 0) {
   console.log(`📦 Backup salvo em: ${BACKUP_DIR}`);
