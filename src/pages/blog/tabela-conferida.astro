@@ -122,7 +122,7 @@ const metadata = {
           <h2 class="text-2xl font-bold font-heading dark:text-slate-200 mb-2">{secao.titulo}</h2>
           {secao.explicacao && <p class="text-sm text-muted dark:text-slate-400 mb-6">{secao.explicacao}</p>}
           <ul class="space-y-3">
-            {secao.imoveis.map((i) => (
+            {secao.imoveis.map((i: any) => (
               <li data-preco={i.preco} data-busca={`${i.empreendimento ?? ''} ${i.bairro} ${i.codigo} ${i.tipo}`.toLowerCase()} class="imovel-lista bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm sm:flex">
                 {typeof i.foto === 'string' && i.foto && (
                   <a href={String(i.link)} target="_blank" rel="noopener noreferrer" class="block sm:w-64 shrink-0">
@@ -195,18 +195,19 @@ const metadata = {
     </p>
 
     <script>
-      const busca = document.getElementById('busca'), faixa = document.getElementById('faixa');
+      const busca = document.getElementById('busca') as HTMLInputElement;
+      const faixa = document.getElementById('faixa') as HTMLSelectElement;
       const filtrar = () => {
         const q = (busca.value || '').toLowerCase().trim(), max = Number(faixa.value);
         let visiveis = 0;
-        document.querySelectorAll('.imovel-lista').forEach((el) => {
-          const ok = (!q || el.dataset.busca.includes(q)) && (!max || Number(el.dataset.preco) <= max);
+        document.querySelectorAll<HTMLElement>('.imovel-lista').forEach((el) => {
+          const ok = (!q || (el.dataset.busca ?? '').includes(q)) && (!max || Number(el.dataset.preco) <= max);
           el.style.display = ok ? '' : 'none'; if (ok) visiveis++;
         });
-        document.querySelectorAll('.secao-lista').forEach((s) => {
-          s.style.display = [...s.querySelectorAll('.imovel-lista')].some((e) => e.style.display !== 'none') ? '' : 'none';
+        document.querySelectorAll<HTMLElement>('.secao-lista').forEach((s) => {
+          s.style.display = [...s.querySelectorAll<HTMLElement>('.imovel-lista')].some((e) => e.style.display !== 'none') ? '' : 'none';
         });
-        document.getElementById('nada').classList.toggle('hidden', visiveis > 0);
+        document.getElementById('nada')?.classList.toggle('hidden', visiveis > 0);
       };
       busca.addEventListener('input', filtrar); faixa.addEventListener('change', filtrar);
     </script>
