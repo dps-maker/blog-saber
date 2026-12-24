@@ -62,6 +62,9 @@ const { filtro } = Astro.props;
 
 type Imovel = Record<string, string | number | null> & { secao: string };
 
+type ImovelFonte = Record<string, string | number | null>;
+type SecaoFonte = { id: string; imoveis: ImovelFonte[] };
+
 const chave = (s: unknown) =>
   String(s ?? '')
     .toLowerCase()
@@ -69,7 +72,7 @@ const chave = (s: unknown) =>
     .replace(/[\u0300-\u036f]/g, '')
     .trim();
 
-const todos: Imovel[] = (tabela.secoes as any[]).flatMap((s) => s.imoveis.map((i: any) => ({ ...i, secao: s.id })));
+const todos: Imovel[] = (tabela.secoes as SecaoFonte[]).flatMap((s) => s.imoveis.map((i) => ({ ...i, secao: s.id })));
 
 const filtrar = (bairros?: string[], secoes?: string[], foraDosBairros?: string[]) =>
   !filtro
