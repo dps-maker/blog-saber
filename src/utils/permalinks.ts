@@ -54,7 +54,7 @@ export const getPermalink = (slug = '', type = 'page'): string => {
 
   // Limpa e remove acentos do slug usando o slugify do limax para evitar erros 404
   let cleanSlugInput = trimSlash(slug);
-  
+
   if (type === 'category') {
     cleanSlugInput = cleanSlugInput.replace(/^(blog\/)?category\//, '').replace(/^category\//, '');
     cleanSlugInput = slugify(cleanSlugInput);
