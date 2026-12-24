@@ -82,17 +82,19 @@ const metadata = {
     <h1 class="text-3xl sm:text-4xl font-bold font-heading dark:text-slate-100 leading-tight mb-4">
       Todos os imóveis da Imobiliária Saber em Indaiatuba
     </h1>
-    <p class="text-muted dark:text-slate-400 mb-4">
+        <p class="text-muted dark:text-slate-400 mb-4">
       {
         unidadesFmt && (
           <>
-            São {unidadesFmt} unidades disponíveis para venda. É o total de hoje, em {data}, contando unidade por
-            unidade dos lançamentos.{' '}
+            São {unidadesFmt} unidades disponíveis para venda. É o total de hoje, em {data}, contando todas as unidades
+            dos lançamentos e também as opções de compra dos pré-lançamentos.{' '}
           </>
         )
-      }São {total} imóveis, a lista completa do que a Imobiliária Saber (CRECI/SP 37538-J) tem hoje. Os que a gente conferiu
-      recentemente, com o dono ou com a empresa do empreendimento, estão marcados: são {conferidos}. Os demais estão
-      pendentes de atualização, isso significa que estamos sem contato com o proprietário há mais de 30 dias.
+      }No catálogo completo do site da Imobiliária Saber (CRECI/SP 37538-J) são {total} anúncios. Nos anúncios de
+      lançamento, a gente anuncia uma unidade como exemplo e, na descrição dela, detalha todas as unidades disponíveis
+      daquele empreendimento. É assim que a lista fica resumida. Os que a gente conferiu recentemente, com o dono ou com
+      a empresa do empreendimento, estão marcados na lista: hoje são {conferidos}. Os que estão sem a marca estão
+      pendentes de atualização. Isso significa que estamos sem contato com o proprietário há mais de 30 dias.
     </p>
     <p class="text-muted dark:text-slate-400 mb-4">
       Um aviso simples e verdadeiro: imóvel vende e preço muda, e cadastro antigo às vezes fica no ar depois da venda.
