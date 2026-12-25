@@ -1,6 +1,6 @@
 {
  "titulo": "Todos os imóveis da Imobiliária Saber em Indaiatuba",
- "data_de_geracao": "2026-12-24",
+ "data_de_geracao": "2026-12-25",
  "catalogo_ativos_no_crm": 212,
  "unidades_disponiveis_total": 2878,
  "conferidos": 49,
@@ -2109,7 +2109,7 @@
     {
      "codigo": 220,
      "empreendimento": "Spazio Itália",
-     "bairro": "Jardim Santiago",
+     "bairro": "Jardim Santhiago",
      "cidade": "Indaiatuba",
      "tipo": "Apartamento",
      "referencia_externa": "Torre 4 Milão Apto 05",
@@ -2379,7 +2379,7 @@
     {
      "codigo": 218,
      "empreendimento": "Manai Residence",
-     "bairro": "Jardim Santiago",
+     "bairro": "Jardim Santhiago",
      "cidade": "Indaiatuba",
      "tipo": "Apartamento",
      "referencia_externa": "Torre 3, apto 0012",
@@ -4446,7 +4446,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14656/originals/2113f7f7-d36a-415a-96ca-b7281ad97f75.webp",
      "link": "https://saber.imb.br/imovel/271"
     },
     {
@@ -4554,7 +4554,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14708/originals/a6eb1aff-50cb-422b-8b5e-a61b3ae85e21.webp",
      "link": "https://saber.imb.br/imovel/287"
     },
     {
@@ -4689,7 +4689,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14710/originals/bf8d90a3-74f4-43c4-9b76-1f88be8c111f.webp",
      "link": "https://saber.imb.br/imovel/294"
     },
     {
@@ -4938,7 +4938,7 @@
     {
      "codigo": 251,
      "empreendimento": null,
-     "bairro": "Quadra G / Lote 14",
+     "bairro": "Jardim Casablanca",
      "cidade": "Indaiatuba",
      "tipo": "Casa em rua",
      "referencia_externa": "11582",
@@ -5046,7 +5046,7 @@
     {
      "codigo": 302,
      "empreendimento": null,
-     "bairro": "Dona Maria Cândida-Quadra L",
+     "bairro": "Jardim Residencial Dona Maria Cândida",
      "cidade": "Indaiatuba",
      "tipo": "Terreno",
      "referencia_externa": "12596",
@@ -5094,7 +5094,7 @@
      "categoria_crm": "usado",
      "entrega_prevista_oficial": null,
      "conferido": null,
-     "foto": null,
+     "foto": "https://d1tpwb104b6c9k.cloudfront.net/crm-pro/conta_fda4ff72-fcf0-450f-ad17-61b5f9f097d2/imoveis/imovel_14263/originals/b7245bef-f032-48f8-956b-80c1b992765e.webp",
      "link": "https://saber.imb.br/imovel/238"
     },
     {
