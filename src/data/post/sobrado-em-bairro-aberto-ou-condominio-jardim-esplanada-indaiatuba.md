@@ -1,95 +1,59 @@
 ---
 publishDate: 2026-09-14
+updateDate: 2026-12-26
 author: "Imobiliária Saber"
 title: "Sobrado de Rua no Jardim Esplanada: Quando o Bairro Aberto Ganha do Condomínio em Indaiatuba"
-excerpt: "Fugir do trânsito da capital para um condomínio isolado pode criar dependência do carro. Entenda a dinâmica da vida a pé no Jardim Esplanada."
-description: "Avalie os trade-offs entre sobrado em bairro tradicional como o Jardim Esplanada e condomínios fechados em Indaiatuba: mobilidade, custos e checklist."
-category: "Análise Urbana"
+excerpt: "No Jardim Esplanada, em Indaiatuba, o sobrado de rua ganha do condomínio fechado quando a conta é esta: mesma metragem, sem taxa de condomínio todo mês, em bairro formado perto do Parque Ecológico. Em dezembro de 2026, as casas e sobrados do bairro ficam entre R$ 750 mil e R$ 2,25 milhões."
+description: "Jardim Esplanada em Indaiatuba: faixa de preço e IPTU dos sobrados de rua em dezembro de 2026, a conta contra o condomínio fechado e o que conferir antes de comprar."
+category: "Bairros de Indaiatuba"
 tags:
- - jardim-esplanada
- - casa-em-bairro-aberto
- - mobilidade-urbana
- - bairros-de-indaiatuba
+  - indaiatuba
+  - jardim-esplanada
+  - bairros-de-indaiatuba
+imoveis:
+  titulo: "Casas à venda no Jardim Esplanada e em bairros abertos formados"
+  explicacao: "O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  bairros: ["Jardim Esplanada II", "Jardim Esplanada"]
+  temaSecoes: ["casas"]
+  limite: 6
+  whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
 ---
 
-<p>Quem decide sair de um apartamento congestionado na capital em direção ao interior costuma trazer a mesma premissa automática: a ideia de que a única forma aceitável de viver bem é dentro de um condomínio fechado com portaria monitorada. O cansaço diário raramente decorre do trabalho em si; ele surge quando a família percebe, poucas semanas após a mudança, que precisa tirar o carro da garagem e rodar quinze ou vinte minutos em vias locais apenas para comprar pão fresco ou levar os filhos até a escola.</p>
+No Jardim Esplanada, em Indaiatuba, o sobrado de rua ganha do condomínio fechado numa conta simples: casa de 190 a 300 m² em bairro aberto formado, sem taxa de condomínio todo mês, com o IPTU no lugar dela. Em dezembro de 2026, as casas e os sobrados anunciados no bairro ficam entre R$ 750 mil e R$ 2,25 milhões, com IPTU entre R$ 150 e R$ 560 por mês nos anúncios que informam o valor — e a Imobiliária Saber tem hoje uma casa anunciada no Jardim Esplanada II, que o bloco no fim desta página mostra.
 
-<p>A crença comum de que qualidade de vida se resume a morar cercado por muros altos falha diante da rotina real. Trocar o trânsito da metrópole pelo isolamento de um condomínio periférico apenas transfere o problema de lugar, transformando pais em motoristas contínuos da casa. Em Indaiatuba, a busca por independência urbana tem levado compradores a reconsiderar a força de bairros abertos consolidados, como o Jardim Esplanada, onde a vida cotidiana pode ser resolvida sem a dependência compulsória do automóvel.</p>
+Este texto é para quem chegou de São Paulo achando que morar bem é, por definição, morar em condomínio fechado. O texto antigo defendia o bairro aberto sem mostrar a conta. A conta de dezembro de 2026 é a seguinte — e ela tem um limite honesto: o motivo real nº 1 de quem compra em condomínio fechado é a segurança com portaria 24 horas, e bairro aberto não entrega isso. Quem faz questão de portaria não deve comprar aqui esperando o mesmo.
 
-<h2>A mecânica da caminhabilidade no Jardim Esplanada</h2>
+## Os números do Jardim Esplanada em dezembro de 2026
 
-<p>O Jardim Esplanada é um bairro tradicional que ocupa uma posição singular na malha da cidade: ele se conecta diretamente à calha do Parque Ecológico e às vias coletoras que escoam para o Centro e para a malha rodoviária. A dinâmica local não depende de promessas abstratas, mas de fatores físicos e de infraestrutura observáveis:</p>
+| O que é | Quanto fica | Fonte |
+|---|---|---|
+| Sobrado em construção, 190 m², 3 quartos, Jardim Esplanada II | R$ 750 mil | Anúncio de dezembro de 2026 (Viva Real) |
+| Casas e sobrados de 204 a 247 m², 3 a 5 quartos | R$ 1,22 milhão a R$ 1,28 milhão | Anúncios de dezembro de 2026 (Viva Real) |
+| Casas e sobrados de 256 a 381 m², 3 a 4 quartos | R$ 1,6 milhão a R$ 1,98 milhão | Anúncios de dezembro de 2026 (Viva Real) |
+| Sobrado de 240 m², porteira fechada, de frente para o Parque Ecológico | R$ 2,25 milhões | Anúncio de dezembro de 2026 (Chaves na Mão) |
+| Taxa de condomínio | Não há, nas ruas abertas do bairro | Bairro aberto |
+| IPTU | R$ 150 a R$ 560 por mês nos anúncios que informam o valor | Anúncios de dezembro de 2026 (Viva Real) |
 
-<ul>
- <li><strong>Rotina a pé ou por bicicleta:</strong> a proximidade imediata com o Parque Ecológico, padarias, farmácias e supermercados de referência (como o Sumerbol) devolve à família a conveniência de fazer tarefas simples a pé, sem o atrito de manobrar veículos em garagens ou enfrentar cancelas.</li>
- <li><strong>Acesso rápido à SP-075:</strong> o escoamento viário até a Rodovia Santos Dumont é direto, permitindo alcançar o Aeroporto Internacional de Viracopos em cerca de vinte minutos e facilitando conexões regulares com São Paulo e Campinas.</li>
- <li><strong>Vigilância natural e segurança pública:</strong> a cidade conta com o suporte do Centro de Operações de Inteligência (COI) no monitoramento das vias públicas. Em ruas arborizadas com movimento constante de pedestres e vizinhança residente madura, a visibilidade mútua entre as casas atua como barreira natural de proteção.</li>
-</ul>
+A leitura da tabela é a posição deste texto: na mesma faixa de R$ 1,2 milhão a R$ 1,6 milhão, o Jardim Esplanada entrega sobrado de rua de 200 m² para cima, em lote de cerca de 300 m², sem os R$ 300 a R$ 800 por mês de taxa de condomínio que os condomínios fechados da cidade cobram. Em dez anos, essa diferença de mês passa de R$ 36 mil — sem contar reajuste. É essa conta, e não um gosto por bairro antigo, que faz o bairro aberto ganhar para este perfil.
 
-<h2>Trade-offs: sobrado em rua tradicional versus loteamento fechado</h2>
+## O que o bairro aberto entrega no dia a dia
 
-<p>A escolha entre um sobrado reformado em bairro aberto tradicional e uma casa espaçosa em condomínio periférico impõe concessões práticas que devem entrar na ponta do lápis:</p>
+O Jardim Esplanada é bairro formado, perto do Parque Ecológico e da Prefeitura, com ruas largas de bairro planejado. A rotina de quem mora aqui é de carro curto e comércio de bairro, sem depender de portaria para receber visita, entrega ou prestador — cada um pesa esse ponto de um jeito, e ele entra na conta dos dois lados.
 
-<table>
- <thead>
- <tr>
- <th>Dimensão do Dia a Dia</th>
- <th>Sobrado em Bairro Tradicional (Jardim Esplanada)</th>
- <th>Condomínio Horizontal Periférico</th>
- </tr>
- </thead>
- <tbody>
- <tr>
- <td><strong>Despesas Mensais Compulsórias</strong></td>
- <td>Taxa zero de condomínio; custos concentrados no IPTU e na manutenção do próprio lote.</td>
- <td>Taxa associativa mensal contínua e compulsória, além de rateios de obras das áreas sociais.</td>
- </tr>
- <tr>
- <td><strong>Autonomia de Deslocamento</strong></td>
- <td>Caminhabilidade alta: comércio, lazer, colégios e esportes acessíveis a passos de casa.</td>
- <td>Dependência total do automóvel para qualquer demanda fora dos muros do loteamento.</td>
- </tr>
- <tr>
- <td><strong>Gestão da Segurança</strong></td>
- <td>Responsabilidade direta do proprietário: câmeras, sensores perimetrais e alarme individual.</td>
- <td>Segurança terceirizada e centralizada na portaria, com triagem física de visitantes e prestadores.</td>
- </tr>
- <tr>
- <td><strong>Perfil Arquitetônico</strong></td>
- <td>Flexibilidade para reformas contemporâneas, respeitando as normas da legislação municipal.</td>
- <td>Regras construtivas rígidas da associação de moradores sobre recuos, telhados e fachadas.</td>
- </tr>
- </tbody>
-</table>
+Na nossa prática, o comprador que escolhe o sobrado de rua no Esplanada costuma vir de casa de rua em São Paulo e quer manter o formato, com mais metragem e menos custo de mês. O que ele precisa olhar com mais cuidado é justamente o que o condomínio fechado resolve por ele: fechamento da casa, iluminação da rua e movimento no horário em que a família chega.
 
-<p>O que determina a real sensação de descanso não é o tamanho do loteamento, mas o tempo livre que sobra na semana quando você não precisa usar o carro para cada atividade trivial da família.</p>
+Para quem está preparando uma casa do bairro para vender, o texto irmão é o de [reformas no Jardim Esplanada e o que valoriza na revenda](/blog/reformas-que-valorizam-casas-no-jardim-esplanada-indaiatuba/). A comparação de formatos em outra região está no texto sobre [casa térrea em bairro aberto ou em condomínio, no Jardim Europa](/blog/casa-terrea-em-bairro-aberto-ou-condominio-jardim-europa-indaiatuba/), e o conjunto dos bairros está no [comparativo de bairros de Indaiatuba, com preço e perfil](/blog/comparativo-de-bairros-de-indaiatuba-preco-e-perfil/).
 
-<h2>Quando o Jardim Esplanada NÃO é a escolha adequada</h2>
+O mapa oficial do loteamento está no site da Prefeitura de Indaiatuba, na página de [mapas de loteamentos](https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/). O mapa é para consultar; o papel que vale é o do Cartório de Registro de Imóveis.
 
-<p>Optar por uma casa de rua no Jardim Esplanada <strong>não</strong> trará a tranquilidade esperada se o seu perfil exigir condições como:</p>
+## O que conferir antes de comprar
 
-<ul>
- <li>Necessidade psicológica de uma guarita com cancela e controle presencial de terceiros 24 horas por dia para conseguir dormir em paz;</li>
- <li>Busca por terrenos amplos de chácara (a partir de mil metros quadrados) com isolamento campestre ou grandes áreas de preservação privativas;</li>
- <li>Intolerância absoluta à circulação de veículos e pedestres comuns que transitam naturalmente pelas vias públicas durante a semana e aos domingos.</li>
-</ul>
+São três conferências, todas fazíveis numa visita normal.
 
-<h2>Checklist técnico antes de fechar a compra de um sobrado de rua</h2>
+1. **A rua no começo da noite.** Em bairro aberto, é a rua — movimento, iluminação e vizinhança formada — que faz o papel que a portaria faz no condomínio fechado.
+2. **O IPTU atual e o estado do sobrado.** Sobrado de bairro formado mistura construção nova e casa com décadas: telhado, elétrica e hidráulica da casa exata mudam a conta mais que a fachada.
+3. **O que a Imobiliária Saber confere por você.** A matrícula, o habite-se e se ampliações estão averbadas — em bairro antigo, é o item que mais trava financiamento depois.
 
-<p>Ao visitar um sobrado no Jardim Esplanada ou em bairros de perfil semelhante em Indaiatuba, retire o foco dos acabamentos decorativos e faça estas averiguações práticas no lote:</p>
+O Jardim Esplanada serve a quem quer metragem, bairro formado e custo de mês baixo, e aceita cuidar da própria segurança da casa. Não serve a quem faz questão de portaria 24 horas: para esse perfil, a mesma faixa de preço compra casa em condomínio fechado em outras regiões da cidade — e a conversa certa começa por aí.
 
-<ol>
- <li><strong>Inspeção estrutural e acústica entre pavimentos:</strong> confira a espessura das lajes e das paredes divisórias. Se o pavimento superior for utilizado para trabalho remoto, teste se ruídos de televisores ou conversas do piso térreo sobem com facilidade.</li>
- <li><strong>Mapeamento das janelas e iluminação natural:</strong> observe se os dormitórios e o escritório contam com aberturas amplas voltadas para recuos livres, garantindo ventilação cruzada e luz natural contínua sem depender de lâmpadas acesas durante o dia.</li>
- <li><strong>Vistoria da calçada e visibilidade do portão:</strong> examine o alinhamento da garagem em relação à rua, verificando se há visão desimpedida da calçada ao manobrar o veículo para fora.</li>
- <li><strong>Simulação do trajeto a pé até os serviços:</strong> caminhe da porta do imóvel até a padaria, farmácia ou ponto do Parque Ecológico mais próximo no início da manhã para validar a comodidade real da rota.</li>
- <li><strong>Orçamento de proteção eletrônica própria:</strong> faça a cotação de um pacote completo com sensores perimetrais, interfone com vídeo e câmeras monitoradas em nuvem, comparando esse custo único de instalação com a economia de não pagar taxa de condomínio mensal.</li>
-</ol>
-
-<blockquote>
- <p>Na vida prática da cidade, a verdadeira sofisticação não é viver trancado em uma fortaleza, mas ter a liberdade de abrir o portão e encontrar a vida acontecendo na calçada.</p>
-</blockquote>
-
-<h2>Consequência para a sua decisão imobiliária</h2>
-
-<p>Ao buscar uma residência em Indaiatuba, entenda que a conveniência de um bairro tradicional maduro protege o patrimônio contra a obsolescência. Sobrados com plantas funcionais, recuos adequados e integração com áreas verdes preservam sua liquidez de revenda intacta, garantindo o equilíbrio perfeito entre o sossego de uma rua residencial e o dinamismo de viver a cidade a pé.</p>
+Imobiliária Saber (CRECI/SP 37538-J)
