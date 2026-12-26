@@ -1,96 +1,60 @@
 ---
 publishDate: 2026-09-14
+updateDate: 2026-12-26
 author: "Imobiliária Saber"
 title: "Casa Térrea em Condomínio Fechado: O Que Avaliar no Jardim Quintas da Terracota em Indaiatuba"
-excerpt: "Eliminar escadas previne reformas forçadas no futuro. Entenda a dinâmica de casas térreas, acessibilidade e conexões no Quintas da Terracota."
-description: "Avaliação técnica de casas térreas no Jardim Quintas da Terracota, em Indaiatuba: acessibilidade, conectividade para consultoria, logística e checklist."
-category: "Decisão Imobiliária"
+excerpt: "No Jardim Quintas da Terracota, em Indaiatuba, a casa térrea resolve a escada de uma vez: tudo no mesmo piso, em lotes de cerca de 1.200 m². Em dezembro de 2026, as casas do condomínio ficam entre R$ 2,9 milhões e R$ 5,5 milhões, com taxa de condomínio entre R$ 800 e R$ 950 por mês."
+description: "Jardim Quintas da Terracota em Indaiatuba: faixa de preço, taxa de condomínio e IPTU das casas térreas em dezembro de 2026, o que a planta térrea muda na rotina e o que conferir antes de comprar."
+category: "Bairros de Indaiatuba"
 tags:
- - quintas-da-terracota
- - casa-terrea
- - acessibilidade-residencial
- - condominios-fechados
+  - indaiatuba
+  - quintas-da-terracota
+  - casa-terrea
+  - condominios-fechados
+imoveis:
+  titulo: "Terrenos e casas no Jardim Quintas da Terracota e em condomínios de lotes grandes"
+  explicacao: "O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  bairros: ["Terracota"]
+  temaSecoes: ["lotes", "casas-condominio"]
+  limite: 6
+  whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
 ---
 
-<p>Quem planeja a compra de um imóvel para uma nova fase de vida frequentemente subestima o impacto de pequenos obstáculos arquitetônicos repetidos dezenas de vezes ao dia. O desconforto raramente se manifesta no primeiro mês: ele aparece com o passar dos anos, quando subir e descer escadas para alcançar os dormitórios se torna um atrito físico diário, ou quando um sobrado espaçoso exige adaptações estruturais custosas para manter a autonomia dos moradores.</p>
+No Jardim Quintas da Terracota, em Indaiatuba, a casa térrea é a resposta direta para quem não quer que a escada decida a rotina: quarto, sala, cozinha e área de lazer ficam no mesmo piso, em lotes de cerca de 1.200 m², dentro de condomínio fechado com portaria 24 horas. Em dezembro de 2026, as casas anunciadas no condomínio ficam entre R$ 2,9 milhões e R$ 5,5 milhões, com taxa de condomínio entre R$ 800 e R$ 950 por mês.
 
-<p>A crença comum de que sobrados imponentes são sempre a melhor expressão de conforto patrimonial falha diante do ciclo de vida familiar. Imóveis verticais impõem barreiras mecânicas inevitáveis, e a necessidade de isolamento acústico para hobbies, gestão financeira ou trabalho intelectual independente costuma ser confinada em quartos improvisados. Em Indaiatuba, a procura por casas térreas em loteamentos fechados consolidados — como o Jardim Quintas da Terracota — reflete uma busca por plantas funcionais em cota única que eliminam riscos futuros sem abrir mão da segurança e da infraestrutura da cidade.</p>
+Este texto é para quem está mudando de fase de vida — filhos saindo, pais por perto, ou simplesmente a decisão de não reformar a casa daqui a dez anos para continuar morando nela. O texto antigo falava de acessibilidade em geral, sem preço e sem o condomínio. A conta de dezembro de 2026 é a seguinte.
 
-<h2>A mecânica da cota única: acessibilidade e infraestrutura conectada</h2>
+## Os números do Quintas da Terracota em dezembro de 2026
 
-<p>Uma residência térrea bem planejada em condomínio fechado não é apenas a ausência de degraus; trata-se de uma setorização que integra áreas de convívio social, dormitórios e espaços de concentração sem estrangulamentos de circulação:</p>
+| O que é | Quanto fica | Fonte |
+|---|---|---|
+| Casas de 272 a 326 m², 3 a 4 quartos | R$ 3,4 milhões a R$ 3,55 milhões | Anúncios de dezembro de 2026 no condomínio (Viva Real) |
+| Casa térrea de 360 m², 3 suítes, lote de 1.200 m² | R$ 4 milhões | Anúncio de dezembro de 2026 (Della Pascoa Imóveis) |
+| Casas de 445 a 514 m², 4 quartos | R$ 4,9 milhões a R$ 5,5 milhões | Anúncios de dezembro de 2026 (Viva Real e ImovelWeb) |
+| Taxa de condomínio | R$ 800 a R$ 950 por mês | Anúncios de dezembro de 2026 (Viva Real e ImovelWeb) |
+| IPTU | R$ 400 a R$ 470 por mês nos anúncios do Viva Real; um anúncio no Chaves na Mão traz R$ 921 por mês | Anúncios de dezembro de 2026 — divergência registrada: o valor da casa exata a Imobiliária Saber confirma antes da compra |
+| Terreno de 1.200 m² no condomínio (lista da Imobiliária Saber) | R$ 639.064, taxa de condomínio de R$ 963 por mês e IPTU de R$ 270 por mês | Lista viva da Imobiliária Saber de 25/12/2026 |
 
-<ul>
- <li><strong>Circulação sem barreiras físicas:</strong> nivelamento contínuo entre garagens, salas, suítes e áreas externas de lazer, garantindo longevidade de uso e prevenindo a necessidade de reformas corretivas em caso de mobilidade reduzida;</li>
- <li><strong>Espaço dedicado para gestão e hobbies:</strong> em vez de quartos secundários adaptados, projetos contemporâneos reservam ambientes ventilados e iluminados para escritórios de consultoria, leitura ou planejamento pessoal, com infraestrutura pronta de cabeamento para videoconferências contínuas;</li>
- <li><strong>Zoneamento térmico e iluminação natural:</strong> lotes horizontais mais amplos permitem recuos laterais generosos que garantem ventilação cruzada e sol direto em todos os cômodos, reduzindo a sensação de confinamento;</li>
- <li><strong>Sossego acústico interno:</strong> o distanciamento entre a suíte principal e a área de lazer da casa preserva o silêncio de quem deseja descansar enquanto outros familiares usufruem do espaço gourmet.</li>
-</ul>
+Duas leituras importam. A primeira: a taxa de condomínio é parecida em toda a faixa de preço, então a casa maior não pesa mais no mês — pesa na compra. A segunda: o IPTU diverge entre portais para casas parecidas, por isso ele entra aqui como faixa com a divergência dita, e não como número fechado.
 
-<h2>Trade-offs: casa térrea em condomínio versus sobrado urbano tradicional</h2>
+## O que a planta térrea muda de verdade
 
-<p>A escolha por uma residência térrea em um loteamento como o Quintas da Terracota impõe contrapartidas operacionais que devem ser avaliadas antes da decisão de compra:</p>
+O motivo real nº 1 de quem compra em condomínio fechado continua sendo a segurança, e no Quintas da Terracota ela vem com portaria 24 horas. A planta térrea entra como o segundo motivo, e é o que este texto mede: em lote de 1.200 m², a casa térrea espalha a vida no plano — suíte, escritório e área gourmet sem degrau entre eles — e elimina a reforma futura que o sobrado cobra quando a escada vira obstáculo.
 
-<table>
- <thead>
- <tr>
- <th>Critério de Habitação</th>
- <th>Casa Térrea em Condomínio (Ex.: Quintas da Terracota)</th>
- <th>Sobrado Tradicional em Malha Urbana Aberta</th>
- </tr>
- </thead>
- <tbody>
- <tr>
- <td><strong>Acessibilidade Longitudinal</strong></td>
- <td>Planta 100% em nível único; eliminação definitiva do atrito de escadas.</td>
- <td>Circulação vertical compulsória diária entre área íntima e social.</td>
- </tr>
- <tr>
- <td><strong>Aproveitamento do Lote</strong></td>
- <td>Exige terrenos mais largos para acomodar a projeção da edificação térrea.</td>
- <td>Ocupa menor projeção no solo, liberando mais espaço de quintal nos fundos.</td>
- </tr>
- <tr>
- <td><strong>Conectividade e Lazer Externo</strong></td>
- <td>Acesso ágil ao Parque Ecológico (trecho Sul), Parque da Criança e vias coletoras.</td>
- <td>Inserido diretamente no comércio de bairro, com caminhabilidade imediata.</td>
- </tr>
- <tr>
- <td><strong>Despesas Mensais Recorrentes</strong></td>
- <td>Taxa associativa mensal contínua para custear portaria 24 horas e áreas comuns.</td>
- <td>Custo zero de condomínio, com despesas restritas à manutenção privada e IPTU.</td>
- </tr>
- </tbody>
-</table>
+Na nossa prática, quem compra térrea nessa faixa não está comprando só o presente: está comprando a casa dos próximos vinte anos sem obra de adaptação. O preço dessa escolha aparece na metragem: casa térrea ocupa mais lote, e é por isso que, no mesmo condomínio, ela costuma custar mais por quarto que o sobrado de metragem parecida.
 
-<p>O que define o valor de uma casa para o longo prazo não é a quantidade de pavimentos, mas a capacidade da planta de continuar funcional e confortável em qualquer etapa da vida.</p>
+Para decidir o formato antes do bairro, vale ler a comparação entre [casa térrea ou sobrado em Indaiatuba, decisão e custos](/blog/casa-terrea-ou-sobrado-em-indaiatuba-decisao-e-custos/). Quem está pesando a suíte no térreo como plano de longo prazo encontra o mesmo assunto, em outra faixa, no texto sobre [suíte no térreo, liquidez e acessibilidade em Indaiatuba](/blog/suite-no-terreo-liquidez-e-acessibilidade-em-indaiatuba/), e o conjunto dos bairros está no [comparativo de bairros de Indaiatuba, com preço e perfil](/blog/comparativo-de-bairros-de-indaiatuba-preco-e-perfil/).
 
-<h2>Quando este perfil de residência NÃO serve para você</h2>
+O mapa oficial do loteamento está no site da Prefeitura de Indaiatuba, na página de [mapas de loteamentos](https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/). O mapa é para consultar; o papel que vale é o do Cartório de Registro de Imóveis.
 
-<p>Optar por uma casa térrea no Jardim Quintas da Terracota <strong>não</strong> é a melhor solução caso:</p>
+## O que conferir antes de comprar
 
-<ul>
- <li>Você faça questão de resolver compras cotidianas exclusivamente a pé, sem utilizar o carro para ir a supermercados, farmácias ou agências bancárias;</li>
- <li>Seu orçamento familiar não contemple os custos mensais fixos de taxas condominiais de loteamento fechado;</li>
- <li>A família priorize terrenos compactos com foco exclusivo em custo mínimo de aquisição, já que casas térreas de alto padrão exigem lotes de maior testada.</li>
-</ul>
+São três conferências, todas fazíveis numa visita normal.
 
-<h2>Checklist de verificação técnica antes da visita</h2>
+1. **O piso único de verdade.** Veja se quarto principal, banheiro e área de serviço estão no mesmo nível da sala, sem degrau disfarçado na entrada ou no quintal.
+2. **O IPTU da casa exata.** Com a divergência entre portais registrada na tabela, esse número só se fecha no carnê do imóvel — não no anúncio.
+3. **O que a Imobiliária Saber confere por você.** A matrícula, o IPTU atual e o que o regulamento interno do condomínio permite construir ou ampliar no lote.
 
-<p>Antes de fechar a compra de uma casa térrea no Jardim Quintas da Terracota ou em empreendimentos semelhantes em Indaiatuba, realize estas verificações práticas:</p>
+O Quintas da Terracota serve a quem quer casa térrea definitiva, lote grande e condomínio fechado, e aceita pagar o preço dessa combinação. Não serve a quem procura a mesma planta térrea em faixa menor: em Indaiatuba há condomínios fechados com casas térreas por bem menos, com lote menor — e a conversa certa começa por aí.
 
-<ol>
- <li><strong>Auditoria de desníveis e soleiras:</strong> verifique se a transição entre a garagem, os corredores internos e a varanda externa é nivelada ou se apresenta degraus isolados que comprometam a acessibilidade futura.</li>
- <li><strong>Checagem do duto de dados para o escritório:</strong> confirme se o cômodo de trabalho conta com conduítes livres para cabos de rede e passagem direta de fibra óptica, garantindo estabilidade para reuniões e chamadas de vídeo.</li>
- <li><strong>Inspeção da largura das portas e corredores:</strong> meça se os vãos de passagem dos dormitórios e banheiros possuem largura útil mínima de oitenta centímetros, facilitando a circulação ampla.</li>
- <li><strong>Simule a rota até a rede de serviços essenciais:</strong> cronometre o percurso de carro até supermercados, farmácias de plantão e centros médicos na região central de Indaiatuba fora dos horários de pico.</li>
- <li><strong>Verifique a insolação do escritório e suítes:</strong> confirme com a bússola se as janelas desses ambientes recebem o sol matinal (face Leste), evitando o superaquecimento gerado pelo sol poente da tarde.</li>
-</ol>
-
-<blockquote>
- <p>Na maturidade, o verdadeiro luxo de uma casa não é o tamanho da fachada, mas a liberdade de circular por todos os cômodos sem encontrar nenhum degrau pelo caminho.</p>
-</blockquote>
-
-<h2>Consequência para a sua decisão imobiliária</h2>
-
-<p>Ao planejar a aquisição de um imóvel para consolidar seu patrimônio em Indaiatuba, trate a ausência de escadas e a setorização do escritório como prioridades arquitetônicas. Casas térreas em loteamentos estruturados como o Quintas da Terracota protegem sua autonomia física, mantêm liquidez elevada no mercado secundário e asseguram que o seu lar seja um centro de convivência acolhedor para receber familiares e netos com tranquilidade.</p>
+Imobiliária Saber (CRECI/SP 37538-J)
